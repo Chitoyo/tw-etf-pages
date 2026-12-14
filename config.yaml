@@ -66,6 +66,12 @@ etfs:
     fund_code: "J024"
     source_page: "https://www.kgifund.com.tw/Fund/Detail?fundID=J024"
 
+  - ticker: "00410A"
+    name: "主動永豐科技趨勢"
+    issuer: sinopac
+    fund_code: "00410A"
+    source_page: "https://sitc.sinopac.com/SinopacEtfs/Etfs/SinglePcf/00410A"
+
   - ticker: "00980A"
     name: "主動野村臺灣優選"
     issuer: nomura

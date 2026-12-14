@@ -38,6 +38,9 @@ KGI_BASE = "https://www.kgifund.com.tw"
 KGI_FUND_DETAIL = KGI_BASE + "/Fund/Detail?fundID={fund_code}"
 KGI_BROWSER_UA = CATHAY_BROWSER_UA
 
+SINOPAC_PCF = "https://sitc.sinopac.com/SinopacEtfs/Etfs/SinglePcf/{ticker}"
+SINOPAC_BROWSER_UA = CATHAY_BROWSER_UA
+
 CAPITAL_BASE = "https://www.capitalfund.com.tw"
 CAPITAL_BUYBACK = CAPITAL_BASE + "/CFWeb/api/etf/buyback"
 
@@ -762,6 +765,90 @@ def fetch_kgi_holdings(cfg: AppConfig, etf: EtfConfig, dest: Path) -> Path:
     return dest
 
 
+def fetch_sinopac_pcf(cfg: AppConfig, etf: EtfConfig, dest: Path) -> Path:
+    """Download SinoPac SITC (永豐投信) official 現金申購買回清單 page and extract stock holdings.
+
+    Server-rendered HTML (``/SinopacEtfs/Etfs/SinglePcf/{ticker}``) carries
+    ``資料日期：YYYY/MM/DD`` followed by the 股票 table
+    (證券代碼／證券名稱／股數／佔基金淨資產之權重(%)), i.e. real share counts and
+    weights. The desktop table (``tab_sh-w``) is used; mobile per-stock copies
+    are ignored.
+    """
+    import html as _html
+    import json
+    import re
+
+    timeout = float(cfg.fetch.get("timeout_sec", 60))
+    retries = int(cfg.fetch.get("retries", 3))
+    backoff = float(cfg.fetch.get("retry_backoff_sec", 2))
+    session = _session(cfg)
+    session.headers["User-Agent"] = SINOPAC_BROWSER_UA
+    session.headers["Accept"] = "text/html,application/xhtml+xml,*/*;q=0.8"
+    url = SINOPAC_PCF.format(ticker=etf.ticker)
+    logger.info("SinoPac PCF %s", url)
+    resp = _retry_get(session, url, retries=retries, backoff=backoff, timeout=timeout)
+    if resp.status_code != 200:
+        raise FetchError(f"SinoPac PCF HTTP {resp.status_code}: {url}")
+    resp.encoding = "utf-8"
+    text = resp.text
+
+    def _cell(raw: str) -> str:
+        return _html.unescape(re.sub(r"<[^>]+>", "", raw)).replace("\xa0", " ").strip()
+
+    m_date = re.search(r"資料日期\s*[:：]\s*(\d{4})/(\d{1,2})/(\d{1,2})", text)
+    if not m_date:
+        raise FetchError(f"SinoPac PCF missing 資料日期 for {etf.ticker}")
+    ds = f"{int(m_date.group(1)):04d}-{int(m_date.group(2)):02d}-{int(m_date.group(3)):02d}"
+
+    holdings: list[dict[str, Any]] = []
+    for tag, body in re.findall(r"(<table[^>]*>)(.*?)</table>", text, re.S):
+        if "tab_sh-w" not in tag:
+            continue
+        heads = [_cell(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", body, re.S)]
+        if len(heads) < 4 or heads[0] != "證券代碼" or heads[1] != "證券名稱":
+            continue
+        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
+            cells = [_cell(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+            if len(cells) < 4:
+                continue
+            code_s = cells[0].strip().upper()
+            if not code_s or not any(ch.isdigit() for ch in code_s):
+                continue
+            try:
+                shares = int(round(float(cells[2].replace(",", "") or 0)))
+            except ValueError:
+                shares = 0
+            try:
+                w = float(cells[3].replace(",", "").replace("%", "") or 0)
+            except ValueError:
+                w = 0.0
+            holdings.append(
+                {
+                    "stock_code": code_s,
+                    "stock_name": cells[1],
+                    "shares": shares,
+                    "weight_pct": w,
+                }
+            )
+        if holdings:
+            break
+    if not holdings:
+        raise FetchError(f"SinoPac PCF parsed 0 stock holdings for {etf.ticker}")
+
+    out = {
+        "source_url": etf.source_page or url,
+        "api_url": url,
+        "ticker": etf.ticker,
+        "fund_code": etf.fund_code,
+        "fund_name": etf.name,
+        "snapshot_date": ds,
+        "holdings": holdings,
+    }
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return dest
+
+
 def fetch_etf_holdings(
     cfg: AppConfig,
     etf: EtfConfig,
@@ -770,7 +857,7 @@ def fetch_etf_holdings(
 ) -> tuple[Path, str]:
     """
     Fetch primary issuer Excel; on failure optionally fallback to zdsetf JSON.
-    Returns (path, kind) where kind is 'uni_excel' | 'fh_excel' | 'zdsetf' | 'yuanta' | 'cathay' | 'uobam' | 'kgi' | 'capital'.
+    Returns (path, kind) where kind is 'uni_excel' | 'fh_excel' | 'zdsetf' | 'yuanta' | 'cathay' | 'uobam' | 'kgi' | 'sinopac' | 'capital'.
 
     Capital Fund (群益投信), Fubon (富邦投信), CTBC (中國信託投信),
     Nomura (野村投信), Allianz (安聯投信), Cathay (國泰投信),
@@ -804,6 +891,12 @@ def fetch_etf_holdings(
         path = raw_dir / f"{etf.ticker}_{stamp}_kgi.json"
         fetch_kgi_holdings(cfg, etf, path)
         return path, "kgi"
+
+    # Primary path for SinoPac SITC / 永豐投信 active ETFs: official 現金申購買回清單 HTML.
+    if etf.issuer == "sinopac":
+        path = raw_dir / f"{etf.ticker}_{stamp}_sinopac.json"
+        fetch_sinopac_pcf(cfg, etf, path)
+        return path, "sinopac"
 
     # Primary path for Yuanta (元大投信) passive ETFs: official ratio SSR → JSON.
     if etf.issuer == "yuanta":
