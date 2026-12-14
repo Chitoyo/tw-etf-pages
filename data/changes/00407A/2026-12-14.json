@@ -1,0 +1,106 @@
+{
+  "etf_ticker": "00407A",
+  "as_of_date": "2026-12-14",
+  "prev_as_of_date": "2026-12-11",
+  "compared_at": "2026-12-14T18:55:57+08:00",
+  "source": "kgi",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 2,
+    "decrease": 4,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "3105",
+      "stock_name": "穩懋",
+      "prev_shares": 0,
+      "curr_shares": 140000,
+      "shares_delta": 140000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.4,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦",
+      "prev_shares": 440000,
+      "curr_shares": 473000,
+      "shares_delta": 33000,
+      "prev_weight_pct": 3.83,
+      "curr_weight_pct": 4.43,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3653",
+      "stock_name": "健策",
+      "prev_shares": 119000,
+      "curr_shares": 149000,
+      "shares_delta": 30000,
+      "prev_weight_pct": 3.19,
+      "curr_weight_pct": 4.23,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創",
+      "prev_shares": 2228000,
+      "curr_shares": 1178000,
+      "shares_delta": -1050000,
+      "prev_weight_pct": 1.88,
+      "curr_weight_pct": 0.98,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "prev_shares": 3045000,
+      "curr_shares": 2345000,
+      "shares_delta": -700000,
+      "prev_weight_pct": 3.84,
+      "curr_weight_pct": 2.67,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2368",
+      "stock_name": "金像電",
+      "prev_shares": 722000,
+      "curr_shares": 542000,
+      "shares_delta": -180000,
+      "prev_weight_pct": 2.65,
+      "curr_weight_pct": 1.96,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 148000,
+      "curr_shares": 51000,
+      "shares_delta": -97000,
+      "prev_weight_pct": 1.18,
+      "curr_weight_pct": 0.39,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "prev_shares": 595000,
+      "curr_shares": 0,
+      "shares_delta": -595000,
+      "prev_weight_pct": 1.05,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

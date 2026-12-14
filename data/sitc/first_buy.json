@@ -1,8 +1,225 @@
 {
-  "generated_at": "2026-12-12T10:21:51+08:00",
+  "generated_at": "2026-12-14T18:57:30+08:00",
   "lookback": 10,
-  "latest_stored_date": "2026-12-11",
+  "latest_stored_date": "2026-12-14",
   "days": [
+    {
+      "date": "2026-12-14",
+      "prev_from": "2026-11-30",
+      "prev_to": "2026-12-11",
+      "items": [
+        {
+          "code": "2376",
+          "name": "技嘉",
+          "market": "上市",
+          "net_shares": 376000,
+          "net_lots": 376.0,
+          "close": 209.0,
+          "chg_pct": -7.52,
+          "amount": 78584000
+        },
+        {
+          "code": "6231",
+          "name": "系微",
+          "market": "上櫃",
+          "net_shares": 70000,
+          "net_lots": 70.0,
+          "close": 184.0,
+          "chg_pct": 9.85,
+          "amount": 12880000
+        },
+        {
+          "code": "1736",
+          "name": "喬山",
+          "market": "上市",
+          "net_shares": 62000,
+          "net_lots": 62.0,
+          "close": 103.0,
+          "chg_pct": 3.62,
+          "amount": 6386000
+        },
+        {
+          "code": "3005",
+          "name": "神基",
+          "market": "上市",
+          "net_shares": 15000,
+          "net_lots": 15.0,
+          "close": 103.5,
+          "chg_pct": 0.98,
+          "amount": 1552500
+        },
+        {
+          "code": "1102",
+          "name": "亞泥",
+          "market": "上市",
+          "net_shares": 23000,
+          "net_lots": 23.0,
+          "close": 32.0,
+          "chg_pct": 1.11,
+          "amount": 736000
+        },
+        {
+          "code": "3374",
+          "name": "精材",
+          "market": "上櫃",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 263.5,
+          "chg_pct": -9.91,
+          "amount": 263500
+        },
+        {
+          "code": "2731",
+          "name": "雄獅",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 128.5,
+          "chg_pct": -0.39,
+          "amount": 128500
+        },
+        {
+          "code": "2015",
+          "name": "豐興",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 61.7,
+          "chg_pct": 0.65,
+          "amount": 61700
+        },
+        {
+          "code": "2520",
+          "name": "冠德",
+          "market": "上市",
+          "net_shares": 2000,
+          "net_lots": 2.0,
+          "close": 30.05,
+          "chg_pct": -4.45,
+          "amount": 60100
+        },
+        {
+          "code": "2915",
+          "name": "潤泰全",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 48.6,
+          "chg_pct": 0.0,
+          "amount": 48600
+        },
+        {
+          "code": "6177",
+          "name": "達麗",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 40.0,
+          "chg_pct": -1.72,
+          "amount": 40000
+        },
+        {
+          "code": "6282",
+          "name": "康舒",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 32.35,
+          "chg_pct": -0.46,
+          "amount": 32350
+        },
+        {
+          "code": "2605",
+          "name": "新興",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 30.65,
+          "chg_pct": 0.16,
+          "amount": 30650
+        },
+        {
+          "code": "2617",
+          "name": "台航",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 27.05,
+          "chg_pct": 0.19,
+          "amount": 27050
+        },
+        {
+          "code": "2905",
+          "name": "三商",
+          "market": "上市",
+          "net_shares": 2000,
+          "net_lots": 2.0,
+          "close": 12.55,
+          "chg_pct": -0.79,
+          "amount": 25100
+        },
+        {
+          "code": "2101",
+          "name": "南港",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 25.05,
+          "chg_pct": -0.99,
+          "amount": 25050
+        },
+        {
+          "code": "9907",
+          "name": "統一實",
+          "market": "上市",
+          "net_shares": 2000,
+          "net_lots": 2.0,
+          "close": 12.45,
+          "chg_pct": -0.8,
+          "amount": 24900
+        },
+        {
+          "code": "1714",
+          "name": "和桐",
+          "market": "上市",
+          "net_shares": 2000,
+          "net_lots": 2.0,
+          "close": 12.05,
+          "chg_pct": -2.43,
+          "amount": 24100
+        },
+        {
+          "code": "2010",
+          "name": "春源",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 21.5,
+          "chg_pct": -1.15,
+          "amount": 21500
+        },
+        {
+          "code": "2103",
+          "name": "台橡",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 19.45,
+          "chg_pct": -2.02,
+          "amount": 19450
+        },
+        {
+          "code": "2323",
+          "name": "中環",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 10.1,
+          "chg_pct": -3.35,
+          "amount": 10100
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "prev_from": "2026-11-27",
@@ -2243,73 +2460,6 @@
           "close": 10.3,
           "chg_pct": -0.48,
           "amount": 41200
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "prev_from": "2026-11-02",
-      "prev_to": "2026-11-13",
-      "items": [
-        {
-          "code": "4739",
-          "name": "康普",
-          "market": "上市",
-          "net_shares": 300000,
-          "net_lots": 300.0,
-          "close": 67.0,
-          "chg_pct": -3.18,
-          "amount": 20100000
-        },
-        {
-          "code": "5457",
-          "name": "宣德",
-          "market": "上櫃",
-          "net_shares": 200000,
-          "net_lots": 200.0,
-          "close": 20.1,
-          "chg_pct": -2.43,
-          "amount": 4020000
-        },
-        {
-          "code": "8109",
-          "name": "博大",
-          "market": "上櫃",
-          "net_shares": 24000,
-          "net_lots": 24.0,
-          "close": 119.0,
-          "chg_pct": -2.46,
-          "amount": 2856000
-        },
-        {
-          "code": "3708",
-          "name": "上緯投控",
-          "market": "上市",
-          "net_shares": 22000,
-          "net_lots": 22.0,
-          "close": 85.6,
-          "chg_pct": -5.93,
-          "amount": 1883200
-        },
-        {
-          "code": "1723",
-          "name": "中碳",
-          "market": "上市",
-          "net_shares": 23000,
-          "net_lots": 23.0,
-          "close": 70.1,
-          "chg_pct": -0.57,
-          "amount": 1612300
-        },
-        {
-          "code": "2492",
-          "name": "華新科",
-          "market": "上市",
-          "net_shares": 1000,
-          "net_lots": 1.0,
-          "close": 257.5,
-          "chg_pct": -9.97,
-          "amount": 257500
         }
       ]
     }
