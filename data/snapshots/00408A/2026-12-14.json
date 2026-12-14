@@ -2,14 +2,14 @@
   "etf_ticker": "00408A",
   "as_of_date": "2026-12-14",
   "source": "zdsetf",
-  "fetched_at": "2026-12-14T19:01:14+08:00",
+  "fetched_at": "2026-12-14T21:40:31+08:00",
   "raw_file": "00408A_2026-12-14_zdsetf.json",
-  "raw_file_hash": "e4a677bf743f6f4912780c04bdec2d4253bc8128bf2a99e3aeb3705c5a728cd2",
+  "raw_file_hash": "0332e5595442e273059c054e271a56e93bebd68786d5e4647e198b404bafb4b9",
   "holdings_count": 43,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=183",
-    "fetched_at_upstream": "2026-12-14T10:09:30"
+    "fetched_at_upstream": "2026-12-14T12:49:52"
   },
   "holdings": [
     {
@@ -188,16 +188,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "6526",
-      "stock_name": "達發",
-      "shares": 18000,
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "shares": 49000,
       "weight_pct": 1.16,
       "is_placeholder": false
     },
     {
-      "stock_code": "2382",
-      "stock_name": "廣達電腦",
-      "shares": 49000,
+      "stock_code": "6526",
+      "stock_name": "達發",
+      "shares": 18000,
       "weight_pct": 1.16,
       "is_placeholder": false
     },
@@ -258,16 +258,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "1560",
-      "stock_name": "中砂",
-      "shares": 10000,
+      "stock_code": "3231",
+      "stock_name": "緯創資通",
+      "shares": 43000,
       "weight_pct": 0.56,
       "is_placeholder": false
     },
     {
-      "stock_code": "3231",
-      "stock_name": "緯創資通",
-      "shares": 43000,
+      "stock_code": "1560",
+      "stock_name": "中砂",
+      "shares": 10000,
       "weight_pct": 0.56,
       "is_placeholder": false
     },

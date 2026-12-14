@@ -519,10 +519,10 @@
           }
         },
         {
-          "stock_code": "6526",
-          "stock_name": "達發",
-          "curr_shares": 18000,
-          "prev_shares": 18000,
+          "stock_code": "2382",
+          "stock_name": "廣達電腦",
+          "curr_shares": 49000,
+          "prev_shares": 49000,
           "shares_delta": 0,
           "curr_weight_pct": 1.16,
           "prev_weight_pct": 1.16,
@@ -537,10 +537,10 @@
           }
         },
         {
-          "stock_code": "2382",
-          "stock_name": "廣達電腦",
-          "curr_shares": 49000,
-          "prev_shares": 49000,
+          "stock_code": "6526",
+          "stock_name": "達發",
+          "curr_shares": 18000,
+          "prev_shares": 18000,
           "shares_delta": 0,
           "curr_weight_pct": 1.16,
           "prev_weight_pct": 1.16,
@@ -699,10 +699,10 @@
           }
         },
         {
-          "stock_code": "1560",
-          "stock_name": "中砂",
-          "curr_shares": 10000,
-          "prev_shares": 10000,
+          "stock_code": "3231",
+          "stock_name": "緯創資通",
+          "curr_shares": 43000,
+          "prev_shares": 43000,
           "shares_delta": 0,
           "curr_weight_pct": 0.56,
           "prev_weight_pct": 0.56,
@@ -717,10 +717,10 @@
           }
         },
         {
-          "stock_code": "3231",
-          "stock_name": "緯創資通",
-          "curr_shares": 43000,
-          "prev_shares": 43000,
+          "stock_code": "1560",
+          "stock_name": "中砂",
+          "curr_shares": 10000,
+          "prev_shares": 10000,
           "shares_delta": 0,
           "curr_weight_pct": 0.56,
           "prev_weight_pct": 0.56,

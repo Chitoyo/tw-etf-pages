@@ -2,7 +2,7 @@
   "etf_ticker": "00410A",
   "as_of_date": "2026-12-14",
   "source": "sinopac",
-  "fetched_at": "2026-12-14T19:01:10+08:00",
+  "fetched_at": "2026-12-14T21:40:25+08:00",
   "raw_file": "00410A_2026-12-14_sinopac.json",
   "raw_file_hash": "30e095b4ac7d1840a04307178a6c3659f038a2258cd85e3d4750008aac9d834d",
   "holdings_count": 17,
