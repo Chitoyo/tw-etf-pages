@@ -2,9 +2,9 @@
   "etf_ticker": "00418A",
   "as_of_date": "2026-12-14",
   "source": "fh_excel",
-  "fetched_at": "2026-12-14T21:40:17+08:00",
-  "raw_file": "00418A_2026-12-14_fh.xlsx",
-  "raw_file_hash": "fc8537792ca16ef4436c0ca307e481b662effbc0c9dea5064814a9477feea50c",
+  "fetched_at": "2026-12-15T14:28:22+08:00",
+  "raw_file": "00418A_2026-12-15_fh.xlsx",
+  "raw_file_hash": "4b376c4b1cd060ca395c018078e1044ad7f066c81e7bd90cad76b7c9a51b44c3",
   "holdings_count": 37,
   "placeholder_count": 0,
   "meta": {
