@@ -2,14 +2,14 @@
   "etf_ticker": "00408A",
   "as_of_date": "2026-12-15",
   "source": "zdsetf",
-  "fetched_at": "2026-12-15T18:54:26+08:00",
+  "fetched_at": "2026-12-15T21:41:03+08:00",
   "raw_file": "00408A_2026-12-15_zdsetf.json",
-  "raw_file_hash": "517cde9290eac47995b98dd1836c42ed8d2074483bea201a89794f0ff3a8b498",
+  "raw_file_hash": "f128a6b844d09aeb039d0ada56866f7023a7a1daa0c0c3e675986d4e315c7fc6",
   "holdings_count": 40,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=183",
-    "fetched_at_upstream": "2026-12-15T10:03:11"
+    "fetched_at_upstream": "2026-12-15T12:43:05"
   },
   "holdings": [
     {
@@ -167,13 +167,6 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "6805",
-      "stock_name": "富世達",
-      "shares": 10000,
-      "weight_pct": 1.17,
-      "is_placeholder": false
-    },
-    {
       "stock_code": "2357",
       "stock_name": "華碩",
       "shares": 18000,
@@ -181,16 +174,23 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "2382",
-      "stock_name": "廣達電腦",
-      "shares": 49000,
-      "weight_pct": 1.16,
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "shares": 10000,
+      "weight_pct": 1.17,
       "is_placeholder": false
     },
     {
       "stock_code": "6526",
       "stock_name": "達發",
       "shares": 18000,
+      "weight_pct": 1.16,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "shares": 49000,
       "weight_pct": 1.16,
       "is_placeholder": false
     },

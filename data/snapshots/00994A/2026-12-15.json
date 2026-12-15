@@ -2,14 +2,14 @@
   "etf_ticker": "00994A",
   "as_of_date": "2026-12-15",
   "source": "zdsetf",
-  "fetched_at": "2026-12-15T18:54:27+08:00",
+  "fetched_at": "2026-12-15T21:41:04+08:00",
   "raw_file": "00994A_2026-12-15_zdsetf.json",
-  "raw_file_hash": "5d56dba9326ba3596f612436555792ec02b30acb6c1eabb0c9b40df0dd5e69c0",
+  "raw_file_hash": "ad3e1b7348f85cefafd2d08fc73c861f9322c257643ae2c6d56bf93573923e4e",
   "holdings_count": 33,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182",
-    "fetched_at_upstream": "2026-12-15T09:48:24"
+    "fetched_at_upstream": "2026-12-15T12:28:17"
   },
   "holdings": [
     {
@@ -223,16 +223,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "2455",
-      "stock_name": "全新",
-      "shares": 26000,
+      "stock_code": "4904",
+      "stock_name": "遠傳電信",
+      "shares": 70000,
       "weight_pct": 0.31,
       "is_placeholder": false
     },
     {
-      "stock_code": "4904",
-      "stock_name": "遠傳電信",
-      "shares": 70000,
+      "stock_code": "2455",
+      "stock_name": "全新",
+      "shares": 26000,
       "weight_pct": 0.31,
       "is_placeholder": false
     },
