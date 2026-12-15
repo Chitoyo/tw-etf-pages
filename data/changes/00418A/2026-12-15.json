@@ -1,0 +1,64 @@
+{
+  "etf_ticker": "00418A",
+  "as_of_date": "2026-12-15",
+  "prev_as_of_date": "2026-12-14",
+  "compared_at": "2026-12-15T18:54:15+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "7750",
+      "stock_name": "新代科技",
+      "prev_shares": 40000,
+      "curr_shares": 64000,
+      "shares_delta": 24000,
+      "prev_weight_pct": 0.729,
+      "curr_weight_pct": 1.222,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6669",
+      "stock_name": "緯穎科技",
+      "prev_shares": 60000,
+      "curr_shares": 83000,
+      "shares_delta": 23000,
+      "prev_weight_pct": 1.151,
+      "curr_weight_pct": 1.626,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "8046",
+      "stock_name": "南亞電路",
+      "prev_shares": 240000,
+      "curr_shares": 169000,
+      "shares_delta": -71000,
+      "prev_weight_pct": 1.703,
+      "curr_weight_pct": 1.168,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "prev_shares": 561000,
+      "curr_shares": 499000,
+      "shares_delta": -62000,
+      "prev_weight_pct": 2.21,
+      "curr_weight_pct": 1.923,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

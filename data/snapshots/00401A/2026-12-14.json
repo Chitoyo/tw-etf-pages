@@ -2,14 +2,14 @@
   "etf_ticker": "00401A",
   "as_of_date": "2026-12-14",
   "source": "zdsetf",
-  "fetched_at": "2026-12-15T14:28:34+08:00",
+  "fetched_at": "2026-12-15T18:54:25+08:00",
   "raw_file": "00401A_2026-12-15_zdsetf.json",
-  "raw_file_hash": "6d69e6161877e5afb5aa1c89e788e6029897c6cbbf916f02def41eddb3d40a6e",
+  "raw_file_hash": "701f34829f4120638f35a36b9bd357ac1edf2f12d84d8bef3556e82937e4f3bd",
   "holdings_count": 55,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/tw/zh/regulatory/etf-supplement/jpm_apac_tw_etf_pcf_updates_00401A_TW00000401A1.xlsx",
-    "fetched_at_upstream": "2026-12-14T12:42:44"
+    "fetched_at_upstream": "2026-12-15T09:56:12"
   },
   "holdings": [
     {

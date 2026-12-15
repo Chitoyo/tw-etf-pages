@@ -3,7 +3,7 @@
     "https://www.taifex.com.tw/cht/3/futContractsDate",
     "https://www.taifex.com.tw/cht/3/pcRatio"
   ],
-  "updated_at": "2026-12-15T14:32:19+08:00",
+  "updated_at": "2026-12-15T18:56:16+08:00",
   "fetch_errors": [],
   "rows": [
     {
@@ -1741,7 +1741,9 @@
     },
     {
       "date": "2026-12-15",
-      "foreign_net": 0
+      "foreign_net": -93429,
+      "pc_vol": 100.34,
+      "pc_oi": 58.52
     }
   ]
 }
