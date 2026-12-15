@@ -2,7 +2,7 @@
   "etf_ticker": "00405A",
   "as_of_date": "2026-12-15",
   "prev_as_of_date": "2026-12-14",
-  "compared_at": "2026-12-15T21:40:54+08:00",
+  "compared_at": "2026-12-15T21:45:19+08:00",
   "source": "zdsetf",
   "placeholder_policy": {
     "max_shares": 1000,

@@ -2,9 +2,9 @@
   "etf_ticker": "00403A",
   "as_of_date": "2026-12-15",
   "source": "uni_excel",
-  "fetched_at": "2026-12-15T21:40:52+08:00",
+  "fetched_at": "2026-12-15T21:45:17+08:00",
   "raw_file": "00403A_2026-12-15_uni.xlsx",
-  "raw_file_hash": "06e0d6cb6052c0167b3db46cd92025dd62ca1babc305686796011a624d2831ac",
+  "raw_file_hash": "b3b5904030495db9bee926ca25bdda90aef95347d744d95c39f81f235cf77983",
   "holdings_count": 52,
   "placeholder_count": 9,
   "meta": {

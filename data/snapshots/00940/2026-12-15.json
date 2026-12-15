@@ -2,7 +2,7 @@
   "etf_ticker": "00940",
   "as_of_date": "2026-12-15",
   "source": "yuanta",
-  "fetched_at": "2026-12-15T21:41:28+08:00",
+  "fetched_at": "2026-12-15T21:45:53+08:00",
   "raw_file": "00940_2026-12-15_yuanta.json",
   "raw_file_hash": "77f49d25942ecacf398ba2418b838234d45672c123f08fa9d46e8fcd7d4c09ef",
   "holdings_count": 50,
