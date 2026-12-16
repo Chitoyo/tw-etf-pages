@@ -1,8 +1,125 @@
 {
-  "generated_at": "2026-12-16T12:16:29+08:00",
+  "generated_at": "2026-12-16T18:57:40+08:00",
   "lookback": 10,
-  "latest_stored_date": "2026-12-15",
+  "latest_stored_date": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-16",
+      "prev_from": "2026-12-02",
+      "prev_to": "2026-12-15",
+      "items": [
+        {
+          "code": "8926",
+          "name": "台汽電",
+          "market": "上市",
+          "net_shares": 3792984,
+          "net_lots": 3792.984,
+          "close": 51.9,
+          "chg_pct": 9.96,
+          "amount": 196855870
+        },
+        {
+          "code": "2607",
+          "name": "榮運",
+          "market": "上市",
+          "net_shares": 1464000,
+          "net_lots": 1464.0,
+          "close": 54.3,
+          "chg_pct": 1.88,
+          "amount": 79495200
+        },
+        {
+          "code": "1232",
+          "name": "大統益",
+          "market": "上市",
+          "net_shares": 322000,
+          "net_lots": 322.0,
+          "close": 175.0,
+          "chg_pct": 1.74,
+          "amount": 56350000
+        },
+        {
+          "code": "2501",
+          "name": "國建",
+          "market": "上市",
+          "net_shares": 1980000,
+          "net_lots": 1980.0,
+          "close": 21.35,
+          "chg_pct": -1.16,
+          "amount": 42273000
+        },
+        {
+          "code": "3406",
+          "name": "玉晶光",
+          "market": "上市",
+          "net_shares": 52000,
+          "net_lots": 52.0,
+          "close": 624.0,
+          "chg_pct": 0.97,
+          "amount": 32448000
+        },
+        {
+          "code": "3592",
+          "name": "瑞鼎",
+          "market": "上市",
+          "net_shares": 30000,
+          "net_lots": 30.0,
+          "close": 185.0,
+          "chg_pct": 2.21,
+          "amount": 5550000
+        },
+        {
+          "code": "2493",
+          "name": "揚博",
+          "market": "上市",
+          "net_shares": 10000,
+          "net_lots": 10.0,
+          "close": 116.0,
+          "chg_pct": 3.11,
+          "amount": 1160000
+        },
+        {
+          "code": "1605",
+          "name": "華新",
+          "market": "上市",
+          "net_shares": 41388,
+          "net_lots": 41.388,
+          "close": 27.95,
+          "chg_pct": 3.9,
+          "amount": 1156795
+        },
+        {
+          "code": "2363",
+          "name": "矽統",
+          "market": "上市",
+          "net_shares": 27000,
+          "net_lots": 27.0,
+          "close": 39.4,
+          "chg_pct": 5.21,
+          "amount": 1063800
+        },
+        {
+          "code": "2328",
+          "name": "廣宇",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 40.2,
+          "chg_pct": 1.01,
+          "amount": 40200
+        },
+        {
+          "code": "5009",
+          "name": "榮剛",
+          "market": "上櫃",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 27.95,
+          "chg_pct": 0.72,
+          "amount": 27950
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "prev_from": "2026-12-01",
@@ -1883,113 +2000,6 @@
           "close": 130.5,
           "chg_pct": -9.69,
           "amount": 130500
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "prev_from": "2026-11-04",
-      "prev_to": "2026-11-17",
-      "items": [
-        {
-          "code": "7788",
-          "name": "松川精密",
-          "market": "上市",
-          "net_shares": 128000,
-          "net_lots": 128.0,
-          "close": 184.5,
-          "chg_pct": 9.82,
-          "amount": 23616000
-        },
-        {
-          "code": "3152",
-          "name": "璟德",
-          "market": "上櫃",
-          "net_shares": 40000,
-          "net_lots": 40.0,
-          "close": 192.0,
-          "chg_pct": 7.26,
-          "amount": 7680000
-        },
-        {
-          "code": "6907",
-          "name": "雅特力-KY",
-          "market": "上櫃",
-          "net_shares": 11000,
-          "net_lots": 11.0,
-          "close": 109.0,
-          "chg_pct": 0.93,
-          "amount": 1199000
-        },
-        {
-          "code": "6284",
-          "name": "佳邦",
-          "market": "上櫃",
-          "net_shares": 10000,
-          "net_lots": 10.0,
-          "close": 57.6,
-          "chg_pct": 0.0,
-          "amount": 576000
-        },
-        {
-          "code": "8454",
-          "name": "富邦媒",
-          "market": "上市",
-          "net_shares": 1000,
-          "net_lots": 1.0,
-          "close": 224.0,
-          "chg_pct": 0.22,
-          "amount": 224000
-        },
-        {
-          "code": "8054",
-          "name": "安國",
-          "market": "上櫃",
-          "net_shares": 3000,
-          "net_lots": 3.0,
-          "close": 70.4,
-          "chg_pct": 10.0,
-          "amount": 211200
-        },
-        {
-          "code": "6605",
-          "name": "帝寶",
-          "market": "上市",
-          "net_shares": 1000,
-          "net_lots": 1.0,
-          "close": 129.5,
-          "chg_pct": -1.52,
-          "amount": 129500
-        },
-        {
-          "code": "9911",
-          "name": "櫻花",
-          "market": "上市",
-          "net_shares": 1000,
-          "net_lots": 1.0,
-          "close": 76.6,
-          "chg_pct": 0.39,
-          "amount": 76600
-        },
-        {
-          "code": "1708",
-          "name": "東鹼",
-          "market": "上市",
-          "net_shares": 1000,
-          "net_lots": 1.0,
-          "close": 45.45,
-          "chg_pct": 1.68,
-          "amount": 45450
-        },
-        {
-          "code": "2101",
-          "name": "南港",
-          "market": "上市",
-          "net_shares": 1000,
-          "net_lots": 1.0,
-          "close": 28.55,
-          "chg_pct": 0.18,
-          "amount": 28550
         }
       ]
     }

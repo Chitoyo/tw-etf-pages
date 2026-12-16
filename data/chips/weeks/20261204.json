@@ -1,8 +1,8 @@
 {
   "data_date": "20261204",
   "definition": "TDCC 集保戶股權分散表 持股分級15（1,000,001股以上＝千張大戶）",
-  "source": "https://opendata.tdcc.com.tw/getOD.ashx?id=1-5",
-  "updated_at": "2026-12-11T21:35:32+08:00",
+  "source": "https://www.tdcc.com.tw/portal/zh/smWeb/qryStock",
+  "updated_at": "2026-12-16T18:56:54+08:00",
   "stocks": {
     "1101": {
       "big_holders": 393,
@@ -38,6 +38,20 @@
       "big_pct": 86.79,
       "total_holders": 132357,
       "total_shares": 5682015421
+    },
+    "1229": {
+      "big_holders": 82,
+      "big_shares": 1163467129,
+      "big_pct": 63.51,
+      "total_holders": 100881,
+      "total_shares": 1831879881
+    },
+    "1232": {
+      "big_holders": 6,
+      "big_shares": 115245803,
+      "big_pct": 72.03,
+      "total_holders": 16280,
+      "total_shares": 159974915
     },
     "1301": {
       "big_holders": 308,
@@ -571,6 +585,13 @@
       "total_holders": 105587,
       "total_shares": 382114927
     },
+    "2501": {
+      "big_holders": 82,
+      "big_shares": 844252327,
+      "big_pct": 72.8,
+      "total_holders": 43550,
+      "total_shares": 1159561059
+    },
     "2504": {
       "big_holders": 113,
       "big_shares": 840557340,
@@ -584,6 +605,13 @@
       "big_pct": 62.48,
       "total_holders": 107110,
       "total_shares": 2153083539
+    },
+    "2548": {
+      "big_holders": 45,
+      "big_shares": 130366135,
+      "big_pct": 38.83,
+      "total_holders": 39439,
+      "total_shares": 335704631
     },
     "2597": {
       "big_holders": 27,
@@ -605,6 +633,13 @@
       "big_pct": 75.3,
       "total_holders": 43989,
       "total_shares": 845055712
+    },
+    "2607": {
+      "big_holders": 39,
+      "big_shares": 387563684,
+      "big_pct": 72.63,
+      "total_holders": 37864,
+      "total_shares": 533570547
     },
     "2609": {
       "big_holders": 189,
@@ -801,6 +836,13 @@
       "big_pct": 40.77,
       "total_holders": 156281,
       "total_shares": 131617842
+    },
+    "3010": {
+      "big_holders": 35,
+      "big_shares": 135610120,
+      "big_pct": 52.27,
+      "total_holders": 49473,
+      "total_shares": 259436817
     },
     "3014": {
       "big_holders": 11,
