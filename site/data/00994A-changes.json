@@ -390,10 +390,10 @@
           }
         },
         {
-          "stock_code": "2303",
-          "stock_name": "聯電",
-          "curr_shares": 310000,
-          "prev_shares": 310000,
+          "stock_code": "3081",
+          "stock_name": "聯亞",
+          "curr_shares": 18000,
+          "prev_shares": 18000,
           "shares_delta": 0,
           "curr_weight_pct": 1.03,
           "prev_weight_pct": 1.03,
@@ -408,10 +408,10 @@
           }
         },
         {
-          "stock_code": "3081",
-          "stock_name": "聯亞",
-          "curr_shares": 18000,
-          "prev_shares": 18000,
+          "stock_code": "2303",
+          "stock_name": "聯電",
+          "curr_shares": 310000,
+          "prev_shares": 310000,
           "shares_delta": 0,
           "curr_weight_pct": 1.03,
           "prev_weight_pct": 1.03,

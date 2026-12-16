@@ -2,14 +2,14 @@
   "etf_ticker": "00408A",
   "as_of_date": "2026-12-16",
   "source": "zdsetf",
-  "fetched_at": "2026-12-16T19:02:44+08:00",
+  "fetched_at": "2026-12-16T21:34:49+08:00",
   "raw_file": "00408A_2026-12-16_zdsetf.json",
-  "raw_file_hash": "9fac7021d635f9e59329753ef47b0fe58979d8908d3886e865b4953dec1e99c7",
+  "raw_file_hash": "aa6f21acad52af68903b830c2262b2184f02c2cc32c057e0b18bf22e2722d179",
   "holdings_count": 39,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=183",
-    "fetched_at_upstream": "2026-12-16T10:09:08"
+    "fetched_at_upstream": "2026-12-16T12:50:18"
   },
   "holdings": [
     {
@@ -195,16 +195,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "6805",
-      "stock_name": "富世達",
-      "shares": 10000,
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "shares": 49000,
       "weight_pct": 1.15,
       "is_placeholder": false
     },
     {
-      "stock_code": "2382",
-      "stock_name": "廣達電腦",
-      "shares": 49000,
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "shares": 10000,
       "weight_pct": 1.15,
       "is_placeholder": false
     },
@@ -251,16 +251,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "3264",
-      "stock_name": "欣銓科技",
-      "shares": 30000,
+      "stock_code": "1476",
+      "stock_name": "儒鴻",
+      "shares": 12000,
       "weight_pct": 0.41,
       "is_placeholder": false
     },
     {
-      "stock_code": "1476",
-      "stock_name": "儒鴻",
-      "shares": 12000,
+      "stock_code": "3264",
+      "stock_name": "欣銓科技",
+      "shares": 30000,
       "weight_pct": 0.41,
       "is_placeholder": false
     },
