@@ -3,7 +3,7 @@
     "https://openapi.twse.com.tw/v1/indicesReport/MFI94U",
     "https://www.twse.com.tw/indicesReport/MFI94U"
   ],
-  "updated_at": "2026-12-15T14:34:31+08:00",
+  "updated_at": "2026-12-16T12:18:32+08:00",
   "fetch_errors": [],
   "rows": [
     {
@@ -1459,6 +1459,11 @@
     {
       "date": "2026-12-14",
       "close": 85754.32,
+      "src": "openapi"
+    },
+    {
+      "date": "2026-12-15",
+      "close": 83609.51,
       "src": "openapi"
     }
   ]

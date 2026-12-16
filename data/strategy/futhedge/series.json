@@ -1,6 +1,6 @@
 {
   "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-  "updated_at": "2026-12-15T14:34:26+08:00",
+  "updated_at": "2026-12-16T12:18:27+08:00",
   "rows": [
     {
       "date": "2026-11-26",
@@ -103,6 +103,14 @@
       "taiex": 37028.17,
       "mtx": 37104.0,
       "tmf": 37104.0,
+      "mtx_month": "202612",
+      "tmf_month": "202612"
+    },
+    {
+      "date": "2026-12-15",
+      "taiex": 36102.06,
+      "mtx": 35984.0,
+      "tmf": 35984.0,
       "mtx_month": "202612",
       "tmf_month": "202612"
     }
