@@ -1,8 +1,105 @@
 {
-  "generated_at": "2026-12-17T03:25:24+08:00",
+  "generated_at": "2026-12-17T18:59:17+08:00",
   "lookback": 10,
-  "latest_stored_date": "2026-12-16",
+  "latest_stored_date": "2026-12-17",
   "days": [
+    {
+      "date": "2026-12-17",
+      "prev_from": "2026-12-03",
+      "prev_to": "2026-12-16",
+      "items": [
+        {
+          "code": "2368",
+          "name": "金像電",
+          "market": "上市",
+          "net_shares": 211512,
+          "net_lots": 211.512,
+          "close": 718.0,
+          "chg_pct": 9.95,
+          "amount": 151865616
+        },
+        {
+          "code": "7717",
+          "name": "萊德光電-KY",
+          "market": "上櫃",
+          "net_shares": 10000,
+          "net_lots": 10.0,
+          "close": 780.0,
+          "chg_pct": -2.86,
+          "amount": 7800000
+        },
+        {
+          "code": "8227",
+          "name": "巨有科技",
+          "market": "上櫃",
+          "net_shares": 33000,
+          "net_lots": 33.0,
+          "close": 187.0,
+          "chg_pct": 5.06,
+          "amount": 6171000
+        },
+        {
+          "code": "6643",
+          "name": "M31",
+          "market": "上櫃",
+          "net_shares": 5000,
+          "net_lots": 5.0,
+          "close": 326.5,
+          "chg_pct": 1.71,
+          "amount": 1632500
+        },
+        {
+          "code": "6907",
+          "name": "雅特力-KY",
+          "market": "上櫃",
+          "net_shares": 11000,
+          "net_lots": 11.0,
+          "close": 106.5,
+          "chg_pct": 9.68,
+          "amount": 1171500
+        },
+        {
+          "code": "6291",
+          "name": "沛亨",
+          "market": "上櫃",
+          "net_shares": 2000,
+          "net_lots": 2.0,
+          "close": 224.0,
+          "chg_pct": 3.94,
+          "amount": 448000
+        },
+        {
+          "code": "8054",
+          "name": "安國",
+          "market": "上櫃",
+          "net_shares": 5000,
+          "net_lots": 5.0,
+          "close": 62.2,
+          "chg_pct": 1.63,
+          "amount": 311000
+        },
+        {
+          "code": "2401",
+          "name": "凌陽",
+          "market": "上市",
+          "net_shares": 13000,
+          "net_lots": 13.0,
+          "close": 19.45,
+          "chg_pct": 1.83,
+          "amount": 252850
+        },
+        {
+          "code": "9938",
+          "name": "百和",
+          "market": "上市",
+          "net_shares": 1000,
+          "net_lots": 1.0,
+          "close": 30.2,
+          "chg_pct": 2.37,
+          "amount": 30200
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "prev_from": "2026-12-02",
@@ -1963,43 +2060,6 @@
           "close": 15.75,
           "chg_pct": -4.83,
           "amount": 31500
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "prev_from": "2026-11-05",
-      "prev_to": "2026-11-18",
-      "items": [
-        {
-          "code": "6664",
-          "name": "群翊",
-          "market": "上櫃",
-          "net_shares": 2000,
-          "net_lots": 2.0,
-          "close": 233.5,
-          "chg_pct": -6.41,
-          "amount": 467000
-        },
-        {
-          "code": "4968",
-          "name": "立積",
-          "market": "上市",
-          "net_shares": 2000,
-          "net_lots": 2.0,
-          "close": 70.9,
-          "chg_pct": -6.22,
-          "amount": 141800
-        },
-        {
-          "code": "2472",
-          "name": "立隆電",
-          "market": "上市",
-          "net_shares": 1000,
-          "net_lots": 1.0,
-          "close": 130.5,
-          "chg_pct": -9.69,
-          "amount": 130500
         }
       ]
     }

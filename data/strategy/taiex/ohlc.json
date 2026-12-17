@@ -3,7 +3,7 @@
     "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST",
     "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST"
   ],
-  "updated_at": "2026-12-16T18:59:13+08:00",
+  "updated_at": "2026-12-17T19:02:41+08:00",
   "fetch_errors": [],
   "rows": [
     {
@@ -13524,6 +13524,14 @@
       "high": 36947.41,
       "low": 34847.88,
       "close": 36866.52,
+      "src": "twse"
+    },
+    {
+      "date": "2026-12-17",
+      "open": 37487.85,
+      "high": 38411.45,
+      "low": 37487.85,
+      "close": 38267.23,
       "src": "twse"
     }
   ]

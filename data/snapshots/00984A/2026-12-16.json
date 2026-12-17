@@ -2,14 +2,14 @@
   "etf_ticker": "00984A",
   "as_of_date": "2026-12-16",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T03:24:27+08:00",
+  "fetched_at": "2026-12-17T18:57:02+08:00",
   "raw_file": "00984A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "a1d68bc64725713abb52b83fff2a0c7c0958f075290982a3307b653a4bad420e",
+  "raw_file_hash": "aac475f53f36253042598af49a51693098ce4a6fe069733d92d4fbcb83fea955",
   "holdings_count": 87,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://etf.allianzgi.com.tw/list-trade",
-    "fetched_at_upstream": "2026-12-16T12:09:32"
+    "fetched_at_upstream": "2026-12-17T09:29:08"
   },
   "holdings": [
     {
