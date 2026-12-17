@@ -2,7 +2,7 @@
   "etf_ticker": "00982A",
   "as_of_date": "2026-12-17",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T21:38:59+08:00",
+  "fetched_at": "2026-12-17T23:43:27+08:00",
   "raw_file": "00982A_2026-12-17_zdsetf.json",
   "raw_file_hash": "2e2d66fe2ed79bb955b7ef8fb070eff3ee24f999daf5720ab57eb320b5b8a0ae",
   "holdings_count": 55,

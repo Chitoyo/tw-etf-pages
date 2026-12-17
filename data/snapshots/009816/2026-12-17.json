@@ -2,7 +2,7 @@
   "etf_ticker": "009816",
   "as_of_date": "2026-12-17",
   "source": "kgi",
-  "fetched_at": "2026-12-17T21:39:27+08:00",
+  "fetched_at": "2026-12-17T23:43:58+08:00",
   "raw_file": "009816_2026-12-17_kgi.json",
   "raw_file_hash": "f6b6f660a167e8d06d16fd92c189bb64ef2d99c3d121935a353668aebc70e8df",
   "holdings_count": 50,

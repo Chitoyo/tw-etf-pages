@@ -2,7 +2,7 @@
   "etf_ticker": "00408A",
   "as_of_date": "2026-12-17",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T21:39:03+08:00",
+  "fetched_at": "2026-12-17T23:43:31+08:00",
   "raw_file": "00408A_2026-12-17_zdsetf.json",
   "raw_file_hash": "f6f2b1f3e69177410b8388ab11b97d2c67aeff1c61f63c0e957ff2980f68e5bd",
   "holdings_count": 40,
