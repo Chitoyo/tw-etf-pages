@@ -2,14 +2,14 @@
   "etf_ticker": "00406A",
   "as_of_date": "2026-12-18",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T18:56:58+08:00",
+  "fetched_at": "2026-12-17T21:38:53+08:00",
   "raw_file": "00406A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "75087f37ebf1f4572757371b202cee1dc8c4122ce5b92625d1f21f8a350f755f",
+  "raw_file_hash": "85eede19dcfe17093af896713931b4b586934bc2ad43527444445a328c0de662",
   "holdings_count": 57,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.ctbcinvestments.com/etfprod/00406A/pcf",
-    "fetched_at_upstream": "2026-12-17T10:07:17"
+    "fetched_at_upstream": "2026-12-17T12:48:03"
   },
   "holdings": [
     {

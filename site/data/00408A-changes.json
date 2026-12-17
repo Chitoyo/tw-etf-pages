@@ -518,10 +518,10 @@
           }
         },
         {
-          "stock_code": "6526",
-          "stock_name": "達發",
-          "curr_shares": 18000,
-          "prev_shares": 18000,
+          "stock_code": "6805",
+          "stock_name": "富世達",
+          "curr_shares": 10000,
+          "prev_shares": 10000,
           "shares_delta": 0,
           "curr_weight_pct": 1.17,
           "prev_weight_pct": 1.17,
@@ -536,10 +536,10 @@
           }
         },
         {
-          "stock_code": "6805",
-          "stock_name": "富世達",
-          "curr_shares": 10000,
-          "prev_shares": 10000,
+          "stock_code": "6526",
+          "stock_name": "達發",
+          "curr_shares": 18000,
+          "prev_shares": 18000,
           "shares_delta": 0,
           "curr_weight_pct": 1.17,
           "prev_weight_pct": 1.17,

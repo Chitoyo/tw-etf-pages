@@ -2,14 +2,14 @@
   "etf_ticker": "00994A",
   "as_of_date": "2026-12-17",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T18:57:05+08:00",
+  "fetched_at": "2026-12-17T21:39:04+08:00",
   "raw_file": "00994A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "04c4e58b5a3b359a56676678d75feda348f96ec8592873da99c285d46aa44956",
+  "raw_file_hash": "c2213ac5326d81c6f1d07fd631fc7a232fe1f5b876eac296f363945bb30956bd",
   "holdings_count": 35,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182",
-    "fetched_at_upstream": "2026-12-17T09:53:59"
+    "fetched_at_upstream": "2026-12-17T12:34:41"
   },
   "holdings": [
     {

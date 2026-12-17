@@ -2,14 +2,14 @@
   "etf_ticker": "00985A",
   "as_of_date": "2026-12-17",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T18:57:01+08:00",
+  "fetched_at": "2026-12-17T21:38:58+08:00",
   "raw_file": "00985A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "14307b15beb96f843619cb142d67867d947876f51102a7f1951bb7865eff8386",
+  "raw_file_hash": "58890a79ae6d65acc8c8925251ded38e3b9b21998f934a287c1d94e8352a41dc",
   "holdings_count": 50,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
-    "fetched_at_upstream": "2026-12-17T09:36:58"
+    "fetched_at_upstream": "2026-12-17T12:17:29"
   },
   "holdings": [
     {

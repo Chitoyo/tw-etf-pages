@@ -2,14 +2,14 @@
   "etf_ticker": "00405A",
   "as_of_date": "2026-12-17",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T18:56:57+08:00",
+  "fetched_at": "2026-12-17T21:38:52+08:00",
   "raw_file": "00405A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "048415d96fc4ef167837e87552078c07c1ebfda68d0d3278dacf389e65b8e6a8",
+  "raw_file_hash": "18dcdb1c38be7b52172f8a688b7b720c3f9cd7c4546ed0e785bcb601f42134d8",
   "holdings_count": 34,
   "placeholder_count": 3,
   "meta": {
     "source_url": "https://websys.fsit.com.tw/FubonETF/Trade/Assets.aspx?stkId=00405A&ddate=2026/12/18&lan=TW",
-    "fetched_at_upstream": "2026-12-17T10:06:32"
+    "fetched_at_upstream": "2026-12-17T12:47:18"
   },
   "holdings": [
     {

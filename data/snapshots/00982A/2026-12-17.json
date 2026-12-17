@@ -2,14 +2,14 @@
   "etf_ticker": "00982A",
   "as_of_date": "2026-12-17",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T18:57:02+08:00",
+  "fetched_at": "2026-12-17T21:38:59+08:00",
   "raw_file": "00982A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "6b22a510de78a18398345ff8f0d0effbe92ed2c70cbaf9826ef6f9b0ee942ed2",
+  "raw_file_hash": "2e2d66fe2ed79bb955b7ef8fb070eff3ee24f999daf5720ab57eb320b5b8a0ae",
   "holdings_count": 55,
   "placeholder_count": 5,
   "meta": {
     "source_url": "https://www.capitalfund.com.tw/etf/product/detail/399/portfolio",
-    "fetched_at_upstream": "2026-12-17T09:26:46"
+    "fetched_at_upstream": "2026-12-17T12:07:07"
   },
   "holdings": [
     {

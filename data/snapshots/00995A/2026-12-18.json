@@ -2,14 +2,14 @@
   "etf_ticker": "00995A",
   "as_of_date": "2026-12-18",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T18:57:06+08:00",
+  "fetched_at": "2026-12-17T21:39:04+08:00",
   "raw_file": "00995A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "7c8a82b54712cd32aa1955142a17280282c91a4d83da57421ba987e9ffea6160",
+  "raw_file_hash": "aae5fbcf21afb33ee067eb0ed46c776cb18c52e4f01b630e35deb9e9c73b4af6",
   "holdings_count": 57,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.ctbcinvestments.com/etfprod/00995A/pcf",
-    "fetched_at_upstream": "2026-12-17T09:56:00"
+    "fetched_at_upstream": "2026-12-17T12:36:51"
   },
   "holdings": [
     {

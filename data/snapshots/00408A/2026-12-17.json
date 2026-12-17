@@ -2,14 +2,14 @@
   "etf_ticker": "00408A",
   "as_of_date": "2026-12-17",
   "source": "zdsetf",
-  "fetched_at": "2026-12-17T18:57:05+08:00",
+  "fetched_at": "2026-12-17T21:39:03+08:00",
   "raw_file": "00408A_2026-12-17_zdsetf.json",
-  "raw_file_hash": "a64446496fd88ab4d53cafcdc9e14fc7d65d6eb3e68fc8fa91f0864d7c760917",
+  "raw_file_hash": "f6f2b1f3e69177410b8388ab11b97d2c67aeff1c61f63c0e957ff2980f68e5bd",
   "holdings_count": 40,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=183",
-    "fetched_at_upstream": "2026-12-17T10:09:16"
+    "fetched_at_upstream": "2026-12-17T12:49:54"
   },
   "holdings": [
     {
@@ -188,16 +188,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "6526",
-      "stock_name": "達發",
-      "shares": 18000,
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "shares": 10000,
       "weight_pct": 1.17,
       "is_placeholder": false
     },
     {
-      "stock_code": "6805",
-      "stock_name": "富世達",
-      "shares": 10000,
+      "stock_code": "6526",
+      "stock_name": "達發",
+      "shares": 18000,
       "weight_pct": 1.17,
       "is_placeholder": false
     },

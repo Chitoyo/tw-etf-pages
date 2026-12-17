@@ -2,9 +2,9 @@
   "etf_ticker": "00939",
   "as_of_date": "2026-12-17",
   "source": "uni_excel",
-  "fetched_at": "2026-12-17T18:57:20+08:00",
+  "fetched_at": "2026-12-17T21:39:20+08:00",
   "raw_file": "00939_2026-12-17_uni.xlsx",
-  "raw_file_hash": "a80018013f75183f9f1340ae92a9df7bd9dce5a36a68879415da112600b27d07",
+  "raw_file_hash": "2ed7ba9e895f45d3d7c2c159e4a0a5da86294b632df3fdc95e70075e74c81059",
   "holdings_count": 40,
   "placeholder_count": 0,
   "meta": {
