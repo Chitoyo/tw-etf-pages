@@ -2,7 +2,7 @@
   "etf_ticker": "00919",
   "as_of_date": "2026-12-18",
   "source": "capital",
-  "fetched_at": "2026-12-18T21:39:15+08:00",
+  "fetched_at": "2026-12-18T23:42:23+08:00",
   "raw_file": "00919_2026-12-18_capital.json",
   "raw_file_hash": "2d9df8d2ff01534d73bac4bc252666c1582111e2bd2e74dceeb912ba5467bf88",
   "holdings_count": 48,
