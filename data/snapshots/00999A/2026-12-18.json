@@ -2,14 +2,14 @@
   "etf_ticker": "00999A",
   "as_of_date": "2026-12-18",
   "source": "zdsetf",
-  "fetched_at": "2026-12-18T18:51:38+08:00",
+  "fetched_at": "2026-12-18T21:38:59+08:00",
   "raw_file": "00999A_2026-12-18_zdsetf.json",
-  "raw_file_hash": "903a509112649ecfecb89055c14ae28c5e17144568916ae22eebe8470a972483",
+  "raw_file_hash": "21e3fc1add427ba0d06e8cbc8c96517e83322d53afa5ff0d3f2b64bb0c82e668",
   "holdings_count": 59,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=Shareholding",
-    "fetched_at_upstream": "2026-12-18T10:00:42"
+    "fetched_at_upstream": "2026-12-18T12:40:31"
   },
   "holdings": [
     {

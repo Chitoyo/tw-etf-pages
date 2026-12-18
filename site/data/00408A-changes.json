@@ -301,10 +301,10 @@
           }
         },
         {
-          "stock_code": "5434",
-          "stock_name": "崇越",
-          "curr_shares": 91000,
-          "prev_shares": 91000,
+          "stock_code": "6223",
+          "stock_name": "旺矽科技",
+          "curr_shares": 10000,
+          "prev_shares": 10000,
           "shares_delta": 0,
           "curr_weight_pct": 3.19,
           "prev_weight_pct": 3.19,
@@ -319,10 +319,10 @@
           }
         },
         {
-          "stock_code": "6223",
-          "stock_name": "旺矽科技",
-          "curr_shares": 10000,
-          "prev_shares": 10000,
+          "stock_code": "5434",
+          "stock_name": "崇越",
+          "curr_shares": 91000,
+          "prev_shares": 91000,
           "shares_delta": 0,
           "curr_weight_pct": 3.19,
           "prev_weight_pct": 3.19,
@@ -535,10 +535,10 @@
           }
         },
         {
-          "stock_code": "2382",
-          "stock_name": "廣達電腦",
-          "curr_shares": 49000,
-          "prev_shares": 49000,
+          "stock_code": "6526",
+          "stock_name": "達發",
+          "curr_shares": 18000,
+          "prev_shares": 18000,
           "shares_delta": 0,
           "curr_weight_pct": 1.17,
           "prev_weight_pct": 1.17,
@@ -571,10 +571,10 @@
           }
         },
         {
-          "stock_code": "6526",
-          "stock_name": "達發",
-          "curr_shares": 18000,
-          "prev_shares": 18000,
+          "stock_code": "2382",
+          "stock_name": "廣達電腦",
+          "curr_shares": 49000,
+          "prev_shares": 49000,
           "shares_delta": 0,
           "curr_weight_pct": 1.17,
           "prev_weight_pct": 1.17,

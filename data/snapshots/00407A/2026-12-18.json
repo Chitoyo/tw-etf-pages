@@ -2,7 +2,7 @@
   "etf_ticker": "00407A",
   "as_of_date": "2026-12-18",
   "source": "kgi",
-  "fetched_at": "2026-12-18T18:51:34+08:00",
+  "fetched_at": "2026-12-18T21:38:55+08:00",
   "raw_file": "00407A_2026-12-18_kgi.json",
   "raw_file_hash": "bb64e0209d6684f6552427090a91695f8ce0868f90f1161219e317037aac8bed",
   "holdings_count": 50,

@@ -2,14 +2,14 @@
   "etf_ticker": "00404A",
   "as_of_date": "2026-12-21",
   "source": "zdsetf",
-  "fetched_at": "2026-12-18T18:51:32+08:00",
+  "fetched_at": "2026-12-18T21:38:52+08:00",
   "raw_file": "00404A_2026-12-18_zdsetf.json",
-  "raw_file_hash": "219f8e2109c15cf320976964f69eea698f85ffea1b511cd8db7a83e233017799",
+  "raw_file_hash": "05a6b2164c91eb94695524d5e8436afb56f359b56f95367d4167a956c2098f5e",
   "holdings_count": 50,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.abfunds.com.tw/zh-tw/etfs/pcf.TW00000404A5.html",
-    "fetched_at_upstream": "2026-12-18T10:06:58"
+    "fetched_at_upstream": "2026-12-18T12:46:45"
   },
   "holdings": [
     {

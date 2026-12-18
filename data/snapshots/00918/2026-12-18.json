@@ -2,7 +2,7 @@
   "etf_ticker": "00918",
   "as_of_date": "2026-12-18",
   "source": "uobam",
-  "fetched_at": "2026-12-18T18:51:57+08:00",
+  "fetched_at": "2026-12-18T21:39:14+08:00",
   "raw_file": "00918_2026-12-18_uobam.json",
   "raw_file_hash": "ee47cc61adeca2dc8e1b668356e00a1ae17af728d1c165f114598c2fc0301596",
   "holdings_count": 30,

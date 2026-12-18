@@ -2,14 +2,14 @@
   "etf_ticker": "00994A",
   "as_of_date": "2026-12-18",
   "source": "zdsetf",
-  "fetched_at": "2026-12-18T18:51:43+08:00",
+  "fetched_at": "2026-12-18T21:39:02+08:00",
   "raw_file": "00994A_2026-12-18_zdsetf.json",
-  "raw_file_hash": "3bb3691e911e024c34ec431644d0ccc842fcaf8355d84e624a12acb09e6d51c9",
+  "raw_file_hash": "ce4d81ca462196219789b1ee63fa9e5e7ac8a9f42404f344706b73756eeb3eba",
   "holdings_count": 32,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182",
-    "fetched_at_upstream": "2026-12-18T09:55:02"
+    "fetched_at_upstream": "2026-12-18T12:34:49"
   },
   "holdings": [
     {
@@ -153,16 +153,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "3081",
-      "stock_name": "聯亞",
-      "shares": 18000,
+      "stock_code": "2303",
+      "stock_name": "聯電",
+      "shares": 310000,
       "weight_pct": 1.03,
       "is_placeholder": false
     },
     {
-      "stock_code": "2303",
-      "stock_name": "聯電",
-      "shares": 310000,
+      "stock_code": "3081",
+      "stock_name": "聯亞",
+      "shares": 18000,
       "weight_pct": 1.03,
       "is_placeholder": false
     },

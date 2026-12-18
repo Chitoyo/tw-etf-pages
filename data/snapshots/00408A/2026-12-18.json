@@ -2,14 +2,14 @@
   "etf_ticker": "00408A",
   "as_of_date": "2026-12-18",
   "source": "zdsetf",
-  "fetched_at": "2026-12-18T18:51:43+08:00",
+  "fetched_at": "2026-12-18T21:39:02+08:00",
   "raw_file": "00408A_2026-12-18_zdsetf.json",
-  "raw_file_hash": "473cf2993856201a3f684702fc435e35e1cdabc6d90b375d6a3089a7303f9e97",
+  "raw_file_hash": "e54b4635a0155ec45aba5b37eb154e1ca7b2eeb718186e6ba5ad44562b5b910e",
   "holdings_count": 39,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=183",
-    "fetched_at_upstream": "2026-12-18T10:10:32"
+    "fetched_at_upstream": "2026-12-18T12:50:15"
   },
   "holdings": [
     {
@@ -83,16 +83,16 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "5434",
-      "stock_name": "崇越",
-      "shares": 91000,
+      "stock_code": "6223",
+      "stock_name": "旺矽科技",
+      "shares": 10000,
       "weight_pct": 3.19,
       "is_placeholder": false
     },
     {
-      "stock_code": "6223",
-      "stock_name": "旺矽科技",
-      "shares": 10000,
+      "stock_code": "5434",
+      "stock_name": "崇越",
+      "shares": 91000,
       "weight_pct": 3.19,
       "is_placeholder": false
     },
@@ -195,9 +195,9 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "2382",
-      "stock_name": "廣達電腦",
-      "shares": 49000,
+      "stock_code": "6526",
+      "stock_name": "達發",
+      "shares": 18000,
       "weight_pct": 1.17,
       "is_placeholder": false
     },
@@ -209,9 +209,9 @@
       "is_placeholder": false
     },
     {
-      "stock_code": "6526",
-      "stock_name": "達發",
-      "shares": 18000,
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "shares": 49000,
       "weight_pct": 1.17,
       "is_placeholder": false
     },
