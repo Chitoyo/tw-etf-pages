@@ -1,0 +1,1898 @@
+{
+  "data_date": "20261218",
+  "definition": "TDCC 集保戶股權分散表 持股分級15（1,000,001股以上＝千張大戶）",
+  "source": "https://opendata.tdcc.com.tw/getOD.ashx?id=1-5",
+  "updated_at": "2026-12-19T17:06:55+08:00",
+  "stocks": {
+    "1101": {
+      "big_holders": 387,
+      "big_shares": 3837152265,
+      "big_pct": 51.0,
+      "total_holders": 509364,
+      "total_shares": 7523181742
+    },
+    "1102": {
+      "big_holders": 204,
+      "big_shares": 2832763485,
+      "big_pct": 79.87,
+      "total_holders": 99127,
+      "total_shares": 3546562881
+    },
+    "1210": {
+      "big_holders": 70,
+      "big_shares": 549339498,
+      "big_pct": 61.39,
+      "total_holders": 98420,
+      "total_shares": 894767222
+    },
+    "1215": {
+      "big_holders": 14,
+      "big_shares": 153166334,
+      "big_pct": 51.95,
+      "total_holders": 97438,
+      "total_shares": 294790098
+    },
+    "1216": {
+      "big_holders": 463,
+      "big_shares": 4933236254,
+      "big_pct": 86.82,
+      "total_holders": 131517,
+      "total_shares": 5682015421
+    },
+    "1229": {
+      "big_holders": 83,
+      "big_shares": 1171914491,
+      "big_pct": 63.97,
+      "total_holders": 99945,
+      "total_shares": 1831879881
+    },
+    "1232": {
+      "big_holders": 6,
+      "big_shares": 115218803,
+      "big_pct": 72.02,
+      "total_holders": 15904,
+      "total_shares": 159974915
+    },
+    "1301": {
+      "big_holders": 307,
+      "big_shares": 4620997553,
+      "big_pct": 72.59,
+      "total_holders": 311150,
+      "total_shares": 6365740781
+    },
+    "1303": {
+      "big_holders": 392,
+      "big_shares": 6536948734,
+      "big_pct": 82.42,
+      "total_holders": 364487,
+      "total_shares": 7930821589
+    },
+    "1319": {
+      "big_holders": 59,
+      "big_shares": 438550901,
+      "big_pct": 74.14,
+      "total_holders": 30963,
+      "total_shares": 591477068
+    },
+    "1326": {
+      "big_holders": 290,
+      "big_shares": 4759866423,
+      "big_pct": 81.2,
+      "total_holders": 180145,
+      "total_shares": 5861186291
+    },
+    "1402": {
+      "big_holders": 259,
+      "big_shares": 4638189710,
+      "big_pct": 86.64,
+      "total_holders": 86850,
+      "total_shares": 5352875227
+    },
+    "1409": {
+      "big_holders": 114,
+      "big_shares": 938229532,
+      "big_pct": 57.97,
+      "total_holders": 150390,
+      "total_shares": 1618409286
+    },
+    "1476": {
+      "big_holders": 53,
+      "big_shares": 203092472,
+      "big_pct": 74.02,
+      "total_holders": 16643,
+      "total_shares": 274367111
+    },
+    "1477": {
+      "big_holders": 42,
+      "big_shares": 140807579,
+      "big_pct": 57.07,
+      "total_holders": 21343,
+      "total_shares": 246693713
+    },
+    "1513": {
+      "big_holders": 37,
+      "big_shares": 202440435,
+      "big_pct": 40.23,
+      "total_holders": 153871,
+      "total_shares": 503112515
+    },
+    "1519": {
+      "big_holders": 45,
+      "big_shares": 234970984,
+      "big_pct": 67.62,
+      "total_holders": 86691,
+      "total_shares": 347468929
+    },
+    "1560": {
+      "big_holders": 28,
+      "big_shares": 73991431,
+      "big_pct": 48.57,
+      "total_holders": 28760,
+      "total_shares": 152314941
+    },
+    "1590": {
+      "big_holders": 37,
+      "big_shares": 113209688,
+      "big_pct": 56.6,
+      "total_holders": 14579,
+      "total_shares": 199999998
+    },
+    "1605": {
+      "big_holders": 200,
+      "big_shares": 3133461589,
+      "big_pct": 70.71,
+      "total_holders": 249449,
+      "total_shares": 4431332948
+    },
+    "1709": {
+      "big_holders": 57,
+      "big_shares": 275964631,
+      "big_pct": 57.85,
+      "total_holders": 51843,
+      "total_shares": 477016272
+    },
+    "1717": {
+      "big_holders": 111,
+      "big_shares": 709667120,
+      "big_pct": 59.92,
+      "total_holders": 97798,
+      "total_shares": 1184245483
+    },
+    "1727": {
+      "big_holders": 12,
+      "big_shares": 61555652,
+      "big_pct": 48.08,
+      "total_holders": 25714,
+      "total_shares": 128019559
+    },
+    "1785": {
+      "big_holders": 53,
+      "big_shares": 199619907,
+      "big_pct": 33.49,
+      "total_holders": 135545,
+      "total_shares": 595950743
+    },
+    "1802": {
+      "big_holders": 103,
+      "big_shares": 2249440609,
+      "big_pct": 77.35,
+      "total_holders": 192415,
+      "total_shares": 2908060800
+    },
+    "1815": {
+      "big_holders": 52,
+      "big_shares": 256985878,
+      "big_pct": 41.81,
+      "total_holders": 187071,
+      "total_shares": 614627462
+    },
+    "2002": {
+      "big_holders": 470,
+      "big_shares": 7833912588,
+      "big_pct": 49.78,
+      "total_holders": 1289088,
+      "total_shares": 15734860997
+    },
+    "2006": {
+      "big_holders": 92,
+      "big_shares": 547028241,
+      "big_pct": 74.91,
+      "total_holders": 57080,
+      "total_shares": 730213818
+    },
+    "2015": {
+      "big_holders": 91,
+      "big_shares": 474963919,
+      "big_pct": 81.66,
+      "total_holders": 11585,
+      "total_shares": 581599424
+    },
+    "2027": {
+      "big_holders": 210,
+      "big_shares": 1949188393,
+      "big_pct": 75.42,
+      "total_holders": 97987,
+      "total_shares": 2584260615
+    },
+    "2049": {
+      "big_holders": 58,
+      "big_shares": 210944050,
+      "big_pct": 59.62,
+      "total_holders": 66409,
+      "total_shares": 353792240
+    },
+    "2059": {
+      "big_holders": 15,
+      "big_shares": 52105825,
+      "big_pct": 54.67,
+      "total_holders": 89913,
+      "total_shares": 95297072
+    },
+    "2105": {
+      "big_holders": 160,
+      "big_shares": 2544946212,
+      "big_pct": 78.51,
+      "total_holders": 78110,
+      "total_shares": 3241415536
+    },
+    "2206": {
+      "big_holders": 61,
+      "big_shares": 636082532,
+      "big_pct": 82.21,
+      "total_holders": 66761,
+      "total_shares": 773675604
+    },
+    "2207": {
+      "big_holders": 53,
+      "big_shares": 464936138,
+      "big_pct": 83.45,
+      "total_holders": 11947,
+      "total_shares": 557102768
+    },
+    "2211": {
+      "big_holders": 34,
+      "big_shares": 317236209,
+      "big_pct": 76.05,
+      "total_holders": 25110,
+      "total_shares": 417091463
+    },
+    "2301": {
+      "big_holders": 262,
+      "big_shares": 1684867967,
+      "big_pct": 74.02,
+      "total_holders": 199277,
+      "total_shares": 2276107763
+    },
+    "2303": {
+      "big_holders": 639,
+      "big_shares": 8235306076,
+      "big_pct": 65.51,
+      "total_holders": 1185346,
+      "total_shares": 12569520480
+    },
+    "2308": {
+      "big_holders": 250,
+      "big_shares": 1883136274,
+      "big_pct": 72.49,
+      "total_holders": 739677,
+      "total_shares": 2597543329
+    },
+    "2313": {
+      "big_holders": 112,
+      "big_shares": 674575375,
+      "big_pct": 54.67,
+      "total_holders": 285404,
+      "total_shares": 1233820589
+    },
+    "2316": {
+      "big_holders": 21,
+      "big_shares": 99168163,
+      "big_pct": 54.26,
+      "total_holders": 63401,
+      "total_shares": 182740536
+    },
+    "2317": {
+      "big_holders": 826,
+      "big_shares": 9343707488,
+      "big_pct": 66.38,
+      "total_holders": 1131847,
+      "total_shares": 14075746497
+    },
+    "2324": {
+      "big_holders": 303,
+      "big_shares": 2399629707,
+      "big_pct": 54.44,
+      "total_holders": 328471,
+      "total_shares": 4407146625
+    },
+    "2327": {
+      "big_holders": 188,
+      "big_shares": 1196778067,
+      "big_pct": 58.0,
+      "total_holders": 675407,
+      "total_shares": 2063128462
+    },
+    "2330": {
+      "big_holders": 1467,
+      "big_shares": 21804756662,
+      "big_pct": 84.08,
+      "total_holders": 3397562,
+      "total_shares": 25932364970
+    },
+    "2344": {
+      "big_holders": 292,
+      "big_shares": 2981896164,
+      "big_pct": 63.16,
+      "total_holders": 581810,
+      "total_shares": 4720490802
+    },
+    "2345": {
+      "big_holders": 96,
+      "big_shares": 324482604,
+      "big_pct": 57.82,
+      "total_holders": 115659,
+      "total_shares": 561117897
+    },
+    "2347": {
+      "big_holders": 157,
+      "big_shares": 1421149156,
+      "big_pct": 85.2,
+      "total_holders": 41157,
+      "total_shares": 1667946968
+    },
+    "2351": {
+      "big_holders": 44,
+      "big_shares": 123389824,
+      "big_pct": 62.08,
+      "total_holders": 23936,
+      "total_shares": 198736675
+    },
+    "2352": {
+      "big_holders": 79,
+      "big_shares": 685504604,
+      "big_pct": 43.37,
+      "total_holders": 191511,
+      "total_shares": 1580506505
+    },
+    "2353": {
+      "big_holders": 162,
+      "big_shares": 1083932769,
+      "big_pct": 35.56,
+      "total_holders": 376622,
+      "total_shares": 3047853828
+    },
+    "2355": {
+      "big_holders": 51,
+      "big_shares": 168570764,
+      "big_pct": 42.4,
+      "total_holders": 71482,
+      "total_shares": 397495420
+    },
+    "2356": {
+      "big_holders": 206,
+      "big_shares": 2510145058,
+      "big_pct": 69.96,
+      "total_holders": 242574,
+      "total_shares": 3587475066
+    },
+    "2357": {
+      "big_holders": 104,
+      "big_shares": 484058800,
+      "big_pct": 65.17,
+      "total_holders": 111785,
+      "total_shares": 742760280
+    },
+    "2360": {
+      "big_holders": 74,
+      "big_shares": 228749100,
+      "big_pct": 53.79,
+      "total_holders": 44903,
+      "total_shares": 425245742
+    },
+    "2368": {
+      "big_holders": 59,
+      "big_shares": 362005496,
+      "big_pct": 67.98,
+      "total_holders": 139810,
+      "total_shares": 532451280
+    },
+    "2376": {
+      "big_holders": 93,
+      "big_shares": 467818011,
+      "big_pct": 64.98,
+      "total_holders": 100276,
+      "total_shares": 719888886
+    },
+    "2377": {
+      "big_holders": 103,
+      "big_shares": 534873137,
+      "big_pct": 63.3,
+      "total_holders": 84868,
+      "total_shares": 844856199
+    },
+    "2379": {
+      "big_holders": 87,
+      "big_shares": 304170671,
+      "big_pct": 59.0,
+      "total_holders": 79429,
+      "total_shares": 515512641
+    },
+    "2382": {
+      "big_holders": 282,
+      "big_shares": 3348854704,
+      "big_pct": 81.52,
+      "total_holders": 281438,
+      "total_shares": 4107627432
+    },
+    "2383": {
+      "big_holders": 54,
+      "big_shares": 189816168,
+      "big_pct": 52.97,
+      "total_holders": 175908,
+      "total_shares": 358321114
+    },
+    "2385": {
+      "big_holders": 96,
+      "big_shares": 525913871,
+      "big_pct": 69.18,
+      "total_holders": 49559,
+      "total_shares": 760121188
+    },
+    "2393": {
+      "big_holders": 68,
+      "big_shares": 260455838,
+      "big_pct": 58.74,
+      "total_holders": 50193,
+      "total_shares": 443393086
+    },
+    "2395": {
+      "big_holders": 98,
+      "big_shares": 661972635,
+      "big_pct": 76.11,
+      "total_holders": 34779,
+      "total_shares": 869746203
+    },
+    "2404": {
+      "big_holders": 31,
+      "big_shares": 79175951,
+      "big_pct": 41.54,
+      "total_holders": 66279,
+      "total_shares": 190586698
+    },
+    "2408": {
+      "big_holders": 158,
+      "big_shares": 2684841707,
+      "big_pct": 77.81,
+      "total_holders": 418540,
+      "total_shares": 3450205894
+    },
+    "2409": {
+      "big_holders": 331,
+      "big_shares": 3072988690,
+      "big_pct": 40.71,
+      "total_holders": 705339,
+      "total_shares": 7547098972
+    },
+    "2412": {
+      "big_holders": 304,
+      "big_shares": 6133381176,
+      "big_pct": 79.06,
+      "total_holders": 286723,
+      "total_shares": 7757446545
+    },
+    "2421": {
+      "big_holders": 44,
+      "big_shares": 145266865,
+      "big_pct": 50.62,
+      "total_holders": 53113,
+      "total_shares": 286943669
+    },
+    "2441": {
+      "big_holders": 35,
+      "big_shares": 359347119,
+      "big_pct": 63.17,
+      "total_holders": 59213,
+      "total_shares": 568845921
+    },
+    "2449": {
+      "big_holders": 130,
+      "big_shares": 651210308,
+      "big_pct": 50.72,
+      "total_holders": 306278,
+      "total_shares": 1283882318
+    },
+    "2451": {
+      "big_holders": 33,
+      "big_shares": 301446398,
+      "big_pct": 69.89,
+      "total_holders": 41392,
+      "total_shares": 431294675
+    },
+    "2454": {
+      "big_holders": 221,
+      "big_shares": 980118854,
+      "big_pct": 61.06,
+      "total_holders": 840613,
+      "total_shares": 1604923907
+    },
+    "2455": {
+      "big_holders": 27,
+      "big_shares": 56871618,
+      "big_pct": 29.73,
+      "total_holders": 72455,
+      "total_shares": 191260738
+    },
+    "2458": {
+      "big_holders": 37,
+      "big_shares": 152679841,
+      "big_pct": 50.24,
+      "total_holders": 63267,
+      "total_shares": 303880392
+    },
+    "2464": {
+      "big_holders": 27,
+      "big_shares": 85382525,
+      "big_pct": 37.24,
+      "total_holders": 95245,
+      "total_shares": 229261886
+    },
+    "2466": {
+      "big_holders": 34,
+      "big_shares": 138457239,
+      "big_pct": 79.82,
+      "total_holders": 8897,
+      "total_shares": 173458697
+    },
+    "2467": {
+      "big_holders": 29,
+      "big_shares": 94621890,
+      "big_pct": 58.37,
+      "total_holders": 50699,
+      "total_shares": 162096058
+    },
+    "2472": {
+      "big_holders": 20,
+      "big_shares": 70032632,
+      "big_pct": 42.51,
+      "total_holders": 41090,
+      "total_shares": 164735137
+    },
+    "2474": {
+      "big_holders": 47,
+      "big_shares": 356496761,
+      "big_pct": 70.35,
+      "total_holders": 46200,
+      "total_shares": 506676068
+    },
+    "2478": {
+      "big_holders": 21,
+      "big_shares": 62292980,
+      "big_pct": 43.04,
+      "total_holders": 63078,
+      "total_shares": 144731339
+    },
+    "2481": {
+      "big_holders": 46,
+      "big_shares": 184815583,
+      "big_pct": 48.36,
+      "total_holders": 105374,
+      "total_shares": 382114927
+    },
+    "2501": {
+      "big_holders": 79,
+      "big_shares": 844930436,
+      "big_pct": 72.86,
+      "total_holders": 43233,
+      "total_shares": 1159561059
+    },
+    "2504": {
+      "big_holders": 112,
+      "big_shares": 839648340,
+      "big_pct": 71.15,
+      "total_holders": 89562,
+      "total_shares": 1180000000
+    },
+    "2542": {
+      "big_holders": 114,
+      "big_shares": 1354889381,
+      "big_pct": 62.92,
+      "total_holders": 106008,
+      "total_shares": 2153083539
+    },
+    "2548": {
+      "big_holders": 46,
+      "big_shares": 137291012,
+      "big_pct": 40.89,
+      "total_holders": 38100,
+      "total_shares": 335704631
+    },
+    "2597": {
+      "big_holders": 27,
+      "big_shares": 245960406,
+      "big_pct": 79.15,
+      "total_holders": 11072,
+      "total_shares": 310716000
+    },
+    "2603": {
+      "big_holders": 221,
+      "big_shares": 1565283956,
+      "big_pct": 72.29,
+      "total_holders": 246357,
+      "total_shares": 2165042996
+    },
+    "2606": {
+      "big_holders": 82,
+      "big_shares": 631543130,
+      "big_pct": 74.73,
+      "total_holders": 44142,
+      "total_shares": 845055712
+    },
+    "2607": {
+      "big_holders": 40,
+      "big_shares": 389469054,
+      "big_pct": 72.99,
+      "total_holders": 37785,
+      "total_shares": 533570547
+    },
+    "2609": {
+      "big_holders": 192,
+      "big_shares": 2261373034,
+      "big_pct": 64.75,
+      "total_holders": 318531,
+      "total_shares": 3492104270
+    },
+    "2610": {
+      "big_holders": 290,
+      "big_shares": 4622744382,
+      "big_pct": 75.22,
+      "total_holders": 214590,
+      "total_shares": 6144988558
+    },
+    "2615": {
+      "big_holders": 171,
+      "big_shares": 2445971210,
+      "big_pct": 87.16,
+      "total_holders": 87697,
+      "total_shares": 2806146293
+    },
+    "2618": {
+      "big_holders": 453,
+      "big_shares": 4471907834,
+      "big_pct": 82.8,
+      "total_holders": 172423,
+      "total_shares": 5400444335
+    },
+    "2633": {
+      "big_holders": 142,
+      "big_shares": 4805959107,
+      "big_pct": 85.38,
+      "total_holders": 102743,
+      "total_shares": 5628293058
+    },
+    "2637": {
+      "big_holders": 89,
+      "big_shares": 591482416,
+      "big_pct": 79.24,
+      "total_holders": 21656,
+      "total_shares": 746409199
+    },
+    "2645": {
+      "big_holders": 14,
+      "big_shares": 296947241,
+      "big_pct": 79.27,
+      "total_holders": 28798,
+      "total_shares": 374570962
+    },
+    "2801": {
+      "big_holders": 575,
+      "big_shares": 8993573178,
+      "big_pct": 74.57,
+      "total_holders": 284983,
+      "total_shares": 12060197409
+    },
+    "2845": {
+      "big_holders": 245,
+      "big_shares": 3466381618,
+      "big_pct": 70.4,
+      "total_holders": 101355,
+      "total_shares": 4923424883
+    },
+    "2850": {
+      "big_holders": 45,
+      "big_shares": 182132497,
+      "big_pct": 57.64,
+      "total_holders": 17878,
+      "total_shares": 315963300
+    },
+    "2851": {
+      "big_holders": 63,
+      "big_shares": 539946155,
+      "big_pct": 67.46,
+      "total_holders": 27167,
+      "total_shares": 800388750
+    },
+    "2855": {
+      "big_holders": 102,
+      "big_shares": 1168863628,
+      "big_pct": 72.98,
+      "total_holders": 55138,
+      "total_shares": 1601414478
+    },
+    "2880": {
+      "big_holders": 559,
+      "big_shares": 11260319568,
+      "big_pct": 80.1,
+      "total_holders": 470164,
+      "total_shares": 14056134739
+    },
+    "2881": {
+      "big_holders": 505,
+      "big_shares": 11860767331,
+      "big_pct": 84.67,
+      "total_holders": 384582,
+      "total_shares": 14007364952
+    },
+    "2882": {
+      "big_holders": 679,
+      "big_shares": 12258706053,
+      "big_pct": 83.56,
+      "total_holders": 401039,
+      "total_shares": 14669210128
+    },
+    "2883": {
+      "big_holders": 837,
+      "big_shares": 11142389253,
+      "big_pct": 65.64,
+      "total_holders": 725637,
+      "total_shares": 16974612475
+    },
+    "2884": {
+      "big_holders": 943,
+      "big_shares": 12563330940,
+      "big_pct": 70.88,
+      "total_holders": 621122,
+      "total_shares": 17723510471
+    },
+    "2885": {
+      "big_holders": 749,
+      "big_shares": 11356364947,
+      "big_pct": 80.47,
+      "total_holders": 458139,
+      "total_shares": 14110832053
+    },
+    "2886": {
+      "big_holders": 474,
+      "big_shares": 12220415914,
+      "big_pct": 82.38,
+      "total_holders": 450655,
+      "total_shares": 14833378282
+    },
+    "2887": {
+      "big_holders": 1271,
+      "big_shares": 18059459485,
+      "big_pct": 71.9,
+      "total_holders": 716747,
+      "total_shares": 25115061997
+    },
+    "2890": {
+      "big_holders": 831,
+      "big_shares": 12071004401,
+      "big_pct": 78.27,
+      "total_holders": 469353,
+      "total_shares": 15422168721
+    },
+    "2891": {
+      "big_holders": 950,
+      "big_shares": 15569503818,
+      "big_pct": 79.12,
+      "total_holders": 588073,
+      "total_shares": 19675932806
+    },
+    "2892": {
+      "big_holders": 759,
+      "big_shares": 9952754392,
+      "big_pct": 69.21,
+      "total_holders": 431679,
+      "total_shares": 14379468650
+    },
+    "2903": {
+      "big_holders": 85,
+      "big_shares": 1073820185,
+      "big_pct": 75.78,
+      "total_holders": 58717,
+      "total_shares": 1416940589
+    },
+    "2912": {
+      "big_holders": 73,
+      "big_shares": 819397984,
+      "big_pct": 78.81,
+      "total_holders": 74978,
+      "total_shares": 1039622255
+    },
+    "2915": {
+      "big_holders": 90,
+      "big_shares": 703063973,
+      "big_pct": 63.66,
+      "total_holders": 57107,
+      "total_shares": 1104318772
+    },
+    "3005": {
+      "big_holders": 72,
+      "big_shares": 431547498,
+      "big_pct": 68.95,
+      "total_holders": 46005,
+      "total_shares": 625799800
+    },
+    "3008": {
+      "big_holders": 13,
+      "big_shares": 53644448,
+      "big_pct": 40.75,
+      "total_holders": 156230,
+      "total_shares": 131617842
+    },
+    "3010": {
+      "big_holders": 34,
+      "big_shares": 134196681,
+      "big_pct": 51.72,
+      "total_holders": 49648,
+      "total_shares": 259436817
+    },
+    "3014": {
+      "big_holders": 11,
+      "big_shares": 35932720,
+      "big_pct": 21.65,
+      "total_holders": 55353,
+      "total_shares": 165954124
+    },
+    "3017": {
+      "big_holders": 51,
+      "big_shares": 213846854,
+      "big_pct": 54.07,
+      "total_holders": 119933,
+      "total_shares": 395449207
+    },
+    "3023": {
+      "big_holders": 49,
+      "big_shares": 135858279,
+      "big_pct": 56.59,
+      "total_holders": 52160,
+      "total_shares": 240069014
+    },
+    "3026": {
+      "big_holders": 26,
+      "big_shares": 60972255,
+      "big_pct": 36.75,
+      "total_holders": 88458,
+      "total_shares": 165890318
+    },
+    "3028": {
+      "big_holders": 28,
+      "big_shares": 100713469,
+      "big_pct": 38.59,
+      "total_holders": 57222,
+      "total_shares": 260965193
+    },
+    "3029": {
+      "big_holders": 22,
+      "big_shares": 66918851,
+      "big_pct": 40.06,
+      "total_holders": 60862,
+      "total_shares": 167005212
+    },
+    "3030": {
+      "big_holders": 22,
+      "big_shares": 123548349,
+      "big_pct": 52.3,
+      "total_holders": 35631,
+      "total_shares": 236216000
+    },
+    "3034": {
+      "big_holders": 104,
+      "big_shares": 362799095,
+      "big_pct": 59.32,
+      "total_holders": 84884,
+      "total_shares": 611511469
+    },
+    "3036": {
+      "big_holders": 128,
+      "big_shares": 1069098686,
+      "big_pct": 79.22,
+      "total_holders": 82809,
+      "total_shares": 1349436569
+    },
+    "3037": {
+      "big_holders": 200,
+      "big_shares": 1107725836,
+      "big_pct": 67.37,
+      "total_holders": 371289,
+      "total_shares": 1644240719
+    },
+    "3042": {
+      "big_holders": 49,
+      "big_shares": 160101007,
+      "big_pct": 46.67,
+      "total_holders": 91142,
+      "total_shares": 342992971
+    },
+    "3044": {
+      "big_holders": 88,
+      "big_shares": 357801462,
+      "big_pct": 68.07,
+      "total_holders": 31372,
+      "total_shares": 525605898
+    },
+    "3045": {
+      "big_holders": 258,
+      "big_shares": 3381497211,
+      "big_pct": 89.86,
+      "total_holders": 58756,
+      "total_shares": 3763050267
+    },
+    "3081": {
+      "big_holders": 11,
+      "big_shares": 28905516,
+      "big_pct": 28.37,
+      "total_holders": 97396,
+      "total_shares": 101869004
+    },
+    "3090": {
+      "big_holders": 20,
+      "big_shares": 151561670,
+      "big_pct": 52.7,
+      "total_holders": 73185,
+      "total_shares": 287567150
+    },
+    "3105": {
+      "big_holders": 59,
+      "big_shares": 253131952,
+      "big_pct": 59.7,
+      "total_holders": 92545,
+      "total_shares": 423940384
+    },
+    "3131": {
+      "big_holders": 5,
+      "big_shares": 9964306,
+      "big_pct": 32.76,
+      "total_holders": 34522,
+      "total_shares": 30413601
+    },
+    "3149": {
+      "big_holders": 25,
+      "big_shares": 51823840,
+      "big_pct": 18.1,
+      "total_holders": 70000,
+      "total_shares": 286233604
+    },
+    "3167": {
+      "big_holders": 15,
+      "big_shares": 36132198,
+      "big_pct": 39.51,
+      "total_holders": 38805,
+      "total_shares": 91436795
+    },
+    "3189": {
+      "big_holders": 50,
+      "big_shares": 341153780,
+      "big_pct": 64.74,
+      "total_holders": 162413,
+      "total_shares": 526900160
+    },
+    "3211": {
+      "big_holders": 13,
+      "big_shares": 56620132,
+      "big_pct": 36.41,
+      "total_holders": 85152,
+      "total_shares": 155479823
+    },
+    "3227": {
+      "big_holders": 15,
+      "big_shares": 41044895,
+      "big_pct": 27.02,
+      "total_holders": 55649,
+      "total_shares": 151898342
+    },
+    "3231": {
+      "big_holders": 317,
+      "big_shares": 2201837533,
+      "big_pct": 64.19,
+      "total_holders": 344839,
+      "total_shares": 3429842250
+    },
+    "3260": {
+      "big_holders": 33,
+      "big_shares": 102206684,
+      "big_pct": 28.67,
+      "total_holders": 148562,
+      "total_shares": 356463418
+    },
+    "3264": {
+      "big_holders": 64,
+      "big_shares": 243815202,
+      "big_pct": 49.74,
+      "total_holders": 107885,
+      "total_shares": 490170076
+    },
+    "3293": {
+      "big_holders": 47,
+      "big_shares": 146583938,
+      "big_pct": 52.01,
+      "total_holders": 81722,
+      "total_shares": 281801560
+    },
+    "3363": {
+      "big_holders": 11,
+      "big_shares": 27653683,
+      "big_pct": 24.33,
+      "total_holders": 75479,
+      "total_shares": 113640567
+    },
+    "3374": {
+      "big_holders": 15,
+      "big_shares": 154043181,
+      "big_pct": 56.76,
+      "total_holders": 66622,
+      "total_shares": 271364316
+    },
+    "3406": {
+      "big_holders": 20,
+      "big_shares": 56398783,
+      "big_pct": 47.68,
+      "total_holders": 36843,
+      "total_shares": 118277503
+    },
+    "3443": {
+      "big_holders": 15,
+      "big_shares": 73974828,
+      "big_pct": 55.2,
+      "total_holders": 67051,
+      "total_shares": 134011911
+    },
+    "3491": {
+      "big_holders": 8,
+      "big_shares": 15123912,
+      "big_pct": 21.95,
+      "total_holders": 58579,
+      "total_shares": 68875293
+    },
+    "3529": {
+      "big_holders": 16,
+      "big_shares": 26617522,
+      "big_pct": 35.63,
+      "total_holders": 25828,
+      "total_shares": 74686492
+    },
+    "3533": {
+      "big_holders": 17,
+      "big_shares": 55586015,
+      "big_pct": 49.39,
+      "total_holders": 27668,
+      "total_shares": 112534691
+    },
+    "3563": {
+      "big_holders": 5,
+      "big_shares": 22080025,
+      "big_pct": 34.52,
+      "total_holders": 36659,
+      "total_shares": 63960858
+    },
+    "3596": {
+      "big_holders": 30,
+      "big_shares": 128479362,
+      "big_pct": 58.3,
+      "total_holders": 25559,
+      "total_shares": 220354321
+    },
+    "3653": {
+      "big_holders": 23,
+      "big_shares": 88171322,
+      "big_pct": 59.89,
+      "total_holders": 40204,
+      "total_shares": 147203558
+    },
+    "3661": {
+      "big_holders": 5,
+      "big_shares": 5581124,
+      "big_pct": 6.45,
+      "total_holders": 81950,
+      "total_shares": 86414264
+    },
+    "3665": {
+      "big_holders": 31,
+      "big_shares": 86406873,
+      "big_pct": 43.29,
+      "total_holders": 64282,
+      "total_shares": 199578405
+    },
+    "3693": {
+      "big_holders": 5,
+      "big_shares": 15752802,
+      "big_pct": 36.64,
+      "total_holders": 25066,
+      "total_shares": 42990694
+    },
+    "3702": {
+      "big_holders": 188,
+      "big_shares": 1338253028,
+      "big_pct": 76.41,
+      "total_holders": 102798,
+      "total_shares": 1751374307
+    },
+    "3706": {
+      "big_holders": 75,
+      "big_shares": 768663806,
+      "big_pct": 52.65,
+      "total_holders": 198453,
+      "total_shares": 1459933715
+    },
+    "3711": {
+      "big_holders": 428,
+      "big_shares": 3633566960,
+      "big_pct": 80.83,
+      "total_holders": 382486,
+      "total_shares": 4494827723
+    },
+    "4441": {
+      "big_holders": 11,
+      "big_shares": 38207555,
+      "big_pct": 55.87,
+      "total_holders": 2383,
+      "total_shares": 68379328
+    },
+    "4551": {
+      "big_holders": 20,
+      "big_shares": 83624624,
+      "big_pct": 72.57,
+      "total_holders": 7677,
+      "total_shares": 115222498
+    },
+    "4576": {
+      "big_holders": 20,
+      "big_shares": 77329759,
+      "big_pct": 64.54,
+      "total_holders": 20890,
+      "total_shares": 119801848
+    },
+    "4746": {
+      "big_holders": 17,
+      "big_shares": 35926309,
+      "big_pct": 29.87,
+      "total_holders": 45172,
+      "total_shares": 120255963
+    },
+    "4749": {
+      "big_holders": 9,
+      "big_shares": 22780174,
+      "big_pct": 24.04,
+      "total_holders": 61193,
+      "total_shares": 94732865
+    },
+    "4763": {
+      "big_holders": 51,
+      "big_shares": 546660394,
+      "big_pct": 55.26,
+      "total_holders": 54151,
+      "total_shares": 989146670
+    },
+    "4766": {
+      "big_holders": 14,
+      "big_shares": 76207318,
+      "big_pct": 63.2,
+      "total_holders": 10227,
+      "total_shares": 120570780
+    },
+    "4770": {
+      "big_holders": 20,
+      "big_shares": 49570901,
+      "big_pct": 61.98,
+      "total_holders": 7723,
+      "total_shares": 79976000
+    },
+    "4904": {
+      "big_holders": 233,
+      "big_shares": 3277722234,
+      "big_pct": 90.85,
+      "total_holders": 83089,
+      "total_shares": 3607705357
+    },
+    "4915": {
+      "big_holders": 64,
+      "big_shares": 226418185,
+      "big_pct": 48.05,
+      "total_holders": 34937,
+      "total_shares": 471162824
+    },
+    "4938": {
+      "big_holders": 217,
+      "big_shares": 2032729754,
+      "big_pct": 75.97,
+      "total_holders": 136906,
+      "total_shares": 2675443927
+    },
+    "4958": {
+      "big_holders": 111,
+      "big_shares": 743839454,
+      "big_pct": 65.5,
+      "total_holders": 225930,
+      "total_shares": 1135510067
+    },
+    "4961": {
+      "big_holders": 15,
+      "big_shares": 45254430,
+      "big_pct": 37.32,
+      "total_holders": 39021,
+      "total_shares": 121253603
+    },
+    "4966": {
+      "big_holders": 11,
+      "big_shares": 18604055,
+      "big_pct": 23.56,
+      "total_holders": 31003,
+      "total_shares": 78957788
+    },
+    "4979": {
+      "big_holders": 15,
+      "big_shares": 34257715,
+      "big_pct": 23.83,
+      "total_holders": 94853,
+      "total_shares": 143717100
+    },
+    "5269": {
+      "big_holders": 7,
+      "big_shares": 41805315,
+      "big_pct": 56.37,
+      "total_holders": 30676,
+      "total_shares": 74155499
+    },
+    "5274": {
+      "big_holders": 3,
+      "big_shares": 7896993,
+      "big_pct": 18.99,
+      "total_holders": 71587,
+      "total_shares": 41582953
+    },
+    "5289": {
+      "big_holders": 9,
+      "big_shares": 19630854,
+      "big_pct": 19.96,
+      "total_holders": 87516,
+      "total_shares": 98340331
+    },
+    "5347": {
+      "big_holders": 150,
+      "big_shares": 1488002879,
+      "big_pct": 79.21,
+      "total_holders": 120178,
+      "total_shares": 1878502192
+    },
+    "5434": {
+      "big_holders": 30,
+      "big_shares": 79835254,
+      "big_pct": 41.15,
+      "total_holders": 33816,
+      "total_shares": 194007983
+    },
+    "5469": {
+      "big_holders": 37,
+      "big_shares": 338477269,
+      "big_pct": 69.62,
+      "total_holders": 35146,
+      "total_shares": 486166000
+    },
+    "5483": {
+      "big_holders": 83,
+      "big_shares": 340743797,
+      "big_pct": 53.13,
+      "total_holders": 151313,
+      "total_shares": 641221651
+    },
+    "5522": {
+      "big_holders": 26,
+      "big_shares": 671301413,
+      "big_pct": 85.88,
+      "total_holders": 17280,
+      "total_shares": 781596241
+    },
+    "5536": {
+      "big_holders": 21,
+      "big_shares": 44185725,
+      "big_pct": 35.61,
+      "total_holders": 36989,
+      "total_shares": 124080930
+    },
+    "5871": {
+      "big_holders": 179,
+      "big_shares": 1099917278,
+      "big_pct": 63.0,
+      "total_holders": 116826,
+      "total_shares": 1745649584
+    },
+    "5876": {
+      "big_holders": 380,
+      "big_shares": 4125295629,
+      "big_pct": 84.01,
+      "total_holders": 47833,
+      "total_shares": 4910219171
+    },
+    "5880": {
+      "big_holders": 756,
+      "big_shares": 11664822255,
+      "big_pct": 72.57,
+      "total_holders": 402065,
+      "total_shares": 16072960337
+    },
+    "5903": {
+      "big_holders": 16,
+      "big_shares": 196876911,
+      "big_pct": 88.19,
+      "total_holders": 16432,
+      "total_shares": 223220000
+    },
+    "5904": {
+      "big_holders": 113,
+      "big_shares": 825457984,
+      "big_pct": 77.54,
+      "total_holders": 84699,
+      "total_shares": 1064438260
+    },
+    "6121": {
+      "big_holders": 28,
+      "big_shares": 88144809,
+      "big_pct": 47.65,
+      "total_holders": 20632,
+      "total_shares": 184970519
+    },
+    "6139": {
+      "big_holders": 26,
+      "big_shares": 120877964,
+      "big_pct": 51.31,
+      "total_holders": 64262,
+      "total_shares": 235575724
+    },
+    "6147": {
+      "big_holders": 79,
+      "big_shares": 418467656,
+      "big_pct": 56.2,
+      "total_holders": 165754,
+      "total_shares": 744577539
+    },
+    "6176": {
+      "big_holders": 39,
+      "big_shares": 108908411,
+      "big_pct": 31.22,
+      "total_holders": 60442,
+      "total_shares": 348770447
+    },
+    "6177": {
+      "big_holders": 60,
+      "big_shares": 316435690,
+      "big_pct": 66.98,
+      "total_holders": 19752,
+      "total_shares": 472370728
+    },
+    "6187": {
+      "big_holders": 13,
+      "big_shares": 27662083,
+      "big_pct": 28.15,
+      "total_holders": 59670,
+      "total_shares": 98262739
+    },
+    "6191": {
+      "big_holders": 22,
+      "big_shares": 274314334,
+      "big_pct": 51.81,
+      "total_holders": 89342,
+      "total_shares": 529392200
+    },
+    "6196": {
+      "big_holders": 25,
+      "big_shares": 144271016,
+      "big_pct": 65.47,
+      "total_holders": 36658,
+      "total_shares": 220329529
+    },
+    "6206": {
+      "big_holders": 20,
+      "big_shares": 62931245,
+      "big_pct": 43.98,
+      "total_holders": 15870,
+      "total_shares": 143062324
+    },
+    "6213": {
+      "big_holders": 34,
+      "big_shares": 205348966,
+      "big_pct": 56.47,
+      "total_holders": 94943,
+      "total_shares": 363617218
+    },
+    "6214": {
+      "big_holders": 16,
+      "big_shares": 194217817,
+      "big_pct": 71.33,
+      "total_holders": 45002,
+      "total_shares": 272243066
+    },
+    "6223": {
+      "big_holders": 14,
+      "big_shares": 38733060,
+      "big_pct": 39.53,
+      "total_holders": 81696,
+      "total_shares": 97981309
+    },
+    "6239": {
+      "big_holders": 87,
+      "big_shares": 402454149,
+      "big_pct": 53.01,
+      "total_holders": 192047,
+      "total_shares": 759146634
+    },
+    "6257": {
+      "big_holders": 64,
+      "big_shares": 187634985,
+      "big_pct": 38.77,
+      "total_holders": 122827,
+      "total_shares": 483912325
+    },
+    "6271": {
+      "big_holders": 32,
+      "big_shares": 85065963,
+      "big_pct": 40.69,
+      "total_holders": 60128,
+      "total_shares": 209058024
+    },
+    "6274": {
+      "big_holders": 38,
+      "big_shares": 126493708,
+      "big_pct": 42.12,
+      "total_holders": 159468,
+      "total_shares": 300273793
+    },
+    "6278": {
+      "big_holders": 52,
+      "big_shares": 175429281,
+      "big_pct": 59.99,
+      "total_holders": 40391,
+      "total_shares": 292398353
+    },
+    "6285": {
+      "big_holders": 52,
+      "big_shares": 276837111,
+      "big_pct": 57.26,
+      "total_holders": 91907,
+      "total_shares": 483391039
+    },
+    "6409": {
+      "big_holders": 19,
+      "big_shares": 49412910,
+      "big_pct": 56.0,
+      "total_holders": 17106,
+      "total_shares": 88228566
+    },
+    "6414": {
+      "big_holders": 23,
+      "big_shares": 75607412,
+      "big_pct": 48.11,
+      "total_holders": 19916,
+      "total_shares": 157147655
+    },
+    "6415": {
+      "big_holders": 66,
+      "big_shares": 261482069,
+      "big_pct": 66.91,
+      "total_holders": 24952,
+      "total_shares": 390766139
+    },
+    "6442": {
+      "big_holders": 10,
+      "big_shares": 28670127,
+      "big_pct": 35.02,
+      "total_holders": 72558,
+      "total_shares": 81862552
+    },
+    "6446": {
+      "big_holders": 62,
+      "big_shares": 180991835,
+      "big_pct": 42.84,
+      "total_holders": 64671,
+      "total_shares": 422482636
+    },
+    "6472": {
+      "big_holders": 13,
+      "big_shares": 58493818,
+      "big_pct": 45.67,
+      "total_holders": 30201,
+      "total_shares": 128073806
+    },
+    "6488": {
+      "big_holders": 46,
+      "big_shares": 341567208,
+      "big_pct": 64.67,
+      "total_holders": 178796,
+      "total_shares": 528113725
+    },
+    "6491": {
+      "big_holders": 10,
+      "big_shares": 41102871,
+      "big_pct": 52.69,
+      "total_holders": 8337,
+      "total_shares": 78000000
+    },
+    "6505": {
+      "big_holders": 100,
+      "big_shares": 9143597068,
+      "big_pct": 95.98,
+      "total_holders": 92726,
+      "total_shares": 9525959652
+    },
+    "6510": {
+      "big_holders": 4,
+      "big_shares": 16224884,
+      "big_pct": 49.27,
+      "total_holders": 22506,
+      "total_shares": 32929138
+    },
+    "6515": {
+      "big_holders": 7,
+      "big_shares": 11256313,
+      "big_pct": 30.85,
+      "total_holders": 73724,
+      "total_shares": 36478653
+    },
+    "6526": {
+      "big_holders": 11,
+      "big_shares": 128407523,
+      "big_pct": 76.65,
+      "total_holders": 17670,
+      "total_shares": 167505554
+    },
+    "6531": {
+      "big_holders": 34,
+      "big_shares": 93628904,
+      "big_pct": 52.58,
+      "total_holders": 49222,
+      "total_shares": 178050897
+    },
+    "6548": {
+      "big_holders": 55,
+      "big_shares": 813279748,
+      "big_pct": 85.56,
+      "total_holders": 30976,
+      "total_shares": 950464700
+    },
+    "6669": {
+      "big_holders": 62,
+      "big_shares": 377990390,
+      "big_pct": 64.63,
+      "total_holders": 221384,
+      "total_shares": 584836361
+    },
+    "6670": {
+      "big_holders": 36,
+      "big_shares": 92249798,
+      "big_pct": 66.18,
+      "total_holders": 5613,
+      "total_shares": 139386973
+    },
+    "6672": {
+      "big_holders": 8,
+      "big_shares": 15303276,
+      "big_pct": 18.59,
+      "total_holders": 61364,
+      "total_shares": 82311633
+    },
+    "6683": {
+      "big_holders": 1,
+      "big_shares": 3097490,
+      "big_pct": 11.24,
+      "total_holders": 35777,
+      "total_shares": 27552661
+    },
+    "6691": {
+      "big_holders": 25,
+      "big_shares": 80404597,
+      "big_pct": 60.2,
+      "total_holders": 18968,
+      "total_shares": 133546930
+    },
+    "6715": {
+      "big_holders": 11,
+      "big_shares": 50525811,
+      "big_pct": 68.02,
+      "total_holders": 5923,
+      "total_shares": 74274026
+    },
+    "6770": {
+      "big_holders": 209,
+      "big_shares": 1774523076,
+      "big_pct": 37.5,
+      "total_holders": 696935,
+      "total_shares": 4731077954
+    },
+    "6781": {
+      "big_holders": 4,
+      "big_shares": 56248032,
+      "big_pct": 65.84,
+      "total_holders": 28425,
+      "total_shares": 85418780
+    },
+    "6782": {
+      "big_holders": 9,
+      "big_shares": 25047551,
+      "big_pct": 39.75,
+      "total_holders": 5562,
+      "total_shares": 63000000
+    },
+    "6805": {
+      "big_holders": 9,
+      "big_shares": 30926122,
+      "big_pct": 45.11,
+      "total_holders": 20056,
+      "total_shares": 68553896
+    },
+    "6830": {
+      "big_holders": 7,
+      "big_shares": 10152152,
+      "big_pct": 16.68,
+      "total_holders": 27180,
+      "total_shares": 60828866
+    },
+    "6831": {
+      "big_holders": 10,
+      "big_shares": 26245237,
+      "big_pct": 38.88,
+      "total_holders": 12249,
+      "total_shares": 67500000
+    },
+    "6890": {
+      "big_holders": 18,
+      "big_shares": 226571140,
+      "big_pct": 90.52,
+      "total_holders": 7080,
+      "total_shares": 250296650
+    },
+    "6957": {
+      "big_holders": 11,
+      "big_shares": 30473734,
+      "big_pct": 51.64,
+      "total_holders": 2725,
+      "total_shares": 59007704
+    },
+    "7711": {
+      "big_holders": 3,
+      "big_shares": 36662249,
+      "big_pct": 51.13,
+      "total_holders": 10641,
+      "total_shares": 71700445
+    },
+    "7722": {
+      "big_holders": 3,
+      "big_shares": 59926753,
+      "big_pct": 83.54,
+      "total_holders": 19883,
+      "total_shares": 71728900
+    },
+    "7750": {
+      "big_holders": 16,
+      "big_shares": 44283147,
+      "big_pct": 61.63,
+      "total_holders": 13250,
+      "total_shares": 71843000
+    },
+    "7751": {
+      "big_holders": 6,
+      "big_shares": 9970757,
+      "big_pct": 37.08,
+      "total_holders": 10017,
+      "total_shares": 26888600
+    },
+    "7769": {
+      "big_holders": 15,
+      "big_shares": 100913351,
+      "big_pct": 56.08,
+      "total_holders": 77520,
+      "total_shares": 179930000
+    },
+    "7788": {
+      "big_holders": 16,
+      "big_shares": 43877011,
+      "big_pct": 55.02,
+      "total_holders": 11278,
+      "total_shares": 79745993
+    },
+    "7795": {
+      "big_holders": 2,
+      "big_shares": 49662308,
+      "big_pct": 63.0,
+      "total_holders": 17990,
+      "total_shares": 78828500
+    },
+    "7828": {
+      "big_holders": 10,
+      "big_shares": 21627256,
+      "big_pct": 53.35,
+      "total_holders": 16131,
+      "total_shares": 40531911
+    },
+    "8016": {
+      "big_holders": 22,
+      "big_shares": 39070672,
+      "big_pct": 32.52,
+      "total_holders": 35190,
+      "total_shares": 120136876
+    },
+    "8021": {
+      "big_holders": 21,
+      "big_shares": 49365880,
+      "big_pct": 32.57,
+      "total_holders": 95099,
+      "total_shares": 151550820
+    },
+    "8046": {
+      "big_holders": 35,
+      "big_shares": 512930796,
+      "big_pct": 79.38,
+      "total_holders": 123275,
+      "total_shares": 646165487
+    },
+    "8069": {
+      "big_holders": 136,
+      "big_shares": 791005910,
+      "big_pct": 68.45,
+      "total_holders": 107385,
+      "total_shares": 1155483055
+    },
+    "8070": {
+      "big_holders": 52,
+      "big_shares": 504076107,
+      "big_pct": 69.46,
+      "total_holders": 34992,
+      "total_shares": 725648455
+    },
+    "8081": {
+      "big_holders": 4,
+      "big_shares": 21994974,
+      "big_pct": 25.52,
+      "total_holders": 20560,
+      "total_shares": 86172072
+    },
+    "8099": {
+      "big_holders": 11,
+      "big_shares": 75980516,
+      "big_pct": 75.92,
+      "total_holders": 30891,
+      "total_shares": 100072800
+    },
+    "8112": {
+      "big_holders": 35,
+      "big_shares": 169294534,
+      "big_pct": 29.89,
+      "total_holders": 115981,
+      "total_shares": 566257083
+    },
+    "8150": {
+      "big_holders": 72,
+      "big_shares": 388994974,
+      "big_pct": 55.21,
+      "total_holders": 144125,
+      "total_shares": 704523126
+    },
+    "8210": {
+      "big_holders": 11,
+      "big_shares": 63711479,
+      "big_pct": 50.72,
+      "total_holders": 55621,
+      "total_shares": 125601946
+    },
+    "8299": {
+      "big_holders": 21,
+      "big_shares": 65787688,
+      "big_pct": 29.7,
+      "total_holders": 205119,
+      "total_shares": 221439247
+    },
+    "8358": {
+      "big_holders": 18,
+      "big_shares": 46688534,
+      "big_pct": 18.48,
+      "total_holders": 180745,
+      "total_shares": 252588000
+    },
+    "8415": {
+      "big_holders": 79,
+      "big_shares": 933107157,
+      "big_pct": 90.46,
+      "total_holders": 7278,
+      "total_shares": 1031500000
+    },
+    "8422": {
+      "big_holders": 56,
+      "big_shares": 477137260,
+      "big_pct": 34.99,
+      "total_holders": 144327,
+      "total_shares": 1363497128
+    },
+    "8454": {
+      "big_holders": 9,
+      "big_shares": 209335214,
+      "big_pct": 79.0,
+      "total_holders": 36429,
+      "total_shares": 264975275
+    },
+    "8464": {
+      "big_holders": 46,
+      "big_shares": 226418669,
+      "big_pct": 77.27,
+      "total_holders": 3828,
+      "total_shares": 293020200
+    },
+    "8926": {
+      "big_holders": 57,
+      "big_shares": 438205140,
+      "big_pct": 52.77,
+      "total_holders": 59737,
+      "total_shares": 830282000
+    },
+    "8996": {
+      "big_holders": 13,
+      "big_shares": 23647724,
+      "big_pct": 25.25,
+      "total_holders": 40181,
+      "total_shares": 93627273
+    },
+    "9802": {
+      "big_holders": 31,
+      "big_shares": 114818115,
+      "big_pct": 57.12,
+      "total_holders": 11769,
+      "total_shares": 200991673
+    },
+    "9904": {
+      "big_holders": 229,
+      "big_shares": 1931293969,
+      "big_pct": 65.53,
+      "total_holders": 100359,
+      "total_shares": 2946787213
+    },
+    "9910": {
+      "big_holders": 61,
+      "big_shares": 851769435,
+      "big_pct": 86.25,
+      "total_holders": 23645,
+      "total_shares": 987482831
+    },
+    "9917": {
+      "big_holders": 56,
+      "big_shares": 338590489,
+      "big_pct": 71.46,
+      "total_holders": 57442,
+      "total_shares": 473756948
+    },
+    "9933": {
+      "big_holders": 102,
+      "big_shares": 648770286,
+      "big_pct": 63.28,
+      "total_holders": 50521,
+      "total_shares": 1025201990
+    },
+    "9939": {
+      "big_holders": 50,
+      "big_shares": 148890964,
+      "big_pct": 50.33,
+      "total_holders": 27506,
+      "total_shares": 295786475
+    },
+    "9941": {
+      "big_holders": 28,
+      "big_shares": 388275098,
+      "big_pct": 66.12,
+      "total_holders": 43594,
+      "total_shares": 587149073
+    },
+    "9958": {
+      "big_holders": 24,
+      "big_shares": 105499004,
+      "big_pct": 39.52,
+      "total_holders": 59664,
+      "total_shares": 266896665
+    }
+  }
+}
