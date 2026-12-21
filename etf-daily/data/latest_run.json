@@ -1,0 +1,167 @@
+{
+  "run_at": "2026-12-21T16:47:13+08:00",
+  "sync": {
+    "00981A": {
+      "upstream_latest": "2026-12-18",
+      "copied": []
+    },
+    "00988A": {
+      "upstream_latest": "2026-12-17",
+      "copied": []
+    }
+  },
+  "etfs": {
+    "00981A": {
+      "name": "主動統一台股增長",
+      "ok": true,
+      "as_of_date": "2026-12-21",
+      "already_archived_before_fetch": true,
+      "source": "uni_excel",
+      "fetched_at": "2026-12-21T16:47:14+08:00",
+      "nav_total": 255466929565.0,
+      "nav_total_raw": "NTD 255,466,929,565",
+      "units_raw": "12,091,209,000",
+      "nav_per_unit_raw": "NTD 21.13",
+      "holdings_count": 51,
+      "snapshot_file": "etf-daily/data/snapshots/00981A/2026-12-21.json",
+      "prev_as_of_date": "2026-12-18",
+      "change_file": "etf-daily/data/changes/00981A/2026-12-21.json",
+      "summary": {
+        "first_buy": 1,
+        "increase": 3,
+        "decrease": 1,
+        "full_exit": 0
+      },
+      "changes": {
+        "first_buy": [
+          {
+            "stock_code": "2049",
+            "stock_name": "上銀",
+            "prev_shares": 0,
+            "curr_shares": 350000,
+            "shares_delta": 350000,
+            "prev_weight_pct": null,
+            "curr_weight_pct": 0.05,
+            "streak_days": 1
+          }
+        ],
+        "increase": [
+          {
+            "stock_code": "2618",
+            "stock_name": "長榮航",
+            "prev_shares": 13951000,
+            "curr_shares": 16951000,
+            "shares_delta": 3000000,
+            "prev_weight_pct": 0.25,
+            "curr_weight_pct": 0.32,
+            "streak_days": 1
+          },
+          {
+            "stock_code": "6669",
+            "stock_name": "緯穎",
+            "prev_shares": 3574561,
+            "curr_shares": 3897561,
+            "shares_delta": 323000,
+            "prev_weight_pct": 2.26,
+            "curr_weight_pct": 2.56,
+            "streak_days": 4
+          },
+          {
+            "stock_code": "1590",
+            "stock_name": "亞德客-KY",
+            "prev_shares": 78000,
+            "curr_shares": 158000,
+            "shares_delta": 80000,
+            "prev_weight_pct": 0.03,
+            "curr_weight_pct": 0.06,
+            "streak_days": 1
+          }
+        ],
+        "decrease": [
+          {
+            "stock_code": "8358",
+            "stock_name": "金居",
+            "prev_shares": 654000,
+            "curr_shares": 354000,
+            "shares_delta": -300000,
+            "prev_weight_pct": 0.07,
+            "curr_weight_pct": 0.04,
+            "streak_days": 1
+          }
+        ],
+        "full_exit": []
+      }
+    },
+    "00988A": {
+      "name": "主動統一全球創新",
+      "ok": true,
+      "as_of_date": "2026-12-18",
+      "already_archived_before_fetch": true,
+      "source": "uni_excel",
+      "fetched_at": "2026-12-21T16:47:14+08:00",
+      "nav_total": 37511752359.0,
+      "nav_total_raw": "NTD 37,511,752,359",
+      "units_raw": "2,769,437,000",
+      "nav_per_unit_raw": "NTD 13.54",
+      "holdings_count": 33,
+      "snapshot_file": "etf-daily/data/snapshots/00988A/2026-12-18.json",
+      "prev_as_of_date": "2026-12-17",
+      "change_file": "etf-daily/data/changes/00988A/2026-12-18.json",
+      "summary": {
+        "first_buy": 1,
+        "increase": 1,
+        "decrease": 2,
+        "full_exit": 0
+      },
+      "changes": {
+        "first_buy": [
+          {
+            "stock_code": "SAIL US",
+            "stock_name": "SAILPOINT INC",
+            "prev_shares": 0,
+            "curr_shares": 350000,
+            "shares_delta": 350000,
+            "prev_weight_pct": null,
+            "curr_weight_pct": 0.85,
+            "streak_days": 1
+          }
+        ],
+        "increase": [
+          {
+            "stock_code": "6324 JP",
+            "stock_name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+            "prev_shares": 55700,
+            "curr_shares": 190700,
+            "shares_delta": 135000,
+            "prev_weight_pct": 0.19,
+            "curr_weight_pct": 0.62,
+            "streak_days": 1
+          }
+        ],
+        "decrease": [
+          {
+            "stock_code": "1303",
+            "stock_name": "南亞",
+            "prev_shares": 1600000,
+            "curr_shares": 800000,
+            "shares_delta": -800000,
+            "prev_weight_pct": 0.94,
+            "curr_weight_pct": 0.42,
+            "streak_days": 1
+          },
+          {
+            "stock_code": "6223",
+            "stock_name": "旺矽",
+            "prev_shares": 55000,
+            "curr_shares": 25000,
+            "shares_delta": -30000,
+            "prev_weight_pct": 0.63,
+            "curr_weight_pct": 0.25,
+            "streak_days": 1
+          }
+        ],
+        "full_exit": []
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+# 每個交易日抓 00981A / 00988A 持股並 commit 到 etf-daily/data/
+# 統一投信官網只提供最新一天的持股 Excel，錯過就無法補抓，所以一天跑兩次。
+name: ETF daily (00981A / 00988A)
+
+on:
+  schedule:
+    - cron: "0 9 * * 1-5"    # 台灣 17:00
+    - cron: "0 14 * * 1-5"   # 台灣 22:00（補抓／前次失敗時重試）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etf-daily
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt tzdata
+
+      - name: Download upstream archive (solymx) for the two ETFs
+        continue-on-error: true
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/solymx/tw-etf-pages.git "$RUNNER_TEMP/upstream"
+          git -C "$RUNNER_TEMP/upstream" sparse-checkout set data/snapshots/00981A data/snapshots/00988A
+
+      - name: Fetch and compare
+        id: fetch
+        continue-on-error: true
+        run: |
+          up="$RUNNER_TEMP/upstream"
+          if [ -d "$up/data/snapshots" ]; then
+            python etf-daily/fetch_etf.py --upstream-dir "$up"
+          else
+            python etf-daily/fetch_etf.py
+          fi
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add etf-daily/data
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore(etf-daily): update 00981A/00988A $(TZ=Asia/Taipei date +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Report fetch failure
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::Fetch failed — see etf-daily/data/latest_run.json"
+          exit 1

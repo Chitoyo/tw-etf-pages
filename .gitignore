@@ -16,3 +16,6 @@ data/raw/*
 # Keep archived snapshots and changes in git for history / Pages rebuild
 src/*.egg-info/
 *.egg-info/
+
+# etf-daily：原始 Excel 不進 git
+etf-daily/data/raw/
