@@ -2,9 +2,9 @@
   "etf_ticker": "00988A",
   "as_of_date": "2026-12-18",
   "source": "uni_excel",
-  "fetched_at": "2026-12-21T16:47:14+08:00",
+  "fetched_at": "2026-12-21T16:48:40+08:00",
   "raw_file": "00988A_2026-12-21_uni.xlsx",
-  "raw_file_hash": "b0497b7d6808aaeb1042c5329d7072bd04a6175e88f68952a9e6105bbb6401fa",
+  "raw_file_hash": "28de9ce645eaf39a9b7bf65ce71180fddcb241cd4d9d9ba1c80b483be7be403d",
   "holdings_count": 33,
   "placeholder_count": 0,
   "meta": {
