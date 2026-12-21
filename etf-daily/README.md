@@ -10,6 +10,7 @@
 | `data/latest_run.json` | 最近一次執行的摘要：資料日、比較日、淨資產、全部異動、錯誤訊息 |
 | `data/snapshots/{代號}/{日期}.json` | 當日完整持股（含淨值） |
 | `data/changes/{代號}/{日期}.json` | 與前一份快照的異動（新建倉／加碼／減碼／出清，含連續天數） |
+| `data/market/latest.json` | 最新一期異動個股的市場資料：台股收盤價、三大法人、新聞標題索引；美股收盤價；交易日曆與休市日（`data/market/{日期}.json` 為每日存檔） |
 
 統一官網只提供最新一天的資料，錯過就無法補抓。所以每次執行都會先從原作者
 [solymx/tw-etf-pages](https://github.com/solymx/tw-etf-pages) 的歸檔補齊缺少的日子。

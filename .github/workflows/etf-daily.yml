@@ -49,6 +49,12 @@ jobs:
             python etf-daily/fetch_etf.py
           fi
 
+      # 雲端排程的網路會擋 FinMind／證交所，所以在這裡先抓好收盤價、法人、新聞索引與交易日曆
+      - name: Fetch market data for changed stocks
+        id: market
+        continue-on-error: true
+        run: python etf-daily/fetch_market.py
+
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
@@ -61,6 +67,10 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Report market data problems
+        if: steps.market.outcome == 'failure'
+        run: echo "::warning::Market data incomplete — see errors in etf-daily/data/market/latest.json"
 
       - name: Report fetch failure
         if: steps.fetch.outcome == 'failure'
