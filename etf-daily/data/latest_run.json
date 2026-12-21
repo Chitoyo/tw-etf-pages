@@ -1,13 +1,11 @@
 {
-  "run_at": "2026-12-21T17:03:20+08:00",
+  "run_at": "2026-12-21T17:13:13+08:00",
   "sync": {
     "00981A": {
-      "upstream_latest": "2026-12-18",
-      "copied": []
+      "skipped": true
     },
     "00988A": {
-      "upstream_latest": "2026-12-17",
-      "copied": []
+      "skipped": true
     }
   },
   "etfs": {
@@ -17,7 +15,7 @@
       "as_of_date": "2026-12-21",
       "already_archived_before_fetch": true,
       "source": "uni_excel",
-      "fetched_at": "2026-12-21T17:03:23+08:00",
+      "fetched_at": "2026-12-21T17:13:16+08:00",
       "nav_total": 255466929565.0,
       "nav_total_raw": "NTD 255,466,929,565",
       "units_raw": "12,091,209,000",
@@ -98,7 +96,7 @@
       "as_of_date": "2026-12-18",
       "already_archived_before_fetch": true,
       "source": "uni_excel",
-      "fetched_at": "2026-12-21T17:03:27+08:00",
+      "fetched_at": "2026-12-21T17:13:19+08:00",
       "nav_total": 37511752359.0,
       "nav_total_raw": "NTD 37,511,752,359",
       "units_raw": "2,769,437,000",
