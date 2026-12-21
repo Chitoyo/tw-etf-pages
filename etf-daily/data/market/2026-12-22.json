@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:42:32+08:00",
+  "generated_at": "2026-12-22T05:54:27+08:00",
   "note": "股數單位為股（÷1000＝張）。新聞只有標題與連結，僅供索引，內容需另行確認。",
   "trading_days_recent": [
     "2026-11-23",
@@ -294,6 +294,12 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-21 19:00:00",
+          "source": "工商時報",
+          "title": "上銀股價衝上波段高點- 日報 - 工商時報",
+          "link": "https://www.ctee.com.tw/news/20261222700233-439901"
+        },
+        {
           "date": "2026-12-21 17:09:45",
           "source": "經濟日報",
           "title": "上銀、合勤控 認購熱 | 權證特區 | 證券 - 經濟日報",
@@ -376,12 +382,6 @@
           "source": "CMoney",
           "title": "2049 上銀- 《上銀》收盤創20 日新高，量放大3.0 倍 - 股市爆料同學會 - CMoney",
           "link": "https://www.cmoney.tw/forum/article/192099858"
-        },
-        {
-          "date": "2026-12-20 16:38:19",
-          "source": "經濟日報",
-          "title": "上銀、新代 四檔閃金光 - 經濟日報",
-          "link": "https://money.udn.com/money/story/5739/9951828"
         }
       ]
     },
@@ -539,10 +539,22 @@
           "link": "https://cmnews.com.tw/article/cmoneyairesearcher-0a355263-fcfb-11f1-9bad-1d2b2baf83f1"
         },
         {
+          "date": "2026-12-21 02:03:05",
+          "source": "CMoney",
+          "title": "2618 長榮航- 台股年終紅包😋把握業績成長轉機股- 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/191996454"
+        },
+        {
           "date": "2026-12-20 23:42:00",
           "source": "富聯網",
           "title": "《外資》買超股：京元電子、長榮航、中信金 - 富聯網",
           "link": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6397321001&PU=1002"
+        },
+        {
+          "date": "2026-12-20 08:00:00",
+          "source": "經濟日報",
+          "title": "航空聯盟報捷 華航、長榮航國際競爭力加分 - 經濟日報",
+          "link": "https://money.udn.com/money/story/10871/9942310"
         }
       ]
     },
@@ -1261,10 +1273,10 @@
           "link": "https://ec.ltn.com.tw/article/breakingnews/5678970"
         },
         {
-          "date": "2026-12-20 07:36:55",
+          "date": "2026-12-20 22:15:35",
           "source": "CMoney",
-          "title": "1303 南亞 - 🥰籌碼火熱股；台玻啟碁合勤控南亞新漢神達所羅門國巨華經資- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192036054"
+          "title": "1303 南亞 - 被ETF 錯殺的股票- 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192108497"
         }
       ]
     },
