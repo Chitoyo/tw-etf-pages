@@ -12,14 +12,19 @@
 | `data/changes/{代號}/{日期}.json` | 與前一份快照的異動（新建倉／加碼／減碼／出清，含連續天數） |
 | `data/market/latest.json` | 最新一期異動個股的市場資料：台股收盤價、三大法人、新聞標題索引；美股收盤價；交易日曆與休市日（`data/market/{日期}.json` 為每日存檔） |
 
-統一官網只提供最新一天的資料，錯過就無法補抓。所以每次執行都會先從原作者
-[solymx/tw-etf-pages](https://github.com/solymx/tw-etf-pages) 的歸檔補齊缺少的日子。
+統一官網只提供最新一天的資料，錯過就無法補抓。漏掉的日子會讓下一次比對涵蓋多個交易日。
 
-## 手動執行
+## 本機核對
+雲端報告有疑慮時（資料日落後、抓取失敗、數字異常），可以在本機直接向統一官網抓一次來比對。
+用 `--root` 指到另一個資料夾，就不會動到 repo 裡的資料：
+
 ```bash
+git pull
 pip install -r requirements.txt tzdata
-python etf-daily/fetch_etf.py
+python etf-daily/fetch_etf.py --root 本機資料夾 --seed-dir etf-daily
 ```
+
+本機資料夾要先放一份 `config.yaml`（可複製 `etf-daily/config.yaml`）。`--seed-dir etf-daily` 會先把 repo 的歷史快照複製過去，才有前一份可以比對。
 
 ## 注意
 - 占位部位（≤1 張且權重 <0.01%）比對時會排除，所以「減到剩 1 張」會出現在 `full_exit`，實際上快照裡還留著 1 張。

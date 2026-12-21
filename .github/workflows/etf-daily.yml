@@ -32,22 +32,10 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt tzdata
 
-      - name: Download upstream archive (solymx) for the two ETFs
-        continue-on-error: true
-        run: |
-          git clone --depth 1 --filter=blob:none --sparse https://github.com/solymx/tw-etf-pages.git "$RUNNER_TEMP/upstream"
-          git -C "$RUNNER_TEMP/upstream" sparse-checkout set data/snapshots/00981A data/snapshots/00988A
-
       - name: Fetch and compare
         id: fetch
         continue-on-error: true
-        run: |
-          up="$RUNNER_TEMP/upstream"
-          if [ -d "$up/data/snapshots" ]; then
-            python etf-daily/fetch_etf.py --upstream-dir "$up"
-          else
-            python etf-daily/fetch_etf.py
-          fi
+        run: python etf-daily/fetch_etf.py
 
       # 雲端排程的網路會擋 FinMind／證交所，所以在這裡先抓好收盤價、法人、新聞索引與交易日曆
       - name: Fetch market data for changed stocks
