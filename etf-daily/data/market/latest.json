@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:31:25+08:00",
+  "generated_at": "2026-12-23T04:05:57+08:00",
   "note": "股數單位為股（÷1000＝張）。新聞只有標題與連結，僅供索引，內容需另行確認。",
   "trading_days_recent": [
     "2026-11-23",
@@ -293,7 +293,14 @@
           "total": 1829098
         }
       ],
-      "news_index": []
+      "news_index": [
+        {
+          "date": "2026-12-22 12:58:33",
+          "source": "CMoney投資網誌",
+          "title": "00981A大砍聯電(2303)逾1.6萬張，東陽與智易能留在成分股嗎？-孔明投資長 - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/heyurui-64b655c1-fe07-11f1-a985-431cab6a5ab2"
+        }
+      ]
     },
     "3596": {
       "name": "智易",
@@ -407,6 +414,24 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-22 15:52:52",
+          "source": "經濟日報",
+          "title": "網通衛星族群躍投信年底作帳標的 行情可期 智易、啓碁認購發威 | 權證特區 | 證券 - 經濟日報",
+          "link": "https://money.udn.com/money/story/5739/9956255"
+        },
+        {
+          "date": "2026-12-22 15:52:52",
+          "source": "經濟日報",
+          "title": "網通衛星族群躍投信年底作帳標的 行情可期 智易、啓碁認購發威 - 經濟日報",
+          "link": "https://money.udn.com/money/amp/story/5739/9956255"
+        },
+        {
+          "date": "2026-12-22 12:58:33",
+          "source": "CMoney投資網誌",
+          "title": "00981A大砍聯電(2303)逾1.6萬張，東陽與智易能留在成分股嗎？-孔明投資長 - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/heyurui-64b655c1-fe07-11f1-a985-431cab6a5ab2"
+        },
+        {
           "date": "2026-12-22 11:34:57",
           "source": "永豐金證券",
           "title": "資安帶動網通硬體升級？防火牆換機潮、PQC 時程與立端、瑞祺電通、其陽、合勤控、智易等概念股受惠程度解析｜產業熱話 - 永豐金證券",
@@ -477,24 +502,6 @@
           "source": "自由財經",
           "title": "焦點股》智易：三大引擎點火 亮燈漲停 - 自由財經",
           "link": "https://ec.ltn.com.tw/article/breakingnews/5680015"
-        },
-        {
-          "date": "2026-12-22 01:52:08",
-          "source": "Yahoo股市",
-          "title": "網通股又衝了！智易、合勤控等7顆紅燈高照 中磊狂吸萬張買單排隊等買 - Yahoo股市",
-          "link": "https://tw.stock.yahoo.com/news/%E7%B6%B2%E9%80%9A%E8%82%A1%E5%8F%88%E8%A1%9D%E4%BA%86%EF%BC%81%E6%99%BA%E6%98%93%E3%80%81%E5%90%88%E5%8B%A4%E6%8E%A7%E7%AD%897%E9%A1%86%E7%B4%85%E7%87%88%E9%AB%98%E7%85%A7-%E4%B8%AD%E7%A3%8A%E7%8B%82%E5%90%B8%E8%90%AC%E5%BC%B5%E8%B2%B7%E5%96%AE%E6%8E%92%E9%9A%8A%E7%AD%89%E8%B2%B7-014636699.html"
-        },
-        {
-          "date": "2026-12-22 01:45:00",
-          "source": "富聯網",
-          "title": "《熱門族群》網通股漲停潮再起！中磊、智易、合勤控聯手飆股價 - 富聯網",
-          "link": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398688001&PU=0031"
-        },
-        {
-          "date": "2026-12-22 01:09:50",
-          "source": "CMoney投資網誌",
-          "title": "【09:09 即時新聞】智易(3596)亮燈漲停，高階網通與AI邊緣應用吸睛 - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/cmoneyairesearcher-633a97de-fda4-11f1-bcb2-4e2b84cf1bca"
         }
       ]
     },
@@ -878,6 +885,12 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-22 13:24:25",
+          "source": "CMoney",
+          "title": "2303 聯電 - 曾經慘賠到失眠，從 30 萬累積到千萬的6 條反直覺鐵律- 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192211117"
+        },
+        {
           "date": "2026-12-22 12:30:00",
           "source": "FTNN 新聞網",
           "title": "台股再失守3萬9關卡！台積電淪外資提款機失血142億 聯電成賣超王遭暴砍2.5萬張 - FTNN 新聞網",
@@ -960,12 +973,6 @@
           "source": "CMoney",
           "title": "2303 聯電 - 2026/12/21 00406A今日操作明細- 股市爆料同學會 - CMoney",
           "link": "https://www.cmoney.tw/forum/article/192070422"
-        },
-        {
-          "date": "2026-12-21 08:38:31",
-          "source": "CMoney",
-          "title": "2303 聯電 - 外資買賣超- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192056772"
         }
       ]
     },
@@ -1105,6 +1112,12 @@
           "link": "https://cmnews.com.tw/article/cmoneyairesearcher-7aba085c-fdb9-11f1-963c-98020da07d24"
         },
         {
+          "date": "2026-12-22 01:35:39",
+          "source": "TradingView",
+          "title": "營收速報 - 台光電(2383)11月營收265.12億元年增率高達226.14％ - TradingView",
+          "link": "https://fr.tradingview.com/news/cnyes:dcabb77fdacdf:0/"
+        },
+        {
           "date": "2026-12-21 22:34:59",
           "source": "CMoney投資網誌",
           "title": "【即時新聞】台光電受惠高階材料調漲約10%與產能挹注！全年營收看增128.9% - CMoney投資網誌",
@@ -1115,6 +1128,12 @@
           "source": "UDN",
           "title": "台光電、欣興營運雙旺 權證布局宜鎖定長天期 - UDN",
           "link": "https://udn.com/news/story/7255/9953967"
+        },
+        {
+          "date": "2026-12-21 02:39:06",
+          "source": "CMoney",
+          "title": "2383 台光電- 中國週末傳出，覆銅板仍供不應求： - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192003380"
         }
       ]
     },
@@ -1373,6 +1392,12 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-22 16:30:35",
+          "source": "CMoney",
+          "title": "2345 智邦 - 下班 1 分鐘：《智邦》12/22 的 K 棒在說什麼？ - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192222397"
+        },
+        {
           "date": "2026-12-22 11:51:48",
           "source": "CMoney",
           "title": "2345 智邦 - 思科創新高卻沒人敢追老AI？別再拿舊地圖找新大陸- 股市爆料同學會 - CMoney",
@@ -1455,12 +1480,6 @@
           "source": "富聯網",
           "title": "法人觀點：智邦遭誤植BIS實體清單，美系外資稱影響可控、明年營運續強 - 富聯網",
           "link": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2461317002&PU=0010"
-        },
-        {
-          "date": "2026-12-22 03:43:16",
-          "source": "CMoney",
-          "title": "2345 智邦 - 台股喝了再上😋把握業績成長轉機股- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192128082"
         }
       ]
     },
@@ -1732,9 +1751,27 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-22 15:10:00",
+          "source": "CMoney",
+          "title": "3037 欣興 - AI要減少支出 這隻準備被打到跌停🤭 - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192221496"
+        },
+        {
+          "date": "2026-12-22 15:03:12",
+          "source": "CMoney",
+          "title": "3037 欣興- 欣興、南電、中探針盤後解析- 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192221404"
+        },
+        {
           "date": "2026-12-22 11:09:11",
           "source": "JUKSY 街星",
           "title": "欣興庫藏股3000張10天買完！信驊庫藏股一張破千萬還照買！ - JUKSY 街星",
+          "link": "https://www.juksy.com/article/160060"
+        },
+        {
+          "date": "2026-12-22 11:09:11",
+          "source": "JUKSY 街星",
+          "title": "欣興庫藏股3000張10天買完仍收跌停！信驊每張破千萬、威剛再買6000張！ - JUKSY 街星",
           "link": "https://www.juksy.com/article/160060"
         },
         {
@@ -1742,6 +1779,12 @@
           "source": "CMoney",
           "title": "3037 欣興- 替欣興股友QQ - 股市爆料同學會 - CMoney",
           "link": "https://www.cmoney.tw/forum/article/192190688"
+        },
+        {
+          "date": "2026-12-22 10:36:29",
+          "source": "CMoney",
+          "title": "3037 欣興- 欣興跌停台光電重挫！獲利飆升卻腰斬何時穩- 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192186982"
         },
         {
           "date": "2026-12-22 09:52:00",
@@ -1796,30 +1839,6 @@
           "source": "聚財網",
           "title": "欣興買回庫藏股提前執行完畢 均價585.73元 - 聚財網",
           "link": "https://news.wearn.com/c2172843.html"
-        },
-        {
-          "date": "2026-12-22 08:23:00",
-          "source": "ETtoday財經雲",
-          "title": "PCB載板大廠欣興收跌停　庫藏股3000張買完了 - ETtoday財經雲",
-          "link": "https://finance.ettoday.net/news/3293012"
-        },
-        {
-          "date": "2026-12-22 08:19:15",
-          "source": "經濟日報",
-          "title": "欣興買回庫藏股提前執行完畢 均價585.73元 - 經濟日報",
-          "link": "https://money.udn.com/money/story/5612/9955805"
-        },
-        {
-          "date": "2026-12-22 08:19:13",
-          "source": "udn",
-          "title": "欣興買回庫藏股提前執行完畢 均價585.73元 - udn",
-          "link": "https://udn.com/news/story/121591/9955805"
-        },
-        {
-          "date": "2026-12-22 08:19:00",
-          "source": "富聯網",
-          "title": "《電零組》欣興第九次庫藏股屆滿 每股均價585.73元 - 富聯網",
-          "link": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6399158001&PU=1002"
         }
       ]
     },
@@ -2019,10 +2038,10 @@
           "link": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398448001&PU=0031"
         },
         {
-          "date": "2026-12-21 22:43:16",
+          "date": "2026-12-21 23:21:35",
           "source": "CMoney",
-          "title": "1303 南亞 - 🥰週二台玻啟碁合勤控南亞新漢神達所羅門國巨華經資通大銀仁寶- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192068994"
+          "title": "1303 南亞 - 保底900元≠股價一定到900 - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192221706"
         }
       ]
     },
