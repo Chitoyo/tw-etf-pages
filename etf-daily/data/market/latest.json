@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:23:13+08:00",
+  "generated_at": "2026-12-24T03:44:58+08:00",
   "note": "股數單位為股（÷1000＝張）。新聞只有標題與連結，僅供索引，內容需另行確認。",
   "trading_days_recent": [
     "2026-11-24",
@@ -301,6 +301,18 @@
           "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-11a4080c-fedb-11f1-bfea-3bea33f3ee3b"
         },
         {
+          "date": "2026-12-23 13:33:38",
+          "source": "CMoney投資網誌",
+          "title": "【即時新聞】全新(2455)爆量摜入跌停，外資大賣2529張要反轉了？ - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-75e0de3e-fed5-11f1-98cf-bcc68c091cee"
+        },
+        {
+          "date": "2026-12-23 05:08:33",
+          "source": "TradingView",
+          "title": "盤中速報 - 全新(2455)股價殺至跌停，跌停價266.5元，成交15,379張 - TradingView",
+          "link": "https://fr.tradingview.com/news/cnyes:7d8d582c3acdf:0/"
+        },
+        {
           "date": "2026-12-23 01:01:09",
           "source": "CMoney投資網誌",
           "title": "【09:00 即時新聞】全新(2455)亮燈漲停，光通訊與AI題材受買盤關注 - CMoney投資網誌",
@@ -317,6 +329,12 @@
           "source": "CMoney",
           "title": "全新（2455）投信賣超誰在出－熱門話題｜股市爆料同學會 - CMoney",
           "link": "https://mobile.cmoney.tw/forum/stock/2455?s=technical-analysis&trending=3"
+        },
+        {
+          "date": "2026-12-22 08:54:15",
+          "source": "CMoney",
+          "title": "中國信託綜合證券剛剛發布了一份全新(2455)的券商報告，目標價為399.00，多空評等為看多 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192225469"
         },
         {
           "date": "2026-12-22 06:07:41",
@@ -444,6 +462,12 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-23 15:41:38",
+          "source": "經濟日報",
+          "title": "智易、中磊 認購看俏 | 權證特區 | 證券 - 經濟日報",
+          "link": "https://money.udn.com/money/story/5739/9958622"
+        },
+        {
           "date": "2026-12-23 13:09:39",
           "source": "CMoney投資網誌",
           "title": "【即時新聞】智易第三季獲利創歷史新高！投信單日大買逾3000張啟動作帳行情 - CMoney投資網誌",
@@ -526,12 +550,6 @@
           "source": "經濟日報",
           "title": "網通衛星族群躍投信年底作帳標的 行情可期 智易、啓碁認購發威 | 權證特區 | 證券 - 經濟日報",
           "link": "https://money.udn.com/money/story/5739/9956255"
-        },
-        {
-          "date": "2026-12-22 15:52:52",
-          "source": "經濟日報",
-          "title": "網通衛星族群躍投信年底作帳標的 行情可期 智易、啓碁認購發威 - 經濟日報",
-          "link": "https://money.udn.com/money/amp/story/5739/9956255"
         }
       ]
     },
@@ -647,6 +665,36 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-23 18:17:29",
+          "source": "CMoney投資網誌",
+          "title": "【即時新聞】智邦(2345)烏龍利空摔跌停，資金狂湧這「3檔網通概念股」接棒攻！ - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-1ceaca5c-fefd-11f1-8850-4ecdf9ea19ed"
+        },
+        {
+          "date": "2026-12-23 17:03:40",
+          "source": "CMoney投資網誌",
+          "title": "【即時新聞】智邦捲入美管制利空跌停，外資逆勢掃貨千張要反轉了？ - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-cd7d3319-fef2-11f1-8f98-7913b44cc17a"
+        },
+        {
+          "date": "2026-12-23 16:58:30",
+          "source": "CMoney投資網誌",
+          "title": "【即時新聞】智邦(2345)捲美禁令連吞2跌停！資金急卡位這「3檔網通概念股」！ - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-14815dd5-fef2-11f1-9990-0ed141048447"
+        },
+        {
+          "date": "2026-12-23 16:19:03",
+          "source": "CMoney投資網誌",
+          "title": "【即時新聞】智邦最新利空衝擊亮燈跌停，外資逆勢狂掃千張要反轉了？ - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-918012aa-feec-11f1-89b5-b9f2fefe70c2"
+        },
+        {
+          "date": "2026-12-23 15:58:17",
+          "source": "經濟日報",
+          "title": "智邦重挫 外資連買力挺 - 經濟日報",
+          "link": "https://money.udn.com/money/story/5607/9958658"
+        },
+        {
           "date": "2026-12-23 14:04:48",
           "source": "CMoney投資網誌",
           "title": "【即時新聞】智邦(2345)捲入列管風波摜跌停，這「3檔概念股」逆勢爆量大漲！ - CMoney投資網誌",
@@ -695,46 +743,16 @@
           "link": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6400390001&PU=1002"
         },
         {
+          "date": "2026-12-23 09:04:10",
+          "source": "CMoney",
+          "title": "2345 智邦 - 【金包銀之智邦：跳空殺跌停破千五！一根長黑連破三均線？】 - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192305444"
+        },
+        {
           "date": "2026-12-23 08:44:10",
           "source": "永豐金證券",
           "title": "智邦（2345）做什麼？營收創歷史新高，卻捲入美國實體清單風波？AI交換器龍頭業務、財報與評價全解析 - 永豐金證券",
           "link": "https://www.sinotrade.com.tw/richclub/StockWiki/%E6%99%BA%E9%82%A6-2345-%E5%81%9A%E4%BB%80%E9%BA%BC-%E7%87%9F%E6%94%B6%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-%E5%8D%BB%E6%8D%B2%E5%85%A5%E7%BE%8E%E5%9C%8B%E5%AF%A6%E9%AB%94%E6%B8%85%E5%96%AE%E9%A2%A8%E6%B3%A2-AI%E4%BA%A4%E6%8F%9B%E5%99%A8%E9%BE%8D%E9%A0%AD%E6%A5%AD%E5%8B%99-%E8%B2%A1%E5%A0%B1%E8%88%87%E8%A9%95%E5%83%B9%E5%85%A8%E8%A7%A3%E6%9E%90-6b2b87839e200a229828d7a7"
-        },
-        {
-          "date": "2026-12-23 07:57:04",
-          "source": "蕃新聞",
-          "title": "智邦好綠！英文名遭列美國管制清單？連二跌停、每張蒸發逾34萬 - 蕃新聞",
-          "link": "https://n.yam.com/Article/20261223586500"
-        },
-        {
-          "date": "2026-12-23 05:51:03",
-          "source": "理財周刊",
-          "title": "智邦好綠！英文名遭列美國管制清單？連二跌停、每張蒸發逾34萬 - 理財周刊",
-          "link": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/273053"
-        },
-        {
-          "date": "2026-12-23 04:50:00",
-          "source": "FTNN 新聞網",
-          "title": "美國實體清單風暴未歇！智邦再摜跌停、失守1500元網通股「這檔」11月獲利年增320%也亮綠燈 - FTNN 新聞網",
-          "link": "https://www.ftnn.com.tw/news/607708"
-        },
-        {
-          "date": "2026-12-23 04:42:29",
-          "source": "旺得富理財網",
-          "title": "反指標又發威？中環砸3億買智邦慘套牢「自家股價卻噴漲停」法人點名這1歷史劇本是解套關鍵- 上市櫃 - 旺得富理財網",
-          "link": "https://wantrich.chinatimes.com/news/20261223900183-420101"
-        },
-        {
-          "date": "2026-12-23 04:34:59",
-          "source": "Yahoo新聞",
-          "title": "苦等美方管制清單更正名稱! 智邦再現跌停 股價摜破1500元 - Yahoo新聞",
-          "link": "https://tw.news.yahoo.com/%E8%8B%A6%E7%AD%89%E7%BE%8E%E6%96%B9%E7%AE%A1%E5%88%B6%E6%B8%85%E5%96%AE%E6%9B%B4%E6%AD%A3%E5%90%8D%E7%A8%B1-%E6%99%BA%E9%82%A6%E5%86%8D%E7%8F%BE%E8%B7%8C%E5%81%9C-%E8%82%A1%E5%83%B9%E6%91%9C%E7%A0%B41500%E5%85%83-034125642.html"
-        },
-        {
-          "date": "2026-12-23 04:30:00",
-          "source": "Yahoo新聞",
-          "title": "苦等美方管制清單更正名稱! 智邦再現跌停 股價摜破1500元 - Yahoo新聞",
-          "link": "https://tw.news.yahoo.com/%E8%8B%A6%E7%AD%89%E7%BE%8E%E6%96%B9%E7%AE%A1%E5%88%B6%E6%B8%85%E5%96%AE%E6%9B%B4%E6%AD%A3%E5%90%8D%E7%A8%B1-%E6%99%BA%E9%82%A6%E5%86%8D%E7%8F%BE%E8%B7%8C%E5%81%9C-%E8%82%A1%E5%83%B9%E6%91%9C%E7%A0%B41500%E5%85%83-034125642.html"
         }
       ]
     },
@@ -872,6 +890,12 @@
           "source": "TradingView",
           "title": "盤中速報 - 金居(8358)股價殺至跌停，跌停價218.5元，成交8,300張 - TradingView",
           "link": "https://fr.tradingview.com/news/cnyes:52149a5c5acdf:0/"
+        },
+        {
+          "date": "2026-12-22 15:46:17",
+          "source": "CMoney",
+          "title": "8358 金居 - 2026/12/23 ➡️ 金居籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192357047"
         },
         {
           "date": "2026-12-22 15:10:57",
@@ -1012,6 +1036,18 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-23 16:19:35",
+          "source": "CMoney",
+          "title": "3037 欣興- 國安雞精明天進場.空不了- 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192358378"
+        },
+        {
+          "date": "2026-12-23 14:46:24",
+          "source": "CMoney投資網誌",
+          "title": "【即時新聞】欣興(3037)護盤無力重挫9%！這「3檔載板概念股」賣壓全面引爆！ - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-a0702052-fedf-11f1-813d-376d0243895b"
+        },
+        {
           "date": "2026-12-23 13:47:15",
           "source": "CMoney投資網誌",
           "title": "【即時新聞】欣興(3037)庫藏股失靈重挫9%！這「3檔載板概念股」同步遭提款！ - CMoney投資網誌",
@@ -1088,18 +1124,6 @@
           "source": "富聯網",
           "title": "個股：欣興(3037)更正12/17-12/22買回庫藏股939張，平均每股594.82元 - 富聯網",
           "link": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2461530002&PU=0010"
-        },
-        {
-          "date": "2026-12-22 23:05:00",
-          "source": "富聯網",
-          "title": "個股：欣興(3037)更正12/11止買回庫藏股1,050張，平均每股625.94元 - 富聯網",
-          "link": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2461528002&PU=0009"
-        },
-        {
-          "date": "2026-12-22 19:20:00",
-          "source": "Facebook",
-          "title": "【PCB載板大廠欣興收跌停 庫藏股3000張買完了】\n（#大表哥） - Facebook",
-          "link": "https://www.facebook.com/ETtoday/posts/pcb%E8%BC%89%E6%9D%BF%E5%A4%A7%E5%BB%A0%E6%AC%A3%E8%88%88%E6%94%B6%E8%B7%8C%E5%81%9C-%E5%BA%AB%E8%97%8F%E8%82%A13000%E5%BC%B5%E8%B2%B7%E5%AE%8C%E4%BA%86-%E5%A4%A7%E8%A1%A8%E5%93%A5/1682339023925176/"
         }
       ]
     },
