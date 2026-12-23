@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T04:05:49+08:00",
+  "run_at": "2026-12-24T00:23:06+08:00",
   "sync": {
     "00981A": {
       "skipped": true
@@ -12,42 +12,32 @@
     "00981A": {
       "name": "主動統一台股增長",
       "ok": true,
-      "as_of_date": "2026-12-22",
-      "already_archived_before_fetch": true,
+      "as_of_date": "2026-12-23",
+      "already_archived_before_fetch": false,
       "source": "uni_excel",
-      "fetched_at": "2026-12-23T04:05:52+08:00",
-      "nav_total": 243902262629.0,
-      "nav_total_raw": "NTD 243,902,262,629",
+      "fetched_at": "2026-12-24T00:23:09+08:00",
+      "nav_total": 227040596728.0,
+      "nav_total_raw": "NTD 227,040,596,728",
       "units_raw": "12,091,209,000",
-      "nav_per_unit_raw": "NTD 20.17",
+      "nav_per_unit_raw": "NTD 18.78",
       "holdings_count": 52,
-      "snapshot_file": "etf-daily/data/snapshots/00981A/2026-12-22.json",
-      "prev_as_of_date": "2026-12-21",
-      "change_file": "etf-daily/data/changes/00981A/2026-12-22.json",
+      "snapshot_file": "etf-daily/data/snapshots/00981A/2026-12-23.json",
+      "prev_as_of_date": "2026-12-22",
+      "change_file": "etf-daily/data/changes/00981A/2026-12-23.json",
       "summary": {
-        "first_buy": 2,
-        "increase": 2,
-        "decrease": 4,
-        "full_exit": 0
+        "first_buy": 1,
+        "increase": 1,
+        "decrease": 1,
+        "full_exit": 1
       },
       "changes": {
         "first_buy": [
           {
-            "stock_code": "1319",
-            "stock_name": "東陽",
+            "stock_code": "2455",
+            "stock_name": "全新",
             "prev_shares": 0,
-            "curr_shares": 800000,
-            "shares_delta": 800000,
-            "prev_weight_pct": null,
-            "curr_weight_pct": 0.03,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "3596",
-            "stock_name": "智易",
-            "prev_shares": 0,
-            "curr_shares": 300000,
-            "shares_delta": 300000,
+            "curr_shares": 200000,
+            "shares_delta": 200000,
             "prev_weight_pct": null,
             "curr_weight_pct": 0.02,
             "streak_days": 1
@@ -55,134 +45,74 @@
         ],
         "increase": [
           {
-            "stock_code": "6271",
-            "stock_name": "同欣電",
-            "prev_shares": 3510000,
-            "curr_shares": 4010000,
-            "shares_delta": 500000,
-            "prev_weight_pct": 0.28,
-            "curr_weight_pct": 0.36,
+            "stock_code": "3596",
+            "stock_name": "智易",
+            "prev_shares": 300000,
+            "curr_shares": 400000,
+            "shares_delta": 100000,
+            "prev_weight_pct": 0.02,
+            "curr_weight_pct": 0.04,
             "streak_days": 1
-          },
-          {
-            "stock_code": "1590",
-            "stock_name": "亞德客-KY",
-            "prev_shares": 158000,
-            "curr_shares": 208000,
-            "shares_delta": 50000,
-            "prev_weight_pct": 0.06,
-            "curr_weight_pct": 0.09,
-            "streak_days": 2
           }
         ],
         "decrease": [
           {
-            "stock_code": "2303",
-            "stock_name": "聯電",
-            "prev_shares": 60392000,
-            "curr_shares": 44024000,
-            "shares_delta": -16368000,
-            "prev_weight_pct": 2.09,
-            "curr_weight_pct": 1.55,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "2383",
-            "stock_name": "台光電",
-            "prev_shares": 5432000,
-            "curr_shares": 4959000,
-            "shares_delta": -473000,
-            "prev_weight_pct": 7.92,
-            "curr_weight_pct": 6.89,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "3264",
-            "stock_name": "欣銓",
-            "prev_shares": 3460000,
-            "curr_shares": 3114000,
-            "shares_delta": -346000,
-            "prev_weight_pct": 0.21,
-            "curr_weight_pct": 0.19,
-            "streak_days": 1
-          },
-          {
             "stock_code": "2345",
             "stock_name": "智邦",
-            "prev_shares": 8443000,
-            "curr_shares": 8212000,
-            "shares_delta": -231000,
-            "prev_weight_pct": 6.08,
-            "curr_weight_pct": 5.59,
-            "streak_days": 1
+            "prev_shares": 8212000,
+            "curr_shares": 8132000,
+            "shares_delta": -80000,
+            "prev_weight_pct": 5.59,
+            "curr_weight_pct": 5.35,
+            "streak_days": 2
           }
         ],
-        "full_exit": []
+        "full_exit": [
+          {
+            "stock_code": "8358",
+            "stock_name": "金居",
+            "prev_shares": 354000,
+            "curr_shares": 0,
+            "shares_delta": -354000,
+            "prev_weight_pct": 0.04,
+            "curr_weight_pct": null,
+            "streak_days": 1
+          }
+        ]
       }
     },
     "00988A": {
       "name": "主動統一全球創新",
       "ok": true,
-      "as_of_date": "2026-12-21",
-      "already_archived_before_fetch": true,
+      "as_of_date": "2026-12-22",
+      "already_archived_before_fetch": false,
       "source": "uni_excel",
-      "fetched_at": "2026-12-23T04:05:56+08:00",
-      "nav_total": 37461523107.0,
-      "nav_total_raw": "NTD 37,461,523,107",
-      "units_raw": "2,756,937,000",
-      "nav_per_unit_raw": "NTD 13.59",
+      "fetched_at": "2026-12-24T00:23:13+08:00",
+      "nav_total": 36521632431.0,
+      "nav_total_raw": "NTD 36,521,632,431",
+      "units_raw": "2,745,437,000",
+      "nav_per_unit_raw": "NTD 13.30",
       "holdings_count": 31,
-      "snapshot_file": "etf-daily/data/snapshots/00988A/2026-12-21.json",
-      "prev_as_of_date": "2026-12-18",
-      "change_file": "etf-daily/data/changes/00988A/2026-12-21.json",
+      "snapshot_file": "etf-daily/data/snapshots/00988A/2026-12-22.json",
+      "prev_as_of_date": "2026-12-21",
+      "change_file": "etf-daily/data/changes/00988A/2026-12-22.json",
       "summary": {
-        "first_buy": 1,
-        "increase": 3,
-        "decrease": 1,
-        "full_exit": 3
+        "first_buy": 0,
+        "increase": 1,
+        "decrease": 3,
+        "full_exit": 0
       },
       "changes": {
-        "first_buy": [
-          {
-            "stock_code": "CBRS US",
-            "stock_name": "CEREBRAS SYSTEMS INC - A",
-            "prev_shares": 0,
-            "curr_shares": 60000,
-            "shares_delta": 60000,
-            "prev_weight_pct": null,
-            "curr_weight_pct": 0.75,
-            "streak_days": 1
-          }
-        ],
+        "first_buy": [],
         "increase": [
           {
             "stock_code": "3697 JP",
             "stock_name": "SHIFT INC",
-            "prev_shares": 2000000,
-            "curr_shares": 2700000,
-            "shares_delta": 700000,
-            "prev_weight_pct": 1.33,
-            "curr_weight_pct": 1.89,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "SAIL US",
-            "stock_name": "SAILPOINT INC",
-            "prev_shares": 350000,
-            "curr_shares": 750000,
-            "shares_delta": 400000,
-            "prev_weight_pct": 0.85,
-            "curr_weight_pct": 1.9,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "6324 JP",
-            "stock_name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
-            "prev_shares": 190700,
-            "curr_shares": 225800,
-            "shares_delta": 35100,
-            "prev_weight_pct": 0.62,
-            "curr_weight_pct": 0.81,
+            "prev_shares": 2700000,
+            "curr_shares": 3000000,
+            "shares_delta": 300000,
+            "prev_weight_pct": 1.89,
+            "curr_weight_pct": 2.13,
             "streak_days": 2
           }
         ],
@@ -190,46 +120,35 @@
           {
             "stock_code": "3037",
             "stock_name": "欣興",
-            "prev_shares": 1250000,
-            "curr_shares": 750000,
-            "shares_delta": -500000,
-            "prev_weight_pct": 2.11,
-            "curr_weight_pct": 1.3,
+            "prev_shares": 750000,
+            "curr_shares": 353000,
+            "shares_delta": -397000,
+            "prev_weight_pct": 1.3,
+            "curr_weight_pct": 0.57,
+            "streak_days": 2
+          },
+          {
+            "stock_code": "3017",
+            "stock_name": "奇鋐",
+            "prev_shares": 550000,
+            "curr_shares": 400000,
+            "shares_delta": -150000,
+            "prev_weight_pct": 3.65,
+            "curr_weight_pct": 2.57,
+            "streak_days": 1
+          },
+          {
+            "stock_code": "AMD US",
+            "stock_name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
+            "prev_shares": 40000,
+            "curr_shares": 27000,
+            "shares_delta": -13000,
+            "prev_weight_pct": 1.78,
+            "curr_weight_pct": 1.17,
             "streak_days": 1
           }
         ],
-        "full_exit": [
-          {
-            "stock_code": "1303",
-            "stock_name": "南亞",
-            "prev_shares": 800000,
-            "curr_shares": 0,
-            "shares_delta": -800000,
-            "prev_weight_pct": 0.42,
-            "curr_weight_pct": null,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "007660 KS",
-            "stock_name": "ISUPETASYS CO LTD",
-            "prev_shares": 90000,
-            "curr_shares": 0,
-            "shares_delta": -90000,
-            "prev_weight_pct": 0.46,
-            "curr_weight_pct": null,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "6223",
-            "stock_name": "旺矽",
-            "prev_shares": 25000,
-            "curr_shares": 0,
-            "shares_delta": -25000,
-            "prev_weight_pct": 0.25,
-            "curr_weight_pct": null,
-            "streak_days": 1
-          }
-        ]
+        "full_exit": []
       }
     }
   }
