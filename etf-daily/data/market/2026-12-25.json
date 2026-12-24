@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:13:01+08:00",
+  "generated_at": "2026-12-25T03:43:19+08:00",
   "note": "股數單位為股（÷1000＝張）。新聞只有標題與連結，僅供索引，內容需另行確認。",
   "trading_days_recent": [
     "2026-11-25",
@@ -498,6 +498,12 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-24 16:56:06",
+          "source": "LIFE 生活網",
+          "title": "11月營收今年來連11月年增 法人看好緯穎明年EPS年增率可達50%以上 - LIFE 生活網",
+          "link": "https://life.tw/article/11%E6%9C%88%E7%87%9F%E6%94%B6%E4%BB%8A%E5%B9%B4%E4%BE%86%E9%80%A311%E6%9C%88%E5%B9%B4%E5%A2%9E-%E6%B3%95%E4%BA%BA%E7%9C%8B%E5%A5%BD%E7%B7%AF%E7%A9%8E%E6%98%8E%E5%B9%B4eps%E5%B9%B4%E5%A2%9E%E7%8E%87%E5%8F%AF-3282561"
+        },
+        {
           "date": "2026-12-24 13:44:31",
           "source": "CMoney投資網誌",
           "title": "【即時新聞】緯穎受惠AI伺服器專案放量，投信連買力挺股價大漲逾8%攻上1675元！ - CMoney投資網誌",
@@ -647,6 +653,12 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-24 14:29:07",
+          "source": "CMoney",
+          "title": "2303 聯電 - 大家晚安！平安夜愉快！融資餘額變化！ - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192483175"
+        },
+        {
           "date": "2026-12-24 14:00:55",
           "source": "CMoney",
           "title": "2303 聯電 - 《聯電》12/24 誰在大買？【華南永昌】買超18,178 張居冠 - 股市爆料同學會 - CMoney",
@@ -729,12 +741,6 @@
           "source": "CMoney",
           "title": "2303 聯電 - 今偏暖明轉雨降溫吳德榮：週末創入冬低溫「跌破6度」 - 股市爆料同學會 - CMoney",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vQndjTHN3OG5tb1FKS0pHZTFWanVUUHk4Zlk2dUJxcUk1V0YxRGJKeWdGWFVTd0NObDZNZG52bGdkTFVueVZ4LWUtbGRfY1RDQjBlRzMxalY?oc=5"
-        },
-        {
-          "date": "2026-12-23 08:31:57",
-          "source": "CMoney",
-          "title": "2303 聯電 - 上市投信買超近5個交易日以來排行- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192300402"
         }
       ]
     },
@@ -928,6 +934,12 @@
       ],
       "news_index": [
         {
+          "date": "2026-12-24 16:34:13",
+          "source": "聚財網",
+          "title": "低軌衛星再度點火！奇鋐強攻漲停、華通 燿華搶搭太空商機 - 聚財網",
+          "link": "https://news.wearn.com/c2174751.html"
+        },
+        {
           "date": "2026-12-24 14:00:00",
           "source": "FTNN 新聞網",
           "title": "低軌衛星股行情點燃？指標股走勢分歧「華通漲逾4%」 奇鋐亮燈止跌、兆赫卻摔7% - FTNN 新聞網",
@@ -994,6 +1006,12 @@
           "link": "https://cmnews.com.tw/article/cmoneyairesearcher-a070a78b-ff3b-11f1-9764-2d792bce3830"
         },
         {
+          "date": "2026-12-23 16:34:34",
+          "source": "CMoney",
+          "title": "3017 奇鋐 - 2026/12/24 ➡️ 奇鋐籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192484585"
+        },
+        {
           "date": "2026-12-23 13:00:00",
           "source": "經濟日報",
           "title": "電腦周邊、電機機械股點火 奇鋐領軍5檔亮燈漲停 - 經濟日報",
@@ -1004,18 +1022,6 @@
           "source": "永豐金證券",
           "title": "奇鋐（3017）做什麼？股價為什麼重挫跌停？前三季EPS 73.86 元，從電腦風扇轉型到AI伺服器液冷廠｜股市話題 - 永豐金證券",
           "link": "https://www.sinotrade.com.tw/richclub/StockWiki/%E5%A5%87%E9%8B%90-3017-%E5%81%9A%E4%BB%80%E9%BA%BC-%E8%82%A1%E5%83%B9%E7%82%BA%E4%BB%80%E9%BA%BC%E9%87%8D%E6%8C%AB%E8%B7%8C%E5%81%9C-%E5%89%8D%E4%B8%89%E5%AD%A3EPS-73-86-%E5%85%83-%E5%BE%9E%E9%9B%BB%E8%85%A6%E9%A2%A8%E6%89%87%E8%BD%89%E5%9E%8B%E5%88%B0AI%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%B6%B2%E5%86%B7%E5%BB%A0-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-69e73ca3828d0b0adeeda706"
-        },
-        {
-          "date": "2026-12-23 08:42:56",
-          "source": "CMoney",
-          "title": "3017 奇鋐- 昨喊的跌停真來了哈- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192302045"
-        },
-        {
-          "date": "2026-12-23 08:00:00",
-          "source": "經濟日報",
-          "title": "散熱股又有大消息？花旗喊買奇鋐、雙鴻 目標價齊升逾14% - 經濟日報",
-          "link": "https://money.udn.com/money/story/5607/9764569"
         }
       ]
     },
