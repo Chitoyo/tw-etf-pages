@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:20:01+08:00",
+  "generated_at": "2026-12-26T03:29:58+08:00",
   "note": "股數單位為股（÷1000＝張）。新聞只有標題與連結，僅供索引，內容需另行確認。",
   "trading_days_recent": [
     "2026-11-26",
@@ -545,6 +545,12 @@
           "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-25a1492d-ffa0-11f1-bc56-311299106489"
         },
         {
+          "date": "2026-12-24 13:01:16",
+          "source": "TradingView",
+          "title": "〈焦點股〉緯穎AI伺服器看旺獲外資喊高目標價 股價衝破6300元飆天價 - TradingView",
+          "link": "https://it.tradingview.com/news/cnyes:3d224fcfdacdf:0/"
+        },
+        {
           "date": "2026-12-24 09:35:42",
           "source": "永豐金證券",
           "title": "三大法人買賣超 – 外資買超(2891)中信金、(2330)台積電，投信買超(6669)緯穎、(2382)廣達，法人合計買超246.59億元 - 永豐金證券",
@@ -975,6 +981,12 @@
           "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-b5290da3-000a-11f2-a968-d75050f2714c"
         },
         {
+          "date": "2026-12-24 22:25:08",
+          "source": "永豐金證券",
+          "title": "今日漲停股｜AI散熱與機器人強勢反彈，奇鋐、所羅門、浩鼎強攻漲停，台股量縮勁揚768點 1224｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "link": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%BB%8A%E6%97%A5%E6%BC%B2%E5%81%9C%E8%82%A1-AI%E6%95%A3%E7%86%B1%E8%88%87%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%BC%B7%E5%8B%A2%E5%8F%8D%E5%BD%88-%E5%A5%87%E9%8B%90-%E6%89%80%E7%BE%85%E9%96%80-%E6%B5%A9%E9%BC%8E%E5%BC%B7%E6%94%BB%E6%BC%B2%E5%81%9C-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E5%8B%81%E6%8F%9A768%E9%BB%9E-1224-6b2cc07596c20a220cfed270"
+        },
+        {
           "date": "2026-12-24 16:34:13",
           "source": "聚財網",
           "title": "低軌衛星再度點火！奇鋐強攻漲停、華通 燿華搶搭太空商機 - 聚財網",
@@ -1045,12 +1057,6 @@
           "source": "聚財網",
           "title": "散熱股滿血反攻！健策攻漲停、奇鋐大漲逾8% - 聚財網",
           "link": "https://news.wearn.com/c2174263.html"
-        },
-        {
-          "date": "2026-12-24 01:44:58",
-          "source": "CMoney投資網誌",
-          "title": "【09:44 即時新聞】奇鋐(3017)股價走強，市場聚焦AI水冷散熱題材 - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/cmoneyairesearcher-a070a78b-ff3b-11f1-9764-2d792bce3830"
         }
       ]
     },
