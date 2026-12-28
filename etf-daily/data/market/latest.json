@@ -1,9 +1,7 @@
 {
-  "generated_at": "2026-12-26T03:29:58+08:00",
+  "generated_at": "2026-12-29T03:51:48+08:00",
   "note": "股數單位為股（÷1000＝張）。新聞只有標題與連結，僅供索引，內容需另行確認。",
   "trading_days_recent": [
-    "2026-11-26",
-    "2026-11-27",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -22,7 +20,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-28"
   ],
   "twse_holidays": [
     {
@@ -173,12 +172,12 @@
   ],
   "etfs": {
     "00981A": {
-      "as_of_date": "2026-12-24",
-      "prev_as_of_date": "2026-12-23"
+      "as_of_date": "2026-12-28",
+      "prev_as_of_date": "2026-12-24"
     },
     "00988A": {
-      "as_of_date": "2026-12-23",
-      "prev_as_of_date": "2026-12-22"
+      "as_of_date": "2026-12-24",
+      "prev_as_of_date": "2026-12-23"
     }
   },
   "stocks": {
@@ -188,18 +187,12 @@
         {
           "etf": "00981A",
           "type": "increase",
-          "as_of_date": "2026-12-24",
-          "shares_delta": 1100000
+          "as_of_date": "2026-12-28",
+          "shares_delta": 994000
         }
       ],
       "market": "TW",
       "price": [
-        {
-          "date": "2026-12-11",
-          "close": 196.5,
-          "spread": -14.5,
-          "volume": 10793414
-        },
         {
           "date": "2026-12-14",
           "close": 194.0,
@@ -253,16 +246,15 @@
           "close": 215.0,
           "spread": 14.0,
           "volume": 17946371
+        },
+        {
+          "date": "2026-12-28",
+          "close": 215.5,
+          "spread": 0.5,
+          "volume": 15606850
         }
       ],
       "institutional_net": [
-        {
-          "date": "2026-12-18",
-          "foreign": -8030924,
-          "trust": 7786315,
-          "dealer": 41585,
-          "total": -203024
-        },
         {
           "date": "2026-12-21",
           "foreign": -6877170,
@@ -290,98 +282,51 @@
           "trust": 7357649,
           "dealer": 267619,
           "total": -76276
+        },
+        {
+          "date": "2026-12-28",
+          "foreign": -5678963,
+          "trust": 5257713,
+          "dealer": -294019,
+          "total": -715269
         }
       ],
       "news_index": [
         {
-          "date": "2026-12-25 03:13:35",
-          "source": "CMoney投資網誌",
-          "title": "【即時新聞】光寶科(2301)祭庫藏股大漲近7%，這「3檔電源概念股」買氣爆棚！ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-2bd5c9a8-0011-11f2-87c9-4308beebdb4f"
-        },
-        {
-          "date": "2026-12-25 02:29:27",
-          "source": "CMoney投資網誌",
-          "title": "【即時新聞】光寶科(2301)宣布買回萬張庫藏股，強彈近7%要反轉了？ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-01c42ab5-000b-11f2-bcda-2cf132304773"
-        },
-        {
-          "date": "2026-12-24 19:42:58",
-          "source": "聚財網",
-          "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
-          "link": "https://news.wearn.com/c2159811.html"
-        },
-        {
-          "date": "2026-12-24 07:01:42",
-          "source": "台灣好新聞",
-          "title": "聖誕庫藏股大禮包！可成擬砸52.5億買回4.93%股本、光寶科飆6.97% - 台灣好新聞",
-          "link": "https://www.taiwanhot.net/news/1158109/%E8%81%96%E8%AA%95%E5%BA%AB%E8%97%8F%E8%82%A1%E5%A4%A7%E7%A6%AE%E5%8C%85%EF%BC%81%E5%8F%AF%E6%88%90%E6%93%AC%E7%A0%B852.5%E5%84%84%E8%B2%B7%E5%9B%9E4.93%25%E8%82%A1%E6%9C%AC%E3%80%81%E5%85%89%E5%AF%B6%E7%A7%91%E9%A3%866.97%25"
-        },
-        {
-          "date": "2026-12-24 06:34:58",
-          "source": "理財周刊",
-          "title": "聖誕庫藏股大禮包！可成擬砸52.5億買回4.93%股本、光寶科飆6.97% - 理財周刊",
-          "link": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/273521"
-        },
-        {
-          "date": "2026-12-24 05:28:10",
-          "source": "旺得富理財網",
-          "title": "庫藏股護盤誰玩真的？欣興砸17億100％火速買足、光寶科首日飆7％ 專家最推「這1檔」買回就註銷- 上市櫃 - 旺得富理財網",
-          "link": "https://wantrich.chinatimes.com/news/20261224900280-420101"
-        },
-        {
-          "date": "2026-12-24 05:23:38",
-          "source": "旺得富理財網",
-          "title": "庫藏股護盤誰玩真的？欣興砸17億100％火速買足、光寶科首日飆7％ 專家最推「這1檔」買回就註銷 - 旺得富理財網",
-          "link": "https://wantrich.chinatimes.com/news/20261224900280-420101"
-        },
-        {
-          "date": "2026-12-24 05:23:38",
-          "source": "旺得富理財網",
-          "title": "庫藏股護盤誰玩真的？欣興砸17億100％火速買足、光寶科首日飆7％ 專家最推「這1檔」買回就註銷- 上市櫃 - 旺得富理財網",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDRFN1WGhVRDltbWJvY0NpcGVVcFR6dEVIMnhEY3VzdHhLUnR3clI2MkRfdVVWQ3c0dWlyV0NadE55UGYzdzNYY191SHpiNzRuVGR1aW5SQVFHblBQX3ZEMjVyTTRnU2huNFE?oc=5"
-        },
-        {
-          "date": "2026-12-24 04:40:30",
-          "source": "Yahoo股市",
-          "title": "從高點一路摔近4成！光寶科出手砸最高25.5億「買回1萬張庫藏股」 今勁揚逾6% - Yahoo股市",
-          "link": "https://tw.stock.yahoo.com/news/%E5%BE%9E%E9%AB%98%E9%BB%9E-%E8%B7%AF%E6%91%94%E8%BF%914%E6%88%90-%E5%85%89%E5%AF%B6%E7%A7%91%E5%87%BA%E6%89%8B%E7%A0%B8%E6%9C%80%E9%AB%9825-5%E5%84%84-%E8%B2%B7%E5%9B%9E1%E8%90%AC%E5%BC%B5%E5%BA%AB%E8%97%8F%E8%82%A1-043300553.html"
-        },
-        {
-          "date": "2026-12-24 04:33:00",
-          "source": "FTNN 新聞網",
-          "title": "從高點一路摔近4成！光寶科出手砸最高25.5億「買回1萬張庫藏股」 今勁揚逾6% - FTNN 新聞網",
-          "link": "https://www.ftnn.com.tw/news/608046"
-        },
-        {
-          "date": "2026-12-24 03:47:40",
-          "source": "Yahoo股市",
-          "title": "光寶科砸25億元買回萬張庫藏股 盤中飆漲7%重返210元 - Yahoo股市",
-          "link": "https://tw.stock.yahoo.com/news/%E5%85%89%E5%AF%B6%E7%A7%91%E7%A0%B825%E5%84%84%E5%85%83%E8%B2%B7%E5%9B%9E%E8%90%AC%E5%BC%B5%E5%BA%AB%E8%97%8F%E8%82%A1-%E7%9B%A4%E4%B8%AD%E9%A3%86%E6%BC%B27%E9%87%8D%E8%BF%94210%E5%85%83-034542898.html"
-        },
-        {
-          "date": "2026-12-24 03:07:46",
-          "source": "CMoney投資網誌",
-          "title": "【11:07 即時新聞】光寶科(2301)股價走強，庫藏股啟動成盤中焦點 - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/cmoneyairesearcher-318dedc2-ff47-11f1-a632-865c5ed8b8da"
-        },
-        {
-          "date": "2026-12-24 02:36:34",
-          "source": "自由財經",
-          "title": "焦點股》光寶科：實施庫藏股 買盤點火衝鋒 - 自由財經",
-          "link": "https://ec.ltn.com.tw/article/breakingnews/5682318"
-        },
-        {
-          "date": "2026-12-24 02:01:01",
-          "source": "CMoney投資網誌",
-          "title": "【12/24 產業即時新聞】伺服器電源族群強勢走揚，雙雄光寶科與台達電領軍AI供應鏈走高 - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/cmoneyairesearcher-de2d1b4a-ff3d-11f1-bbc4-e63de8d17c95"
-        },
-        {
-          "date": "2026-12-24 01:51:00",
+          "date": "2026-12-28 08:00:00",
           "source": "富聯網",
-          "title": "個股：光寶科今起實施庫藏股，盤中股價漲逾5.47%，估Q4低軌衛星電源出貨倍增 - 富聯網",
-          "link": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2462286002&PU=0009"
+          "title": "《電週邊》光寶科買回庫藏股176.2萬股 每股均價214.18元 - 富聯網",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYkkxaGFJRUZCWkJ4X3k0SXpvLWlTZ3hXcDJZZ2VmYUt6Wm43bVFGQ05VSUN6clQzZXZwbzJ4eUVCc3lDY2V3WXlBdFZKX0dQRW9UYm11Q2N5dW01QnFjbk1rMldvR0lROTdvWnp6cDE0ZEU1R1JoaDhxcmlpa2RGd2o5b0Y4eF9Z?oc=5"
+        },
+        {
+          "date": "2026-12-28 07:41:00",
+          "source": "富聯網",
+          "title": "個股：光寶科(2301)12/28買回庫藏股1,762張，平均每股214.18元 - 富聯網",
+          "link": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2462926002&PU=0010"
+        },
+        {
+          "date": "2026-12-27 20:10:00",
+          "source": "中時新聞網",
+          "title": "光寶科、台達電 搶攻HVDC商機 - 中時新聞網",
+          "link": "https://www.chinatimes.com/newspapers/20261228000338-260206"
+        },
+        {
+          "date": "2026-12-27 19:00:00",
+          "source": "工商時報",
+          "title": "光寶科、台達電 搶攻HVDC商機 - 工商時報",
+          "link": "https://www.ctee.com.tw/news/20261228700217-439901"
+        },
+        {
+          "date": "2026-12-27 15:24:14",
+          "source": "CMoney",
+          "title": "2301 光寶科- 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192505622"
+        },
+        {
+          "date": "2026-12-27 14:30:19",
+          "source": "玩股網",
+          "title": "個股盤勢解析 | 2026.12.25 | 光寶科 - M先生 | 投資網誌 - 玩股網",
+          "link": "https://www.wantgoo.com/blog/508821/post/78"
         }
       ]
     },
@@ -391,18 +336,12 @@
         {
           "etf": "00981A",
           "type": "increase",
-          "as_of_date": "2026-12-24",
-          "shares_delta": 130000
+          "as_of_date": "2026-12-28",
+          "shares_delta": 50000
         }
       ],
       "market": "TW",
       "price": [
-        {
-          "date": "2026-12-11",
-          "close": 1400.0,
-          "spread": -80.0,
-          "volume": 3458017
-        },
         {
           "date": "2026-12-14",
           "close": 1395.0,
@@ -456,16 +395,15 @@
           "close": 1675.0,
           "spread": 130.0,
           "volume": 7035044
+        },
+        {
+          "date": "2026-12-28",
+          "close": 1585.0,
+          "spread": -90.0,
+          "volume": 2862670
         }
       ],
       "institutional_net": [
-        {
-          "date": "2026-12-18",
-          "foreign": -5076936,
-          "trust": 6011276,
-          "dealer": -49561,
-          "total": 884779
-        },
         {
           "date": "2026-12-21",
           "foreign": -4052098,
@@ -493,291 +431,124 @@
           "trust": 3922578,
           "dealer": -238807,
           "total": 2109831
+        },
+        {
+          "date": "2026-12-28",
+          "foreign": -452982,
+          "trust": 447399,
+          "dealer": -251366,
+          "total": -256949
         }
       ],
       "news_index": [
         {
-          "date": "2026-12-25 00:07:03",
-          "source": "CMoney",
-          "title": "6669 緯穎- 近20日投信淨買超630億，買超第一緯穎+375.8億 - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192487761"
+          "date": "2026-12-28 16:20:52",
+          "source": "三立新聞",
+          "title": "00981A本月首見只買不賣！逆勢掃貨2.93億「重押這檔」 連6買緯穎 - 三立新聞",
+          "link": "https://inews.setn.com/news/1963101"
         },
         {
-          "date": "2026-12-25 00:00:00",
-          "source": "蕃新聞",
-          "title": "11月營收今年來連11月年增 法人看好緯穎明年EPS年增率可達50%以上 - 蕃新聞",
-          "link": "https://n.yam.com/Article/20261225525097"
+          "date": "2026-12-28 09:34:30",
+          "source": "旺得富理財網",
+          "title": "台光電、緯穎獲利亮眼卻失寵！年底「做夢行情」發威這檔機器人股虧近2元竟連飆漲停- 上市櫃 - 旺得富理財網",
+          "link": "https://wantrich.chinatimes.com/news/20261228900346-420101"
         },
         {
-          "date": "2026-12-24 21:32:57",
-          "source": "自由時報",
-          "title": "熱門股》多空交戰 緯穎大漲挑戰季線1728元 - 自由時報",
-          "link": "https://stock.ltn.com.tw/article/9pbkyau3wmjr"
+          "date": "2026-12-28 06:40:14",
+          "source": "JUKSY 街星",
+          "title": "緯穎股價單日重挫90元、收在1585元，11月營收卻衝上1715億元、年增超過7成！ - JUKSY 街星",
+          "link": "https://www.juksy.com/article/161394"
         },
         {
-          "date": "2026-12-24 21:30:00",
-          "source": "自由財經",
-          "title": "熱門股》多空交戰 緯穎大漲挑戰季線1728元 - 自由財經",
-          "link": "https://ec.ltn.com.tw/article/paper/1783624"
-        },
-        {
-          "date": "2026-12-24 20:49:12",
-          "source": "CMoney",
-          "title": "6669 緯穎 - 大金皇帝令 緯穎漲停 - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192493007"
-        },
-        {
-          "date": "2026-12-24 17:15:00",
-          "source": "鉅亨網",
-          "title": "《價值型投資 最新產業研究報告》緯穎 (6669-TW) 美國晶片管制案過關，AI機櫃出貨會受影響嗎 - 鉅亨網",
-          "link": "https://m.cnyes.com/news/print/6703847"
-        },
-        {
-          "date": "2026-12-24 16:56:06",
-          "source": "LIFE 生活網",
-          "title": "11月營收今年來連11月年增 法人看好緯穎明年EPS年增率可達50%以上 - LIFE 生活網",
-          "link": "https://life.tw/article/11%E6%9C%88%E7%87%9F%E6%94%B6%E4%BB%8A%E5%B9%B4%E4%BE%86%E9%80%A311%E6%9C%88%E5%B9%B4%E5%A2%9E-%E6%B3%95%E4%BA%BA%E7%9C%8B%E5%A5%BD%E7%B7%AF%E7%A9%8E%E6%98%8E%E5%B9%B4eps%E5%B9%B4%E5%A2%9E%E7%8E%87%E5%8F%AF-3282561"
-        },
-        {
-          "date": "2026-12-24 13:44:31",
+          "date": "2026-12-28 00:07:01",
           "source": "CMoney投資網誌",
-          "title": "【即時新聞】緯穎受惠AI伺服器專案放量，投信連買力挺股價大漲逾8%攻上1675元！ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-25a1492d-ffa0-11f1-bc56-311299106489"
+          "title": "美國《晶片管制法》2027年生效，台積電與緯穎直接衝擊有限-財經焦點情報站 - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/forumnews-9af7ddf3-0252-11f2-9361-8010667088c7"
         },
         {
-          "date": "2026-12-24 13:01:16",
-          "source": "TradingView",
-          "title": "〈焦點股〉緯穎AI伺服器看旺獲外資喊高目標價 股價衝破6300元飆天價 - TradingView",
-          "link": "https://it.tradingview.com/news/cnyes:3d224fcfdacdf:0/"
+          "date": "2026-12-28 00:04:49",
+          "source": "CMoney",
+          "title": "2317 鴻海 - 近5日投信淨賣超151億，買超第一緯穎+357.7億 - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192507608"
         },
         {
-          "date": "2026-12-24 09:35:42",
+          "date": "2026-12-27 09:04:28",
+          "source": "CMoney",
+          "title": "緯穎（6669）急跌反彈再戰1600－熱門話題｜股市爆料同學會 - CMoney",
+          "link": "https://mobile.cmoney.tw/forum/stock/6669?s=institutional&trending=1"
+        },
+        {
+          "date": "2026-12-27 00:46:53",
           "source": "永豐金證券",
           "title": "三大法人買賣超 – 外資買超(2891)中信金、(2330)台積電，投信買超(6669)緯穎、(2382)廣達，法人合計買超246.59億元 - 永豐金證券",
           "link": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2891-%E4%B8%AD%E4%BF%A1%E9%87%91--2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-6669-%E7%B7%AF%E7%A9%8E--2382-%E5%BB%A3%E9%81%94-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85246-59%E5%84%84%E5%85%83--1224--6b2cd88f9e200a2298331d9e"
-        },
-        {
-          "date": "2026-12-24 07:32:38",
-          "source": "CMoney",
-          "title": "6669 緯穎- 緯穎大漲8.41% AI伺服器買盤回流- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192424087"
-        },
-        {
-          "date": "2026-12-24 06:22:19",
-          "source": "鉅亨網",
-          "title": "《價值型投資 最新產業研究報告》緯穎 (6669-TW) 美國晶片管制案過關，AI機櫃出貨會受影響嗎 - 鉅亨網",
-          "link": "https://news.cnyes.com/news/id/6703847"
-        },
-        {
-          "date": "2026-12-24 02:47:50",
-          "source": "CMoney投資網誌",
-          "title": "【10:47 即時新聞】緯穎(6669)盤中走強，AI伺服器題材成盤面焦點 - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/cmoneyairesearcher-68ca2c8c-ff44-11f1-bcf2-58fd87b96d56"
         }
       ]
     },
-    "2303": {
-      "name": "聯電",
+    "ATEN US": {
+      "name": "A10 NETWORKS INC",
       "etf_changes": [
         {
-          "etf": "00981A",
-          "type": "decrease",
+          "etf": "00988A",
+          "type": "first_buy",
           "as_of_date": "2026-12-24",
-          "shares_delta": -4403000
+          "shares_delta": 160000
         }
       ],
-      "market": "TW",
+      "market": "US",
       "price": [
         {
           "date": "2026-12-11",
-          "close": 83.4,
-          "spread": -4.7,
-          "volume": 68279453
+          "close": 37.98,
+          "volume": 1580500
         },
         {
           "date": "2026-12-14",
-          "close": 82.5,
-          "spread": -0.9,
-          "volume": 76545529
+          "close": 37.3,
+          "volume": 1464300
         },
         {
           "date": "2026-12-15",
-          "close": 79.7,
-          "spread": -2.8,
-          "volume": 66355332
+          "close": 37.94,
+          "volume": 1750100
         },
         {
           "date": "2026-12-16",
-          "close": 82.6,
-          "spread": 2.9,
-          "volume": 98730335
+          "close": 39.71,
+          "volume": 1779500
         },
         {
           "date": "2026-12-17",
-          "close": 86.1,
-          "spread": 3.5,
-          "volume": 78204493
+          "close": 40.51,
+          "volume": 2816900
         },
         {
           "date": "2026-12-18",
-          "close": 86.0,
-          "spread": -0.1,
-          "volume": 128477988
+          "close": 44.19,
+          "volume": 7416000
         },
         {
           "date": "2026-12-21",
-          "close": 88.6,
-          "spread": 2.6,
-          "volume": 86133557
+          "close": 45.69,
+          "volume": 2007700
         },
         {
           "date": "2026-12-22",
-          "close": 85.9,
-          "spread": -2.7,
-          "volume": 96205148
+          "close": 45.31,
+          "volume": 1658200
         },
         {
           "date": "2026-12-23",
-          "close": 82.1,
-          "spread": -3.8,
-          "volume": 73141437
+          "close": 46.48,
+          "volume": 1137300
         },
         {
           "date": "2026-12-24",
-          "close": 82.3,
-          "spread": 0.2,
-          "volume": 58271920
+          "close": 46.05,
+          "volume": 907000
         }
       ],
-      "institutional_net": [
-        {
-          "date": "2026-12-18",
-          "foreign": -32040581,
-          "trust": 28887927,
-          "dealer": -150083,
-          "total": -3302737
-        },
-        {
-          "date": "2026-12-21",
-          "foreign": -15728680,
-          "trust": 27728678,
-          "dealer": 1597237,
-          "total": 13597235
-        },
-        {
-          "date": "2026-12-22",
-          "foreign": -25165874,
-          "trust": 11120790,
-          "dealer": -4237,
-          "total": -14049321
-        },
-        {
-          "date": "2026-12-23",
-          "foreign": -24383232,
-          "trust": 20447847,
-          "dealer": 417582,
-          "total": -3517803
-        },
-        {
-          "date": "2026-12-24",
-          "foreign": -13936472,
-          "trust": 10619760,
-          "dealer": 950490,
-          "total": -2366222
-        }
-      ],
-      "news_index": [
-        {
-          "date": "2026-12-25 12:58:24",
-          "source": "CMoney投資網誌",
-          "title": "00981A小幅調整持股，聯電(2303)減碼會延續嗎？-孔明投資長 - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/heyurui-def3b724-0062-11f2-8bf9-a8d6c5487e4f"
-        },
-        {
-          "date": "2026-12-25 06:58:42",
-          "source": "CMoney",
-          "title": "2303 聯電 - 最大電網商示警新州到肯州、資料中心走廊明夏恐停電- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192490779"
-        },
-        {
-          "date": "2026-12-25 00:23:16",
-          "source": "中天新聞網",
-          "title": "八大官股狂掃聯電1.8萬張 長榮航慘被提款近萬張 - 中天新聞網",
-          "link": "https://ctinews.com/news/items/zMW5VBE3aN"
-        },
-        {
-          "date": "2026-12-24 21:24:07",
-          "source": "CMoney",
-          "title": "2303 聯電 - 好公司也跌三成！戒掉攤平跟硬凹，先問你在賺哪種錢- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192493172"
-        },
-        {
-          "date": "2026-12-24 15:04:08",
-          "source": "CMoney",
-          "title": "聯電（2303）百元、500與50喊價－熱門話題｜股市爆料同學會 - CMoney",
-          "link": "https://mobile.cmoney.tw/forum/stock/2303?_gl=1%2Ajwufa6%2A_gcl_au%2AMjAwNjI2NTQzNi4xNzkyNDk1MTMwLjI2MjE4NjM3My4xNzk0NDg3OTYwLjE3OTQ1Njg2NTQuMTUyMTAxNzc4MS4xNzk0NDg3OTYwLjE3OTQ1Njg2NTQ&trending=3"
-        },
-        {
-          "date": "2026-12-24 14:29:07",
-          "source": "CMoney",
-          "title": "2303 聯電 - 大家晚安！平安夜愉快！融資餘額變化！ - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192483175"
-        },
-        {
-          "date": "2026-12-24 14:00:55",
-          "source": "CMoney",
-          "title": "2303 聯電 - 《聯電》12/24 誰在大買？【華南永昌】買超18,178 張居冠 - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192479315"
-        },
-        {
-          "date": "2026-12-24 13:33:22",
-          "source": "CMoney",
-          "title": "2303 聯電 - 融資加碼買起來 即將漲停 - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192475465"
-        },
-        {
-          "date": "2026-12-24 09:27:50",
-          "source": "CMoney",
-          "title": "2303 聯電 - 上市投信買超一週以來排行- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192440612"
-        },
-        {
-          "date": "2026-12-24 09:07:00",
-          "source": "風傳媒",
-          "title": "八大官股》台股大漲768點！公股銀狂掃聯電逾1.8萬張，記憶體雙雄也入列，反手大砍這檔航空股近萬張| 下班經濟學| 財經 - 風傳媒",
-          "link": "https://www.storm.mg/article/11194257"
-        },
-        {
-          "date": "2026-12-24 08:57:18",
-          "source": "CMoney",
-          "title": "2303 聯電 - 12/24 00981A 漲4.56%聯電再減- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192436248"
-        },
-        {
-          "date": "2026-12-24 08:10:38",
-          "source": "CMoney",
-          "title": "2303 聯電 - 6770力積電｜守住的箱底防守帶- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192429490"
-        },
-        {
-          "date": "2026-12-24 08:07:20",
-          "source": "CMoney",
-          "title": "2303 聯電 - 12/24(四) 外資 - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192429011"
-        },
-        {
-          "date": "2026-12-24 05:54:14",
-          "source": "CMoney",
-          "title": "2303 聯電 - 今天你很強.大大漲了0.2毛.已經脫離以往的下跌趨勢- 股市爆料同學會 - CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKcmo5VF8zUjZsdXBFVW5taGhvMXpia29LSnRINDhGNk5qYVJzeDFtRmNPSkk2RjlGaThYMGtwd29wNWxrNEE5V3V2RUZId05JNVhoQkpaMVY?oc=5"
-        },
-        {
-          "date": "2026-12-24 02:13:14",
-          "source": "CMoney",
-          "title": "2303 聯電 - 今天聯電股價超弱- 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192376708"
-        }
-      ]
+      "note": "美股價格單位為美元；法人與新聞請用網路搜尋。"
     },
     "3697 JP": {
       "name": "SHIFT INC",
@@ -785,8 +556,21 @@
         {
           "etf": "00988A",
           "type": "increase",
-          "as_of_date": "2026-12-23",
+          "as_of_date": "2026-12-24",
           "shares_delta": 500000
+        }
+      ],
+      "market": "JP",
+      "note": "JP 市場 FinMind 無免費資料，請用網路搜尋。"
+    },
+    "6324 JP": {
+      "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+      "etf_changes": [
+        {
+          "etf": "00988A",
+          "type": "increase",
+          "as_of_date": "2026-12-24",
+          "shares_delta": 48300
         }
       ],
       "market": "JP",
@@ -798,7 +582,7 @@
         {
           "etf": "00988A",
           "type": "increase",
-          "as_of_date": "2026-12-23",
+          "as_of_date": "2026-12-24",
           "shares_delta": 10000
         }
       ],
@@ -857,441 +641,172 @@
       ],
       "note": "美股價格單位為美元；法人與新聞請用網路搜尋。"
     },
-    "3017": {
-      "name": "奇鋐",
+    "2454": {
+      "name": "聯發科",
       "etf_changes": [
         {
           "etf": "00988A",
           "type": "decrease",
-          "as_of_date": "2026-12-23",
-          "shares_delta": -90000
+          "as_of_date": "2026-12-24",
+          "shares_delta": -50000
         }
       ],
       "market": "TW",
       "price": [
         {
-          "date": "2026-12-11",
-          "close": 2285.0,
-          "spread": -250.0,
-          "volume": 2230907
-        },
-        {
           "date": "2026-12-14",
-          "close": 2335.0,
-          "spread": 50.0,
-          "volume": 3050095
+          "close": 3450.0,
+          "spread": -35.0,
+          "volume": 8988111
         },
         {
           "date": "2026-12-15",
-          "close": 2205.0,
-          "spread": -130.0,
-          "volume": 3092493
+          "close": 3355.0,
+          "spread": -95.0,
+          "volume": 7614743
         },
         {
           "date": "2026-12-16",
-          "close": 2360.0,
+          "close": 3510.0,
           "spread": 155.0,
-          "volume": 4571770
+          "volume": 13228679
         },
         {
           "date": "2026-12-17",
-          "close": 2580.0,
-          "spread": 220.0,
-          "volume": 3846793
+          "close": 3610.0,
+          "spread": 100.0,
+          "volume": 10493774
         },
         {
           "date": "2026-12-18",
-          "close": 2505.0,
-          "spread": -75.0,
-          "volume": 4131064
+          "close": 3630.0,
+          "spread": 20.0,
+          "volume": 11111615
         },
         {
           "date": "2026-12-21",
-          "close": 2485.0,
-          "spread": -20.0,
-          "volume": 2366738
+          "close": 3830.0,
+          "spread": 200.0,
+          "volume": 9601713
         },
         {
           "date": "2026-12-22",
-          "close": 2345.0,
-          "spread": -140.0,
-          "volume": 2762014
+          "close": 3730.0,
+          "spread": -100.0,
+          "volume": 8101730
         },
         {
           "date": "2026-12-23",
-          "close": 2115.0,
-          "spread": -230.0,
-          "volume": 2784010
+          "close": 3510.0,
+          "spread": -220.0,
+          "volume": 8788093
         },
         {
           "date": "2026-12-24",
-          "close": 2325.0,
-          "spread": 210.0,
-          "volume": 3233616
+          "close": 3515.0,
+          "spread": 5.0,
+          "volume": 5132744
+        },
+        {
+          "date": "2026-12-28",
+          "close": 3475.0,
+          "spread": -40.0,
+          "volume": 5777482
         }
       ],
       "institutional_net": [
         {
-          "date": "2026-12-18",
-          "foreign": -115684,
-          "trust": 363773,
-          "dealer": -79958,
-          "total": 168131
-        },
-        {
           "date": "2026-12-21",
-          "foreign": 133651,
-          "trust": -95137,
-          "dealer": 59267,
-          "total": 97781
+          "foreign": 2062942,
+          "trust": -90426,
+          "dealer": 333495,
+          "total": 2306011
         },
         {
           "date": "2026-12-22",
-          "foreign": 337216,
-          "trust": -307664,
-          "dealer": -56139,
-          "total": -26587
+          "foreign": 558034,
+          "trust": -357700,
+          "dealer": -11827,
+          "total": 188507
         },
         {
           "date": "2026-12-23",
-          "foreign": 627923,
-          "trust": -512907,
-          "dealer": 64135,
-          "total": 179151
+          "foreign": -53565,
+          "trust": -638301,
+          "dealer": -27850,
+          "total": -719716
         },
         {
           "date": "2026-12-24",
-          "foreign": 546556,
-          "trust": 61000,
-          "dealer": 1397,
-          "total": 608953
+          "foreign": 499549,
+          "trust": -514254,
+          "dealer": 187200,
+          "total": 172495
+        },
+        {
+          "date": "2026-12-28",
+          "foreign": -41007,
+          "trust": -60862,
+          "dealer": 29372,
+          "total": -72497
         }
       ],
       "news_index": [
         {
-          "date": "2026-12-25 03:10:45",
+          "date": "2026-12-28 12:42:28",
           "source": "CMoney投資網誌",
-          "title": "【即時新聞】奇鋐(3017)強彈亮燈攻漲停，這「3 檔散熱概念股」買氣同步引爆！ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-c68b8b7c-0010-11f2-9ed1-46b186de9e40"
+          "title": "【即時新聞】聯發科12月以來股價跌幅達13%！IC設計族群走勢分歧 - CMoney投資網誌",
+          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-23e03ea1-02bc-11f2-8fb7-6fcf73e81f07"
         },
         {
-          "date": "2026-12-25 02:27:19",
-          "source": "CMoney投資網誌",
-          "title": "【即時新聞】3017奇鋐最新營收連5月創高，重挫後強拉漲停還能追？ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-b5290da3-000a-11f2-a968-d75050f2714c"
-        },
-        {
-          "date": "2026-12-24 22:25:08",
-          "source": "永豐金證券",
-          "title": "今日漲停股｜AI散熱與機器人強勢反彈，奇鋐、所羅門、浩鼎強攻漲停，台股量縮勁揚768點 1224｜豐雲學堂2026 年 12 月 - 永豐金證券",
-          "link": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%BB%8A%E6%97%A5%E6%BC%B2%E5%81%9C%E8%82%A1-AI%E6%95%A3%E7%86%B1%E8%88%87%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%BC%B7%E5%8B%A2%E5%8F%8D%E5%BD%88-%E5%A5%87%E9%8B%90-%E6%89%80%E7%BE%85%E9%96%80-%E6%B5%A9%E9%BC%8E%E5%BC%B7%E6%94%BB%E6%BC%B2%E5%81%9C-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E5%8B%81%E6%8F%9A768%E9%BB%9E-1224-6b2cc07596c20a220cfed270"
-        },
-        {
-          "date": "2026-12-24 16:34:13",
-          "source": "聚財網",
-          "title": "低軌衛星再度點火！奇鋐強攻漲停、華通 燿華搶搭太空商機 - 聚財網",
-          "link": "https://news.wearn.com/c2174751.html"
-        },
-        {
-          "date": "2026-12-24 14:00:00",
-          "source": "FTNN 新聞網",
-          "title": "低軌衛星股行情點燃？指標股走勢分歧「華通漲逾4%」 奇鋐亮燈止跌、兆赫卻摔7% - FTNN 新聞網",
-          "link": "https://www.ftnn.com.tw/news/608167"
-        },
-        {
-          "date": "2026-12-24 10:39:00",
-          "source": "工商時報",
-          "title": "12／24台股雷達｜資金歸隊所羅門、奇鋐強勢表態原因一次看- 證券 - 工商時報",
-          "link": "https://www.ctee.com.tw/news/20261224702050-430204"
-        },
-        {
-          "date": "2026-12-24 09:55:44",
-          "source": "永豐金證券",
-          "title": "今日漲停股｜AI散熱與機器人強勢反彈，奇鋐、所羅門、浩鼎強攻漲停，台股量縮勁揚768點 1224｜豐雲學堂2026 年 12 月 - 永豐金證券",
-          "link": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%BB%8A%E6%97%A5%E6%BC%B2%E5%81%9C%E8%82%A1-AI%E6%95%A3%E7%86%B1%E8%88%87%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%BC%B7%E5%8B%A2%E5%8F%8D%E5%BD%88-%E5%A5%87%E9%8B%90-%E6%89%80%E7%BE%85%E9%96%80-%E6%B5%A9%E9%BC%8E%E5%BC%B7%E6%94%BB%E6%BC%B2%E5%81%9C-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E5%8B%81%E6%8F%9A768%E9%BB%9E-1224-6b2cc07596c20a220cfed270"
-        },
-        {
-          "date": "2026-12-24 08:13:15",
-          "source": "JUKSY 街星",
-          "title": "奇鋐跌停隔天急拉漲停2325元！11月營收241億連5月創新高！ - JUKSY 街星",
-          "link": "https://www.juksy.com/article/160703"
-        },
-        {
-          "date": "2026-12-24 07:33:00",
+          "date": "2026-12-28 09:47:41",
           "source": "CMoney",
-          "title": "3017 奇鋐 - 【12/24 漲停速報】AI散熱、機器人全面反攻！ 今天大... - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192424154"
+          "title": "2454 聯發科 - 衝刺矽光子產業發展經長：台2031年全球市佔拚50% - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192581466"
         },
         {
-          "date": "2026-12-24 07:15:00",
-          "source": "CMoney",
-          "title": "3017 奇鋐- 【最新消息】氣冷散熱/VC均熱片族群再度發動，「10檔概念股」強勢上攻！ - 股市爆料同學會 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192421536"
-        },
-        {
-          "date": "2026-12-24 06:50:00",
+          "date": "2026-12-28 05:40:00",
           "source": "FTNN 新聞網",
-          "title": "台股漲768點沒血腥聖誕節！陳嘉偉空襲「這檔」卻直衝漲停 47檔攻頂奇鋐、健策狂吸金 - FTNN 新聞網",
-          "link": "https://www.ftnn.com.tw/news/608099"
+          "title": "年末行情震盪！台股盤中大V轉續跌169點失守3萬8 台達電逆勢收紅、聯發科跌逾1% - FTNN 新聞網",
+          "link": "https://www.ftnn.com.tw/news/608927"
         },
         {
-          "date": "2026-12-24 06:43:41",
-          "source": "CMoney投資網誌",
-          "title": "【即時新聞】奇鋐AI散熱需求強勁，盤中亮燈漲停，前三季EPS達73.86元！ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-5b8ad417-ff65-11f1-8223-e6bea422bbe4"
+          "date": "2026-12-28 05:35:41",
+          "source": "CMoney",
+          "title": "2330 台積電 - 2454聯發科營收增52%被低估？ - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192549939"
         },
         {
-          "date": "2026-12-24 06:00:31",
-          "source": "永豐金證券",
-          "title": "奇鋐（3017）做什麼？股價先崩跌停、隔天再攻漲停？前三季EPS 73.86 元，從電腦風扇轉型到AI伺服器液冷廠｜股市話題 - 永豐金證券",
-          "link": "https://www.sinotrade.com.tw/richclub/StockWiki/%E5%A5%87%E9%8B%90-3017-%E5%81%9A%E4%BB%80%E9%BA%BC-%E8%82%A1%E5%83%B9%E5%85%88%E5%B4%A9%E8%B7%8C%E5%81%9C-%E9%9A%94%E5%A4%A9%E5%86%8D%E6%94%BB%E6%BC%B2%E5%81%9C-%E5%89%8D%E4%B8%89%E5%AD%A3EPS-73-86-%E5%85%83-%E5%BE%9E%E9%9B%BB%E8%85%A6%E9%A2%A8%E6%89%87%E8%BD%89%E5%9E%8B%E5%88%B0AI%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%B6%B2%E5%86%B7%E5%BB%A0-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-69e73ca3828d0b0adeeda706"
-        },
-        {
-          "date": "2026-12-24 04:46:19",
+          "date": "2026-12-28 01:18:10",
           "source": "UDN",
-          "title": "電腦周邊、電機機械股點火 奇鋐領軍5檔亮燈漲停 - UDN",
-          "link": "https://udn.com/news/story/7252/9960020?from=udn-ch1_breaknews-1-cate11-news"
+          "title": "川普晶片管制法案添變數！台股多空激戰震盪逾500點 聯發科領軍穩盤 - UDN",
+          "link": "https://udn.com/news/story/7251/9965535"
         },
         {
-          "date": "2026-12-24 03:21:10",
-          "source": "聚財網",
-          "title": "散熱股滿血反攻！健策攻漲停、奇鋐大漲逾8% - 聚財網",
-          "link": "https://news.wearn.com/c2174263.html"
-        }
-      ]
-    },
-    "2383": {
-      "name": "台光電",
-      "etf_changes": [
-        {
-          "etf": "00988A",
-          "type": "decrease",
-          "as_of_date": "2026-12-23",
-          "shares_delta": -70000
-        }
-      ],
-      "market": "TW",
-      "price": [
-        {
-          "date": "2026-12-11",
-          "close": 3590.0,
-          "spread": -380.0,
-          "volume": 2857499
+          "date": "2026-12-28 01:18:10",
+          "source": "聯合新聞網",
+          "title": "川普晶片管制法案添變數！台股多空激戰震盪逾500點 聯發科領軍穩盤 - 聯合新聞網",
+          "link": "https://udn.com/news/story/7251/9965535"
         },
         {
-          "date": "2026-12-14",
-          "close": 3660.0,
-          "spread": 70.0,
-          "volume": 3468850
+          "date": "2026-12-28 01:12:00",
+          "source": "FTNN 新聞網",
+          "title": "年末交易周開局不利！台股開盤下殺近百點 台達電、聯發科逆勢翻紅 - FTNN 新聞網",
+          "link": "https://www.ftnn.com.tw/news/608826"
         },
         {
-          "date": "2026-12-15",
-          "close": 3550.0,
-          "spread": -110.0,
-          "volume": 2909039
-        },
-        {
-          "date": "2026-12-16",
-          "close": 3775.0,
-          "spread": 225.0,
-          "volume": 6028491
-        },
-        {
-          "date": "2026-12-17",
-          "close": 4010.0,
-          "spread": 235.0,
-          "volume": 4236218
-        },
-        {
-          "date": "2026-12-18",
-          "close": 3780.0,
-          "spread": -230.0,
-          "volume": 4649038
-        },
-        {
-          "date": "2026-12-21",
-          "close": 3725.0,
-          "spread": -55.0,
-          "volume": 2737645
-        },
-        {
-          "date": "2026-12-22",
-          "close": 3390.0,
-          "spread": -335.0,
-          "volume": 4628659
-        },
-        {
-          "date": "2026-12-23",
-          "close": 3090.0,
-          "spread": -300.0,
-          "volume": 4313612
-        },
-        {
-          "date": "2026-12-24",
-          "close": 3250.0,
-          "spread": 160.0,
-          "volume": 3375172
-        }
-      ],
-      "institutional_net": [
-        {
-          "date": "2026-12-18",
-          "foreign": -90244,
-          "trust": 114862,
-          "dealer": -105754,
-          "total": -81136
-        },
-        {
-          "date": "2026-12-21",
-          "foreign": -54116,
-          "trust": -79200,
-          "dealer": 3799,
-          "total": -129517
-        },
-        {
-          "date": "2026-12-22",
-          "foreign": 474983,
-          "trust": -749133,
-          "dealer": 29167,
-          "total": -244983
-        },
-        {
-          "date": "2026-12-23",
-          "foreign": 936378,
-          "trust": -623308,
-          "dealer": -37343,
-          "total": 275727
-        },
-        {
-          "date": "2026-12-24",
-          "foreign": 108482,
-          "trust": -120458,
-          "dealer": 44631,
-          "total": 32655
-        }
-      ],
-      "news_index": [
-        {
-          "date": "2026-12-24 10:18:02",
+          "date": "2026-12-27 23:43:19",
           "source": "CMoney",
-          "title": "台光電3000聯茂350目前是反彈 - CMoney",
-          "link": "https://www.cmoney.tw/forum/article/192447813"
+          "title": "2454 聯發科 - 2027 是 ASIC 超越 GPU 的算力換馬元年- 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192507419"
         },
         {
-          "date": "2026-12-24 09:25:00",
-          "source": "FTNN 新聞網",
-          "title": "PCB假期前強力反彈！「這2檔」衝上漲停、欣興噴逾5% 台光電漲半根、富喬卻逆勢跌近2% - FTNN 新聞網",
-          "link": "https://www.ftnn.com.tw/news/608117"
-        },
-        {
-          "date": "2026-12-24 07:10:02",
-          "source": "TradingView",
-          "title": "營收速報 - 台光電(2383)11月營收265.12億元年增率高達226.14％ - TradingView",
-          "link": "https://fr.tradingview.com/news/cnyes:dcabb77fdacdf:0/"
-        },
-        {
-          "date": "2026-12-24 03:30:49",
-          "source": "CMoney投資網誌",
-          "title": "【即時新聞】台光電(2383)列注意股反彈3%，這「3檔概念股」賣壓湧現！ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-69b0213a-ff4a-11f1-9286-4ff0f7f9b91d"
-        },
-        {
-          "date": "2026-12-24 02:59:30",
-          "source": "三立新聞",
-          "title": "台光電帶頭衝 CCL族群紅通通！「二哥」摔跤沒上車 - 三立新聞",
-          "link": "https://inews.setn.com/news/1960900"
-        },
-        {
-          "date": "2026-12-24 02:50:00",
-          "source": "FTNN 新聞網",
-          "title": "低軌衛星續揚！「這千金股」飆漲停帶華通衝8%、昇達科攻6% 台光電、金像電、聯發科漲3% - FTNN 新聞網",
-          "link": "https://www.ftnn.com.tw/news/607981"
-        },
-        {
-          "date": "2026-12-24 02:42:04",
-          "source": "CMoney投資網誌",
-          "title": "【即時新聞】台光電營收狂飆226%遭列注意股，跌破均線還能追嗎？ - CMoney投資網誌",
-          "link": "https://cmnews.com.tw/article/newsyoudeservetoknow-9a6071d8-ff43-11f1-9b50-a4802b1160c6"
+          "date": "2026-12-27 19:35:21",
+          "source": "CMoney",
+          "title": "2454 聯發科 - 資安議題升溫後量子密碼成為新顯學高價IC設計五虎強攻PQC - 股市爆料同學會 - CMoney",
+          "link": "https://www.cmoney.tw/forum/article/192506640"
         }
       ]
-    },
-    "COHR US": {
-      "name": "COHERENT INC",
-      "etf_changes": [
-        {
-          "etf": "00988A",
-          "type": "decrease",
-          "as_of_date": "2026-12-23",
-          "shares_delta": -66000
-        }
-      ],
-      "market": "US",
-      "price": [
-        {
-          "date": "2026-12-11",
-          "close": 255.83,
-          "volume": 8141900
-        },
-        {
-          "date": "2026-12-14",
-          "close": 252.12,
-          "volume": 8412900
-        },
-        {
-          "date": "2026-12-15",
-          "close": 251.19,
-          "volume": 5954100
-        },
-        {
-          "date": "2026-12-16",
-          "close": 258.98,
-          "volume": 5861000
-        },
-        {
-          "date": "2026-12-17",
-          "close": 287.37,
-          "volume": 7461900
-        },
-        {
-          "date": "2026-12-18",
-          "close": 293.34,
-          "volume": 8273600
-        },
-        {
-          "date": "2026-12-21",
-          "close": 284.54,
-          "volume": 5286600
-        },
-        {
-          "date": "2026-12-22",
-          "close": 248.63,
-          "volume": 12455800
-        },
-        {
-          "date": "2026-12-23",
-          "close": 261.73,
-          "volume": 6232300
-        },
-        {
-          "date": "2026-12-24",
-          "close": 257.4,
-          "volume": 2890400
-        }
-      ],
-      "note": "美股價格單位為美元；法人與新聞請用網路搜尋。"
-    },
-    "009150 KS": {
-      "name": "Samsung Electro-Mechanics co(009150 ks)",
-      "etf_changes": [
-        {
-          "etf": "00988A",
-          "type": "decrease",
-          "as_of_date": "2026-12-23",
-          "shares_delta": -18000
-        }
-      ],
-      "market": "KS",
-      "note": "KS 市場 FinMind 無免費資料，請用網路搜尋。"
     }
   },
   "errors": []
