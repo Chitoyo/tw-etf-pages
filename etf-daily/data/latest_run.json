@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-31T00:52:46+08:00",
+  "run_at": "2026-12-31T04:29:38+08:00",
   "sync": {
     "00981A": {
       "skipped": true
@@ -13,9 +13,9 @@
       "name": "主動統一台股增長",
       "ok": true,
       "as_of_date": "2026-12-30",
-      "already_archived_before_fetch": false,
+      "already_archived_before_fetch": true,
       "source": "uni_excel",
-      "fetched_at": "2026-12-31T00:52:49+08:00",
+      "fetched_at": "2026-12-31T04:29:41+08:00",
       "nav_total": 246124606419.0,
       "nav_total_raw": "NTD 246,124,606,419",
       "units_raw": "12,066,209,000",
@@ -41,9 +41,9 @@
       "name": "主動統一全球創新",
       "ok": true,
       "as_of_date": "2026-12-29",
-      "already_archived_before_fetch": false,
+      "already_archived_before_fetch": true,
       "source": "uni_excel",
-      "fetched_at": "2026-12-31T00:52:53+08:00",
+      "fetched_at": "2026-12-31T04:29:45+08:00",
       "nav_total": 37166240010.0,
       "nav_total_raw": "NTD 37,166,240,010",
       "units_raw": "2,737,437,000",
