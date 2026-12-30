@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T04:59:51+08:00",
+  "run_at": "2026-12-31T00:52:46+08:00",
   "sync": {
     "00981A": {
       "skipped": true
@@ -12,82 +12,50 @@
     "00981A": {
       "name": "主動統一台股增長",
       "ok": true,
-      "as_of_date": "2026-12-29",
-      "already_archived_before_fetch": true,
+      "as_of_date": "2026-12-30",
+      "already_archived_before_fetch": false,
       "source": "uni_excel",
-      "fetched_at": "2026-12-30T04:59:54+08:00",
-      "nav_total": 246142859348.0,
-      "nav_total_raw": "NTD 246,142,859,348",
-      "units_raw": "12,082,209,000",
-      "nav_per_unit_raw": "NTD 20.37",
+      "fetched_at": "2026-12-31T00:52:49+08:00",
+      "nav_total": 246124606419.0,
+      "nav_total_raw": "NTD 246,124,606,419",
+      "units_raw": "12,066,209,000",
+      "nav_per_unit_raw": "NTD 20.40",
       "holdings_count": 50,
-      "snapshot_file": "etf-daily/data/snapshots/00981A/2026-12-29.json",
-      "prev_as_of_date": "2026-12-28",
-      "change_file": "etf-daily/data/changes/00981A/2026-12-29.json",
+      "snapshot_file": "etf-daily/data/snapshots/00981A/2026-12-30.json",
+      "prev_as_of_date": "2026-12-29",
+      "change_file": "etf-daily/data/changes/00981A/2026-12-30.json",
       "summary": {
         "first_buy": 0,
-        "increase": 1,
-        "decrease": 2,
+        "increase": 0,
+        "decrease": 0,
         "full_exit": 0
       },
       "changes": {
         "first_buy": [],
-        "increase": [
-          {
-            "stock_code": "6223",
-            "stock_name": "旺矽",
-            "prev_shares": 2813000,
-            "curr_shares": 2833000,
-            "shares_delta": 20000,
-            "prev_weight_pct": 3.53,
-            "curr_weight_pct": 3.6,
-            "streak_days": 1
-          }
-        ],
-        "decrease": [
-          {
-            "stock_code": "3596",
-            "stock_name": "智易",
-            "prev_shares": 400000,
-            "curr_shares": 40000,
-            "shares_delta": -360000,
-            "prev_weight_pct": 0.04,
-            "curr_weight_pct": 0.0,
-            "streak_days": 1
-          },
-          {
-            "stock_code": "2049",
-            "stock_name": "上銀",
-            "prev_shares": 350000,
-            "curr_shares": 130000,
-            "shares_delta": -220000,
-            "prev_weight_pct": 0.06,
-            "curr_weight_pct": 0.02,
-            "streak_days": 1
-          }
-        ],
+        "increase": [],
+        "decrease": [],
         "full_exit": []
       }
     },
     "00988A": {
       "name": "主動統一全球創新",
       "ok": true,
-      "as_of_date": "2026-12-28",
-      "already_archived_before_fetch": true,
+      "as_of_date": "2026-12-29",
+      "already_archived_before_fetch": false,
       "source": "uni_excel",
-      "fetched_at": "2026-12-30T04:59:58+08:00",
-      "nav_total": 36731353192.0,
-      "nav_total_raw": "NTD 36,731,353,192",
-      "units_raw": "2,738,437,000",
-      "nav_per_unit_raw": "NTD 13.41",
+      "fetched_at": "2026-12-31T00:52:53+08:00",
+      "nav_total": 37166240010.0,
+      "nav_total_raw": "NTD 37,166,240,010",
+      "units_raw": "2,737,437,000",
+      "nav_per_unit_raw": "NTD 13.58",
       "holdings_count": 32,
-      "snapshot_file": "etf-daily/data/snapshots/00988A/2026-12-28.json",
-      "prev_as_of_date": "2026-12-24",
-      "change_file": "etf-daily/data/changes/00988A/2026-12-28.json",
+      "snapshot_file": "etf-daily/data/snapshots/00988A/2026-12-29.json",
+      "prev_as_of_date": "2026-12-28",
+      "change_file": "etf-daily/data/changes/00988A/2026-12-29.json",
       "summary": {
         "first_buy": 0,
-        "increase": 2,
-        "decrease": 1,
+        "increase": 1,
+        "decrease": 0,
         "full_exit": 0
       },
       "changes": {
@@ -96,36 +64,15 @@
           {
             "stock_code": "6324 JP",
             "stock_name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
-            "prev_shares": 274100,
-            "curr_shares": 405000,
-            "shares_delta": 130900,
-            "prev_weight_pct": 1.04,
-            "curr_weight_pct": 1.51,
-            "streak_days": 2
-          },
-          {
-            "stock_code": "MSFT US",
-            "stock_name": "MICROSOFT CORP(微軟公司)",
-            "prev_shares": 30000,
-            "curr_shares": 60000,
-            "shares_delta": 30000,
-            "prev_weight_pct": 1.25,
-            "curr_weight_pct": 2.5,
-            "streak_days": 1
+            "prev_shares": 405000,
+            "curr_shares": 520000,
+            "shares_delta": 115000,
+            "prev_weight_pct": 1.51,
+            "curr_weight_pct": 2.02,
+            "streak_days": 3
           }
         ],
-        "decrease": [
-          {
-            "stock_code": "009150 KS",
-            "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
-            "prev_shares": 18000,
-            "curr_shares": 9000,
-            "shares_delta": -9000,
-            "prev_weight_pct": 1.13,
-            "curr_weight_pct": 0.56,
-            "streak_days": 1
-          }
-        ],
+        "decrease": [],
         "full_exit": []
       }
     }
