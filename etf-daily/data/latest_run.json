@@ -1,5 +1,5 @@
 {
-  "run_at": "2027-01-01T04:44:18+08:00",
+  "run_at": "2027-01-02T01:10:31+08:00",
   "sync": {
     "00981A": {
       "skipped": true
@@ -15,7 +15,7 @@
       "as_of_date": "2026-12-31",
       "already_archived_before_fetch": true,
       "source": "uni_excel",
-      "fetched_at": "2027-01-01T04:44:21+08:00",
+      "fetched_at": "2027-01-02T01:10:34+08:00",
       "nav_total": 244392883361.0,
       "nav_total_raw": "NTD 244,392,883,361",
       "units_raw": "12,008,209,000",
@@ -64,7 +64,7 @@
       "as_of_date": "2026-12-30",
       "already_archived_before_fetch": true,
       "source": "uni_excel",
-      "fetched_at": "2027-01-01T04:44:26+08:00",
+      "fetched_at": "2027-01-02T01:10:39+08:00",
       "nav_total": 37840072027.0,
       "nav_total_raw": "NTD 37,840,072,027",
       "units_raw": "2,733,437,000",
